@@ -79,9 +79,9 @@ main{padding-block:56px 64px}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
-.pill{display:inline-flex;align-items:flex-start;gap:8px;line-height:1.45;border-radius:14px !important;max-width:100%;font:500 .8rem var(--mono);color:var(--ok);background:var(--ok-soft);padding:6px 12px;border-radius:999px}
-.pill::before{flex:none;margin-top:.45em;content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
 .hero h1{font-size:clamp(2.4rem,6vw,4.1rem);font-weight:800;letter-spacing:-.025em;margin-top:20px}
+.hero .avatar + h1{margin-top:22px}
+.hero > div > h1:first-child{margin-top:0}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .lead{font-size:1.12rem;color:var(--muted);max-width:34em;margin-top:20px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
@@ -104,9 +104,8 @@ main{padding-block:56px 64px}
   @keyframes flow{to{background-position:0 20px,0 0}}
 }
 
-.hero-top{display:flex;align-items:center;gap:18px}
 .avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--surface);box-shadow:var(--shadow);background:var(--sunk)}
-@media (max-width:640px){.avatar{width:64px;height:64px}.hero-top{gap:12px;align-items:flex-start}.pill{font-size:.72rem;padding:7px 11px}}
+@media (max-width:640px){.avatar{width:68px;height:68px}}
 .hiw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .hiw .card{display:flex;flex-direction:column;gap:12px;padding:22px}
 .hiw p{color:var(--muted);font-size:.9rem}
@@ -242,26 +241,43 @@ main{padding-block:56px 64px}
 .side h4{font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
 .side .item+.item{margin-top:12px}
 
-/* contact */
-.contact{background:var(--ink);color:var(--bg);border-radius:20px;padding:44px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
-.contact h2{color:var(--bg)}
-.contact p{opacity:.78;margin-top:12px;max-width:30em}
-.contact .btn{margin-top:24px;background:var(--bg);color:var(--ink);border-color:var(--bg)}
-.contact .btn.wa{background:transparent;color:var(--bg);border-color:color-mix(in srgb,var(--bg) 45%,transparent)}
-@media (max-width:420px){nav .btn.ghost{display:none}}
-.rows{display:grid;gap:12px;font-family:var(--mono);font-size:.9rem}
-.row{display:flex;justify-content:space-between;gap:10px;align-items:center;border-bottom:1px solid color-mix(in srgb,var(--bg) 22%,transparent);padding-bottom:12px;flex-wrap:wrap}
+/* contact / hire me */
+.contact{position:relative;overflow:hidden;border-radius:24px;padding:56px;color:#fff;isolation:isolate;
+  background:radial-gradient(circle at 88% 8%,rgba(126,156,255,.45),transparent 42%),radial-gradient(circle at 8% 100%,rgba(79,203,147,.22),transparent 40%),linear-gradient(135deg,#0E1B33 0%,#16296B 55%,#2A55E5 100%);
+  box-shadow:0 24px 60px rgba(14,27,51,.28)}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,#000,transparent 80%)}
+.contact .eyebrow{color:#A9BCFF}
+.hire-head{max-width:40em}
+.hire-head h2{color:#fff;margin-top:14px;font-size:clamp(2rem,4.4vw,3rem);font-weight:800;letter-spacing:-.02em}
+.hire-head h2 em{font-style:normal;color:#A9BCFF}
+.hire-head p{color:rgba(255,255,255,.78);margin-top:14px;font-size:1.08rem}
+.hire-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;margin-top:36px;align-items:start}
+.offers{display:grid;gap:14px}
+.offer{display:flex;gap:16px;padding:20px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(6px)}
+.offer .ico{background:rgba(255,255,255,.12);color:#fff}
+.offer h3{color:#fff;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.offer p{color:rgba(255,255,255,.75);font-size:.95rem;margin-top:6px}
+.live{font:500 .68rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#0B3B27;background:#6FE0AC;padding:3px 9px;border-radius:999px;display:inline-flex;align-items:center;gap:6px}
+.live::before{content:"";width:6px;height:6px;border-radius:50%;background:#0B3B27}
+.hire-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.contact .btn{background:#fff;color:#0E1B33;border-color:#fff;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.contact .btn.wa{background:#25D366;border-color:#25D366;color:#06301A}
+.contact .btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.4);box-shadow:none}
+.rows{display:grid;gap:0;font-family:var(--mono);font-size:.88rem;background:rgba(6,12,28,.45);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:8px 20px}
+.row{display:flex;justify-content:space-between;gap:6px 12px;align-items:center;border-bottom:1px solid rgba(255,255,255,.12);padding:14px 0;flex-wrap:wrap}
 .row:last-child{border:0}
-.row > span{opacity:.7}
-.row a,.row output,.row b{color:var(--bg);overflow-wrap:anywhere;font-weight:400}
-.copy{font:500 .72rem var(--mono);background:transparent;color:var(--bg);border:1px solid color-mix(in srgb,var(--bg) 45%,transparent);border-radius:6px;padding:3px 9px;cursor:pointer;margin-left:8px}
+.row > span{color:rgba(255,255,255,.6)}
+.row a,.row output,.row b{color:#fff;overflow-wrap:anywhere;font-weight:400}
+.row a:hover{color:#A9BCFF}
+@media (max-width:420px){nav .btn.ghost{display:none}}
+.copy{font:500 .72rem var(--mono);background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:6px;padding:3px 9px;cursor:pointer;margin-left:8px}
 
 footer{border-top:1px solid var(--line);padding-block:24px;font:400 .8rem var(--mono);color:var(--muted)}
 footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
 @media (max-width:960px){
   .links{display:none}
-  .hero,.contact,.xp,.p-head{grid-template-columns:1fr}
+  .hero,.xp,.p-head,.hire-grid{grid-template-columns:1fr}
   .caps,.inds,.tk{grid-template-columns:repeat(2,1fr)}
   .steps{grid-template-columns:1fr;gap:20px}
   .step{flex-direction:row;align-items:flex-start;padding:0;gap:14px}
@@ -280,7 +296,10 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   .services,.caps,.inds,.tk,.recipes{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   .p-head,.p-body{padding:22px}
-  .contact{padding:26px}
+  .contact{padding:28px 20px;border-radius:20px}
+  .offer{padding:16px;gap:12px}
+  .rows{padding:4px 16px}
+  .hire-cta .btn{flex:1 1 100%;justify-content:center}
   .node small{display:none}
 }
 </style>
@@ -302,10 +321,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
   <header class="hero">
     <div>
-      <div class="hero-top">
-        <img class="avatar" src="/headshot.jpg" alt="Sajid Rasheed" width="88" height="88" onerror="this.remove()">
-        <span class="pill">Open to full-time roles · remote (US &amp; worldwide) or onsite in Lahore / Karachi · also taking freelance projects</span>
-      </div>
+      <img class="avatar" src="/headshot.jpg" alt="Sajid Rasheed" width="88" height="88" onerror="this.remove()">
       <h1>CRM &amp; AI automation that makes sure <em>no lead is missed.</em></h1>
       <p class="lead">I build CRM setups, lead-source integrations and AI agents that make sure every lead gets a fast reply, mainly for US real estate teams, investors and lenders, using Follow Up Boss, GoHighLevel, Zapier, Make.com and n8n.</p>
       <div class="cta">
@@ -712,21 +728,29 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   </section>
 
   <section class="contact" id="contact">
-    <div>
-      <p class="eyebrow" style="color:var(--bg);opacity:.7">Let's work together</p>
-      <h2 style="margin-top:12px">Need your CRM and lead flow to run on autopilot?</h2>
-      <p>Send me a message about your setup. I'll show you what can be automated in GoHighLevel, Follow Up Boss, Zapier or n8n.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:12px">
-        <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
-        <a class="btn wa" href="https://wa.me/923103560168" target="_blank" rel="noopener">WhatsApp me</a>
-      </div>
+    <div class="hire-head">
+      <p class="eyebrow">Hire me</p>
+      <h2>Let's make sure <em>no lead is missed.</em></h2>
+      <p>Tell me about your CRM and lead sources. I'll show you what can be automated in Follow Up Boss, GoHighLevel, Zapier, Make.com or n8n.</p>
     </div>
-    <div class="rows">
-      <div class="row"><span>Email</span><div><a id="email" href="mailto:sajid.smartautomation@gmail.com">sajid.smartautomation@gmail.com</a><button class="copy" type="button" id="copy-email">Copy</button></div></div>
-      <div class="row"><span>Phone / WhatsApp</span><a href="https://wa.me/923103560168" target="_blank" rel="noopener">+92 310 3560168</a></div>
-      <div class="row"><span>LinkedIn</span><a href="https://www.linkedin.com/in/meetsajidrasheed" target="_blank" rel="noopener">in/meetsajidrasheed</a></div>
-      <div class="row"><span>Calendly</span><a href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">sajid-smartautomation/30-min-crm-automation-call</a></div>
-      <div class="row"><span>Location</span><b>Lahore, Pakistan · UTC+5</b></div>
+    <div class="hire-grid">
+      <div class="offers">
+        <div class="offer"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div><div><h3>Full-time roles <span class="live">Open now</span></h3><p>Remote for US and worldwide teams, or onsite in Lahore / Karachi.</p></div></div>
+        <div class="offer"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><div><h3>Freelance projects</h3><p>CRM setups, lead-source integrations and AI agents for real estate teams, investors, lenders and other lead-driven businesses.</p></div></div>
+        <div class="hire-cta">
+          <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
+          <a class="btn wa" href="https://wa.me/923103560168" target="_blank" rel="noopener">WhatsApp me</a>
+          <a class="btn line" href="/Sajid-Rasheed-Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+        </div>
+      </div>
+      <div class="rows">
+        <div class="row"><span>Email</span><div><a id="email" href="mailto:sajid.smartautomation@gmail.com">sajid.smartautomation@gmail.com</a><button class="copy" type="button" id="copy-email">Copy</button></div></div>
+        <div class="row"><span>Phone / WhatsApp</span><a href="https://wa.me/923103560168" target="_blank" rel="noopener">+92 310 3560168</a></div>
+        <div class="row"><span>LinkedIn</span><a href="https://www.linkedin.com/in/meetsajidrasheed" target="_blank" rel="noopener">in/meetsajidrasheed</a></div>
+        <div class="row"><span>Calendly</span><a href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">30-min CRM automation call</a></div>
+        <div class="row"><span>Location</span><b>Lahore, Pakistan · UTC+5</b></div>
+        <div class="row"><span>Hours</span><b>Work in US business hours</b></div>
+      </div>
     </div>
   </section>
 
