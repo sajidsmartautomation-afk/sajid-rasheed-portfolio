@@ -5,11 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sajid Rasheed · Automation Portfolio</title>
 <meta name="description" content="Sajid Rasheed, CRM & AI Automation Specialist in Lahore. GoHighLevel, Follow Up Boss, Zapier, n8n, Make.com and AI agents.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232A55E5'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3ESR%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0E1B33">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://sajid-rasheed-portfolio.vercel.app/">
 <meta property="og:title" content="Sajid Rasheed · CRM &amp; AI Automation">
-<meta property="og:description" content="GoHighLevel, Follow Up Boss, Zapier, n8n and AI agents that make sure no lead is missed.">
+<meta property="og:description" content="CRM setups, lead-source integrations and AI agents for US real estate teams, investors and lenders, using Follow Up Boss, GoHighLevel, Zapier, n8n and Claude.">
+<meta property="og:image" content="https://sajid-rasheed-portfolio.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sajid Rasheed, CRM &amp; AI Automation">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sajid Rasheed · CRM &amp; AI Automation">
+<meta name="twitter:description" content="CRM setups, lead-source integrations and AI agents for US real estate teams, investors and lenders.">
+<meta name="twitter:image" content="https://sajid-rasheed-portfolio.vercel.app/og-image.png">
+<link rel="canonical" href="https://sajid-rasheed-portfolio.vercel.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
@@ -67,8 +79,8 @@ main{padding-block:56px 64px}
 
 /* hero */
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
-.pill{display:inline-flex;align-items:center;gap:8px;font:500 .8rem var(--mono);color:var(--ok);background:var(--ok-soft);padding:6px 12px;border-radius:999px}
-.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.pill{display:inline-flex;align-items:flex-start;gap:8px;line-height:1.45;border-radius:14px !important;max-width:100%;font:500 .8rem var(--mono);color:var(--ok);background:var(--ok-soft);padding:6px 12px;border-radius:999px}
+.pill::before{flex:none;margin-top:.45em;content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
 .hero h1{font-size:clamp(2.4rem,6vw,4.1rem);font-weight:800;letter-spacing:-.025em;margin-top:20px}
 .hero h1 em{font-style:normal;color:var(--accent)}
 .lead{font-size:1.12rem;color:var(--muted);max-width:34em;margin-top:20px}
@@ -91,6 +103,18 @@ main{padding-block:56px 64px}
   .wire.d2{animation-delay:.6s}.wire.d3{animation-delay:1.2s}
   @keyframes flow{to{background-position:0 20px,0 0}}
 }
+
+.hero-top{display:flex;align-items:center;gap:18px}
+.avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--surface);box-shadow:var(--shadow);background:var(--sunk)}
+@media (max-width:640px){.avatar{width:64px;height:64px}.hero-top{gap:12px;align-items:flex-start}.pill{font-size:.72rem;padding:7px 11px}}
+.hiw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.hiw .card{display:flex;flex-direction:column;gap:12px;padding:22px}
+.hiw p{color:var(--muted);font-size:.9rem}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skills .card{padding:20px}
+.skills h3{font-size:.98rem;margin-bottom:12px}
+@media (max-width:960px){.hiw,.skills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.hiw,.skills{grid-template-columns:1fr}}
 
 /* strip + stats */
 .strip{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;align-items:center;padding:22px 0;border-block:1px solid var(--line)}
@@ -278,15 +302,19 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
   <header class="hero">
     <div>
-      <span class="pill">Available for full-time &amp; freelance roles</span>
+      <div class="hero-top">
+        <img class="avatar" src="/headshot.jpg" alt="Sajid Rasheed" width="88" height="88" onerror="this.remove()">
+        <span class="pill">Open to full-time roles · remote (US &amp; worldwide) or onsite in Lahore / Karachi · also taking freelance projects</span>
+      </div>
       <h1>CRM &amp; AI automation that makes sure <em>no lead is missed.</em></h1>
-      <p class="lead">I build CRM setups, lead-source integrations and AI agents that make sure every lead gets a fast reply, using GoHighLevel, Follow Up Boss, Zapier and n8n.</p>
+      <p class="lead">I build CRM setups, lead-source integrations and AI agents that make sure every lead gets a fast reply, mainly for US real estate teams, investors and lenders, using Follow Up Boss, GoHighLevel, Zapier, Make.com and n8n.</p>
       <div class="cta">
         <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
-        <a class="btn ghost" href="#ghl">See what I build</a>
+        <a class="btn ghost" href="/Sajid-Rasheed-Resume.pdf" target="_blank" rel="noopener">Download resume</a>
+        <a class="btn ghost" href="#projects">See what I build</a>
       </div>
       <div class="facts">
-        <span>📍 Lahore, Pakistan</span><span>💼 CRM &amp; AI Automation Specialist at TechnStack</span><span>🌍 Remote · open to relocation</span>
+        <span>📍 Lahore, Pakistan</span><span>💼 CRM &amp; AI Automation Specialist</span><span>🌍 Remote · open to relocation</span>
       </div>
     </div>
 
@@ -306,7 +334,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
   <section class="strip" aria-label="Platforms">
     <p>Platforms I build on</p>
-    <span>GoHighLevel</span><span>Follow Up Boss</span><span>Zapier</span><span>n8n</span><span>Make.com</span><span>OpenAI</span><span>Claude + MCP</span><span>Gemini</span><span>Twilio</span>
+    <span>GoHighLevel</span><span>Follow Up Boss</span><span>Zapier</span><span>n8n</span><span>Make.com</span><span>OpenAI</span><span>Claude</span><span>Claude Code</span><span>MCP</span><span>Gemini</span><span>Twilio</span>
   </section>
 
   <section class="stats" aria-label="At a glance">
@@ -519,7 +547,8 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div>
         <p class="sub">What I do in n8n</p>
         <div class="caps">
-          <div class="cap"><div><h4>Claude + MCP for your CRM</h4><p>I connect Claude to Follow Up Boss and GoHighLevel through MCP, so a team can find leads, update records and pull reports by asking in plain English.</p></div></div>
+          <div class="cap"><div><h4>Claude + MCP for your CRM</h4><p>Connect Follow Up Boss and GoHighLevel to Claude through an MCP server, so a team can find leads, update records and pull reports in plain English.</p></div></div>
+          <div class="cap"><div><h4>Claude Code</h4><p>Build and debug MCP servers, scripts and API integrations faster with Claude Code.</p></div></div>
           <div class="cap"><div><h4>AI agents</h4><p>Agents with memory and tools on OpenAI, Claude and Gemini that qualify leads and take actions.</p></div></div>
           <div class="cap"><div><h4>Prompt engineering</h4><p>Prompts that keep agents on task, in the right tone, and return clean structured output.</p></div></div>
           <div class="cap"><div><h4>Knowledge-base chatbots</h4><p>Chatbots that answer from the company's own documents using vector stores (RAG).</p></div></div>
@@ -556,7 +585,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="head">
       <p class="eyebrow">Projects</p>
       <h2>Systems I've built, step by step</h2>
-      <p>Cards marked "Real-world build" are based on the kinds of systems I deliver, rewritten so no business, person or data can be identified. Cards marked "Sample build" show systems I build using the same methods.</p>
+      <p>Client work is confidential, so "Real estate build" cards are written generically, with no client names or identifying details. "Sample build" cards show systems I build using the same methods.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter projects" id="proj-filters"></div>
     <div class="plist" id="proj-list"></div>
@@ -580,7 +609,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 
   <section class="sec" id="process">
     <div class="head">
-      <p class="eyebrow">How I work</p>
+      <p class="eyebrow">Process</p>
       <h2>From messy process to running system</h2>
     </div>
     <div class="steps">
@@ -592,6 +621,33 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     </div>
   </section>
 
+  <section class="sec" id="how-i-work">
+    <div class="head">
+      <p class="eyebrow">How I work</p>
+      <h2>What working with me looks like</h2>
+    </div>
+    <div class="hiw">
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Work in US business hours</h3><p>Available during your working day for calls, questions and live fixes.</p></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Clear updates during every build</h3><p>You always know what's done, what's next and what I need from you.</p></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>Test with real data before going live</h3><p>Real test leads and edge cases run through every workflow first.</p></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></div><h3>Document every workflow and set up error alerts</h3><p>Each workflow is written down, and failures send an alert so they get fixed fast.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="skills">
+    <div class="head">
+      <p class="eyebrow">Skills</p>
+      <h2>Tools and skills</h2>
+    </div>
+    <div class="skills">
+      <div class="card"><h3>CRM</h3><div class="chips"><span>Follow Up Boss</span><span>GoHighLevel</span><span>HubSpot</span><span>CRM migration &amp; data cleanup</span></div></div>
+      <div class="card"><h3>Automation</h3><div class="chips"><span>Zapier</span><span>Make.com</span><span>n8n</span><span>REST APIs</span><span>Webhooks</span><span>JavaScript in n8n</span><span>Error handling &amp; monitoring</span></div></div>
+      <div class="card"><h3>AI</h3><div class="chips"><span>Claude</span><span>Claude Code</span><span>MCP</span><span>OpenAI</span><span>Gemini</span><span>Prompt engineering</span><span>AI agents &amp; chatbots</span><span>Voice agents (VAPI, Retell)</span></div></div>
+      <div class="card"><h3>Lead sources</h3><div class="chips"><span>Meta Lead Ads</span><span>Websites &amp; forms</span><span>Zillow</span><span>Realtor.com</span><span>Text marketing (Smarter Contact, Launch Control)</span><span>Cold-calling dialers</span></div></div>
+      <div class="card"><h3>Documents &amp; projects</h3><div class="chips"><span>DocuSign</span><span>PandaDoc</span><span>ClickUp</span><span>Airtable</span><span>Google Drive</span></div></div>
+      <div class="card"><h3>Other</h3><div class="chips"><span>Websites</span><span>Documentation</span><span>Python basics</span></div></div>
+    </div>
+  </section>
 
   <section class="sec" id="experience">
     <div class="head">
@@ -720,7 +776,7 @@ const N8N = [
 const TOOLKIT = {
   "CRM":["GoHighLevel","Follow Up Boss","HubSpot","Salesforce","Pipedrive","Airtable","Zoho CRM","kvCORE","Keap"],
   "Automation":["Zapier","n8n","Make.com","Native CRM integrations","Power Automate"],
-  "AI":["OpenAI","Claude","Claude Code","MCP (Model Context Protocol)","Gemini","Prompt engineering","AI agents","Chatbots","AI voice agents (VAPI, Retell AI)"],
+  "AI":["OpenAI","Claude","Claude Code","MCP","Gemini","Prompt engineering","AI agents","Chatbots","AI voice agents (VAPI, Retell AI)"],
   "Lead sources":["Smarter Contact","Launch Control","SMS/text marketing","Cold-calling dialers","Meta Lead Ads","Website forms","Twilio","CallRail","Calendly"],
   "Documents & projects":["PandaDoc","DocuSign","Google Drive","ClickUp","Google Sheets","Slack","Asana","Notion"],
   "Technical":["REST APIs","Webhooks","JavaScript","JSON","SQL","Python fundamentals","Excel","Error handling"],
@@ -728,7 +784,7 @@ const TOOLKIT = {
 
 /* ---- Projects: k = t trigger, a action, f logic/filter, ai AI step, r result ---- */
 const PROJECTS = [
-  {cat:"Zapier", kind:"Real-world build", featured:true, title:"Hot SMS leads into Follow Up Boss with round-robin assignment",
+  {cat:"Zapier", kind:"Real estate build", featured:true, title:"Hot SMS leads into Follow Up Boss with round-robin assignment",
    who:"Real estate investors & wholesalers",
    problem:"Teams ran text campaigns in Smarter Contact and Launch Control. Hot replies stayed in the SMS tool until someone copied them into the CRM by hand.",
    built:["Zap triggers the moment a lead is marked Hot","Maps phone, property address, campaign and reply into FUB fields","Searches FUB first so no duplicate people are created","FUB lead flow assigns acquisition reps by round robin and starts the seller action plan"],
@@ -738,7 +794,23 @@ const PROJECTS = [
      {branch:[{label:"New lead",steps:[["a","FUB","Create person, tag source + campaign"]]},{label:"Already exists",steps:[["a","FUB","Update person, add reply as note"]]}]},
      ["a","FUB lead flow","Round robin to acquisition rep"],["r","Result","Action plan started, rep notified"]]},
 
-  {cat:"Zapier", kind:"Real-world build", title:"Closed deal → PandaDoc contract filled and sent automatically",
+  {cat:"Follow Up Boss", kind:"Real estate build", featured:true, title:"Complete Follow Up Boss setup for an investor team",
+   who:"Investor & wholesaler teams",
+   problem:"Leads from SMS, dialers, website and ads arrived in different ways, with no clear owner or follow-up plan.",
+   built:["Connected every lead source with native integrations and Zapier","Lead flow rules per source, round robin across acquisition reps","Unclaimed leads re-assigned or moved to a lead pond","Action plans by stage, daily smart lists and a deal pipeline to closing"],
+   tools:["Follow Up Boss","Zapier","SMS tools","Dialers","Meta Lead Ads"],
+   outcome:"Every lead has an owner, a next step and a place in the pipeline.",
+   flow:[["t","Lead sources","SMS · dialer · website · Meta"],["a","FUB lead flow","Rules per source"],["a","Round robin","Assign acquisition rep"],["f","Not contacted?","Re-assign or lead pond"],["a","Action plans","By stage: new, hot, nurture"],["a","Smart lists","Daily call lists"],["r","Deal pipeline","Offer → contract → closed"]]},
+
+  {cat:"GoHighLevel", kind:"Real estate build", featured:true, title:"GoHighLevel pipeline and follow-up for a wholesaler",
+   who:"Real estate wholesalers",
+   problem:"Seller leads had no clear stages, and follow-up depended on memory.",
+   built:["Hot leads from SMS and dialer tools pushed into GHL with Zapier","Pipeline: New → Contacted → Offer made → Under contract → Closed","Stage triggers create tasks and send follow-up texts","Under contract sends the PandaDoc contract through Zapier"],
+   tools:["GoHighLevel","Zapier","PandaDoc","SMS tools"],
+   outcome:"Clear pipeline, automatic follow-up, and contracts sent on time.",
+   flow:[["t","Zapier","Hot lead from SMS / dialer"],["a","GHL pipeline","New → Contacted → Offer"],["a","GHL workflow","Tasks + follow-up texts per stage"],["a","Zapier","Under contract → PandaDoc"],["r","Closed","Drive folder + team notified"]]},
+
+  {cat:"Zapier", kind:"Real estate build", featured:true, title:"Closed deal → PandaDoc contract filled and sent automatically",
    who:"Real estate teams",
    problem:"When a deal moved to contract, someone retyped names, property details and price into the contract template.",
    built:["Stage change in Follow Up Boss starts the Zap","Pulls person and deal fields and maps them into PandaDoc template tokens","Sends the document for e-signature","When signed: saves the PDF to Google Drive and updates the FUB stage"],
@@ -747,7 +819,33 @@ const PROJECTS = [
    flow:[["t","FUB","Deal stage → \"Under contract\""],["a","Zapier","Get person + deal fields"],["a","PandaDoc","Create from template, map fields"],["a","PandaDoc","Send for e-signature"],
      ["t","PandaDoc","Document completed"],["r","Google Drive + FUB","Signed PDF saved, stage updated"]]},
 
-  {cat:"Zapier", kind:"Real-world build", title:"Cold-calling dialer outcomes routed into Follow Up Boss",
+  {cat:"AI agents", kind:"Real estate build", featured:true, title:"AI SMS lead qualification agent",
+   who:"Real estate investors",
+   problem:"Reps spent hours texting back and forth with sellers who were not ready to sell.",
+   built:["Webhook receives each seller reply","n8n AI agent (OpenAI / Claude) asks about motivation, timeline, condition and price, with memory per phone number","Classifies the lead as Hot, Warm or Cold","Hot leads go to FUB and a rep with a conversation summary"],
+   tools:["n8n","OpenAI","Claude","Follow Up Boss","SMS tool"],
+   outcome:"Reps only talk to qualified sellers, with the background already summarized.",
+   flow:[["t","Webhook","Seller replies to text"],["ai","n8n AI agent","Qualifying questions with memory"],["f","Classify","Hot / Warm / Cold"],
+     {branch:[{label:"Hot",steps:[["a","FUB","Create + assign rep"]]},{label:"Warm",steps:[["a","FUB","Nurture action plan"]]},{label:"Cold",steps:[["a","SMS tool","Tag, stop texting"]]}]},
+     ["r","Rep","Gets conversation summary"]]},
+
+  {cat:"n8n", kind:"Sample build", featured:true, title:"Workflow health monitor for Zapier and n8n",
+   who:"Teams running many automations",
+   problem:"Failed automations were noticed days later, after leads were already lost.",
+   built:["n8n checks for failed Zapier and n8n runs every hour","Groups errors by workflow and step","Posts a Slack alert with the error and a link","Logs incidents to Google Sheets"],
+   tools:["n8n","Zapier","Slack","Google Sheets"],
+   outcome:"Problems are found and fixed within the hour.",
+   flow:[["t","n8n Schedule","Every hour"],["a","n8n","Check failed runs"],["f","Errors found?","Group by workflow"],["a","Slack","Alert with details"],["r","Google Sheets","Incident logged"]]},
+
+  {cat:"AI agents", kind:"Sample build", featured:true, title:"Manage Follow Up Boss and GoHighLevel with Claude through MCP",
+   who:"Real estate admins and team leads",
+   problem:"Admins and team leads spend hours clicking through the CRM for routine work: finding leads, updating contacts, moving deals and pulling reports.",
+   built:["Connected Follow Up Boss and GoHighLevel to Claude through an MCP server","Team can ask in plain English: \"Show Meta leads not contacted in 48 hours\", \"Move this deal to Under Contract\", \"Add a note and assign to Sarah\", \"Summarize this week's pipeline\"","Permissions limited to the actions the team actually needs"],
+   tools:["Claude","MCP","Follow Up Boss","GoHighLevel"],
+   outcome:"Routine CRM admin done in seconds with simple prompts instead of manual clicks.",
+   flow:[["t","Team prompt","Asks in plain English"],["ai","Claude","Understands the request"],["a","MCP server","Picks the allowed action"],["a","FUB / GHL API","Reads or updates the CRM"],["r","Result","Back in chat"]]},
+
+  {cat:"Zapier", kind:"Real estate build", title:"Cold-calling dialer outcomes routed into Follow Up Boss",
    who:"Investor call teams",
    problem:"Callers set dispositions in the dialer, but the CRM never knew which leads were interested or needed a callback.",
    built:["Zap triggers on every saved call disposition","Zapier Paths split the flow by outcome","Interested leads become Hot in FUB and get assigned","Callbacks create a dated task; dead leads are tagged and removed from lists"],
@@ -757,7 +855,7 @@ const PROJECTS = [
      {branch:[{label:"Interested",steps:[["a","FUB","Stage \"Hot\", assign rep"]]},{label:"Callback",steps:[["a","FUB","Task on callback date"]]},{label:"Not interested",steps:[["a","FUB","Tag, remove from list"]]}]},
      ["r","Result","CRM matches the dialer"]]},
 
-  {cat:"Zapier", kind:"Real-world build", title:"Won deal → DocuSign → ClickUp onboarding",
+  {cat:"Zapier", kind:"Real estate build", title:"Won deal → DocuSign → ClickUp onboarding",
    who:"Service businesses",
    problem:"After a deal was won, the agreement, client folder and onboarding tasks were all set up by hand.",
    built:["Pipedrive won deal triggers the Zap","DocuSign envelope created from a template with deal fields","On completion: Google Drive client folder created and PDF saved","ClickUp onboarding tasks created and assigned"],
@@ -765,7 +863,7 @@ const PROJECTS = [
    outcome:"Every new client gets the same onboarding, started the minute the agreement is signed.",
    flow:[["t","Pipedrive","Deal marked Won"],["a","DocuSign","Envelope from template"],["t","DocuSign","Envelope completed"],["a","Google Drive","Create client folder, save PDF"],["a","ClickUp","Create onboarding tasks"],["r","Slack","Team notified"]]},
 
-  {cat:"Zapier", kind:"Real-world build", title:"Meta and website leads routed to the right CRM",
+  {cat:"Zapier", kind:"Real estate build", title:"Meta and website leads routed to the right CRM",
    who:"Multi-brand businesses",
    problem:"Leads from several forms and ad accounts needed to reach different CRMs and owners.",
    built:["One Zap catches Meta Lead Ads and website form leads","Paths route by form or brand","Creates HubSpot contacts + deals, or Salesforce leads with an owner","Logs every lead to Google Sheets for reporting"],
@@ -799,25 +897,7 @@ const PROJECTS = [
    outcome:"The team starts every day with up-to-date numbers.",
    flow:[["t","n8n Schedule","Every morning"],["a","n8n HTTP","Pull deals from CRM API"],["a","n8n Code","Totals per stage"],["a","Google Sheets","Update dashboard"],["r","Slack","Daily summary posted"]]},
 
-  {cat:"AI agents", kind:"Sample build", featured:true, title:"Manage Follow Up Boss and GoHighLevel from Claude with MCP",
-   who:"Real estate teams and agency owners",
-   problem:"Finding leads, fixing records and pulling numbers meant clicking through CRM screens, filters and exports.",
-   built:["MCP servers connect Claude to the Follow Up Boss and GoHighLevel APIs","Claude can search people, read notes, update stages and tags, and create tasks","Bulk cleanup and reports run from a plain-English request","Write actions are reviewed before they run, and API keys stay out of the chat"],
-   tools:["Claude","Claude Code","MCP","Follow Up Boss API","GoHighLevel API"],
-   outcome:"CRM questions and cleanup that took an hour of clicking are done in one request.",
-   flow:[["t","Team member","Asks Claude in plain English"],["ai","Claude","Plans the steps"],["a","MCP server","Calls FUB / GHL API"],["f","Review","Confirm any write actions"],["r","Result","Answer, report or updated records"]]},
-
-  {cat:"AI agents", kind:"Real-world build", featured:true, title:"AI SMS lead qualification agent",
-   who:"Real estate investors",
-   problem:"Reps spent hours texting back and forth with sellers who were not ready to sell.",
-   built:["Webhook receives each seller reply","n8n AI agent (OpenAI / Claude) asks about motivation, timeline, condition and price, with memory per phone number","Classifies the lead as Hot, Warm or Cold","Hot leads go to FUB and a rep with a conversation summary"],
-   tools:["n8n","OpenAI","Claude","Follow Up Boss","SMS tool"],
-   outcome:"Reps only talk to qualified sellers, with the background already summarized.",
-   flow:[["t","Webhook","Seller replies to text"],["ai","n8n AI agent","Qualifying questions with memory"],["f","Classify","Hot / Warm / Cold"],
-     {branch:[{label:"Hot",steps:[["a","FUB","Create + assign rep"]]},{label:"Warm",steps:[["a","FUB","Nurture action plan"]]},{label:"Cold",steps:[["a","SMS tool","Tag, stop texting"]]}]},
-     ["r","Rep","Gets conversation summary"]]},
-
-  {cat:"AI agents", kind:"Real-world build", title:"Customer support chatbot with company knowledge",
+  {cat:"AI agents", kind:"Real estate build", title:"Customer support chatbot with company knowledge",
    who:"Any business",
    problem:"The team answered the same customer questions every day.",
    built:["Website chat sends messages to n8n","AI agent answers from the company's own documents","Unclear questions are handed to a person in Slack","Conversations are logged to the CRM"],
@@ -827,29 +907,13 @@ const PROJECTS = [
      {branch:[{label:"Yes",steps:[["a","Chat","Reply to customer"]]},{label:"No",steps:[["a","Slack","Hand off to a person"]]}]},
      ["r","CRM","Conversation logged"]]},
 
-  {cat:"AI agents", kind:"Real-world build", title:"Internal operations assistant in Slack",
+  {cat:"AI agents", kind:"Real estate build", title:"Internal operations assistant in Slack",
    who:"Operations teams",
    problem:"Staff interrupted each other to find leads, create tasks or look up processes.",
    built:["Slack message starts the n8n agent","Agent uses tools: search FUB, create ClickUp task, look up SOPs","Replies in the same Slack thread"],
    tools:["n8n","Gemini","Slack","Follow Up Boss","ClickUp"],
    outcome:"Quick answers and tasks without leaving Slack.",
    flow:[["t","Slack","Message to the bot"],["ai","n8n AI agent","Decides which tool to use"],["a","Tools","FUB search · ClickUp task · SOP lookup"],["r","Slack","Reply in thread"]]},
-
-  {cat:"Follow Up Boss", kind:"Real-world build", featured:true, title:"Complete Follow Up Boss setup for an investor team",
-   who:"Investor & wholesaler teams",
-   problem:"Leads from SMS, dialers, website and ads arrived in different ways, with no clear owner or follow-up plan.",
-   built:["Connected every lead source with native integrations and Zapier","Lead flow rules per source, round robin across acquisition reps","Unclaimed leads re-assigned or moved to a lead pond","Action plans by stage, daily smart lists and a deal pipeline to closing"],
-   tools:["Follow Up Boss","Zapier","SMS tools","Dialers","Meta Lead Ads"],
-   outcome:"Every lead has an owner, a next step and a place in the pipeline.",
-   flow:[["t","Lead sources","SMS · dialer · website · Meta"],["a","FUB lead flow","Rules per source"],["a","Round robin","Assign acquisition rep"],["f","Not contacted?","Re-assign or lead pond"],["a","Action plans","By stage: new, hot, nurture"],["a","Smart lists","Daily call lists"],["r","Deal pipeline","Offer → contract → closed"]]},
-
-  {cat:"GoHighLevel", kind:"Real-world build", featured:true, title:"GoHighLevel pipeline and follow-up for a wholesaler",
-   who:"Real estate wholesalers",
-   problem:"Seller leads had no clear stages, and follow-up depended on memory.",
-   built:["Hot leads from SMS and dialer tools pushed into GHL with Zapier","Pipeline: New → Contacted → Offer made → Under contract → Closed","Stage triggers create tasks and send follow-up texts","Under contract sends the PandaDoc contract through Zapier"],
-   tools:["GoHighLevel","Zapier","PandaDoc","SMS tools"],
-   outcome:"Clear pipeline, automatic follow-up, and contracts sent on time.",
-   flow:[["t","Zapier","Hot lead from SMS / dialer"],["a","GHL pipeline","New → Contacted → Offer"],["a","GHL workflow","Tasks + follow-up texts per stage"],["a","Zapier","Under contract → PandaDoc"],["r","Closed","Drive folder + team notified"]]},
 
   {cat:"GoHighLevel", kind:"Sample build", title:"GoHighLevel lead-to-booking system for any business",
    who:"Home services, clinics, coaches, local businesses",
@@ -861,7 +925,6 @@ const PROJECTS = [
      {branch:[{label:"Booked",steps:[["a","GHL","Reminders 24h + 1h"]]},{label:"No reply",steps:[["a","GHL","Long-term nurture"]]}]},
      ["r","After the job","Review request sent"]]},
 
-  /* ---------- Real estate ---------- */
   {cat:"Follow Up Boss", kind:"Sample build", title:"Zillow and Realtor.com leads auto-tagged and assigned in FUB",
    who:"Real estate agents & teams",
    problem:"Portal leads arrived without consistent tags, so the wrong agent often got the lead.",
@@ -904,7 +967,6 @@ const PROJECTS = [
    outcome:"Agent and lender work from the same up-to-date information.",
    flow:[["t","FUB","Tag \"Needs pre-approval\""],["a","Zapier","Create lead in lender CRM"],["t","Lender CRM","Status changed"],["a","FUB","Add status note"],["r","Agent","Notified: pre-approved"]]},
 
-  /* ---------- Zapier / Make.com ---------- */
   {cat:"Make.com", kind:"Sample build", title:"Multi-step lead routing scenario in Make.com",
    who:"Sales teams",
    problem:"Lead routing needed many conditions that were expensive and hard to manage as separate Zaps.",
@@ -951,7 +1013,6 @@ const PROJECTS = [
    outcome:"A clean move to the new CRM with history kept.",
    flow:[["t","Old CRM","Export contacts + notes"],["a","Google Sheets","Map + clean fields"],["f","Check","Duplicates removed"],["a","Make.com","Import through API"],["r","New CRM","Counts verified"]]},
 
-  /* ---------- n8n & AI ---------- */
   {cat:"AI agents", kind:"Sample build", title:"AI call summary saved to the CRM",
    who:"Sales & acquisition teams",
    problem:"Reps wrote call notes from memory, and important details were missed.",
@@ -978,15 +1039,6 @@ const PROJECTS = [
    outcome:"Reps start every call with the property facts in front of them.",
    flow:[["t","CRM","New lead with address"],["a","n8n HTTP","Property data API"],["a","n8n","Map JSON to fields"],["r","CRM","Property details on lead"]]},
 
-  {cat:"n8n", kind:"Sample build", title:"Workflow health monitor for Zapier and n8n",
-   who:"Teams running many automations",
-   problem:"Failed automations were noticed days later, after leads were already lost.",
-   built:["n8n checks for failed Zapier and n8n runs every hour","Groups errors by workflow and step","Posts a Slack alert with the error and a link","Logs incidents to Google Sheets"],
-   tools:["n8n","Zapier","Slack","Google Sheets"],
-   outcome:"Problems are found and fixed within the hour.",
-   flow:[["t","n8n Schedule","Every hour"],["a","n8n","Check failed runs"],["f","Errors found?","Group by workflow"],["a","Slack","Alert with details"],["r","Google Sheets","Incident logged"]]},
-
-  /* ---------- GoHighLevel ---------- */
   {cat:"GoHighLevel", kind:"Sample build", title:"GoHighLevel snapshot for fast client launches",
    who:"Marketing agencies",
    problem:"Every new client account was built from scratch.",
@@ -1011,8 +1063,7 @@ const PROJECTS = [
    outcome:"Old leads turn into new conversations and appointments.",
    flow:[["t","GHL","Leads inactive 90+ days"],["a","GHL","Reactivation text"],["ai","GHL AI bot","Handles replies"],["f","Interested?","Qualify"],["r","Pipeline","Back in pipeline + task"]]},
 
-  /* ---------- Voice AI ---------- */
-  {cat:"Voice AI", kind:"Sample build", featured:true, title:"VAPI outbound voice agent that qualifies and books leads",
+  {cat:"Voice AI", kind:"Sample build", title:"VAPI outbound voice agent that qualifies and books leads",
    who:"Real estate investors, agents and service businesses",
    problem:"New leads went cold because the team couldn't call every lead within minutes.",
    built:["New CRM lead starts an n8n workflow that places a VAPI outbound call","Voice agent asks qualifying questions with a tuned prompt","Function calls check the calendar and book during the call","End-of-call webhook sends transcript and summary back to the CRM"],
@@ -1041,6 +1092,7 @@ const PROJECTS = [
    flow:[["t","n8n Schedule","Day before appointment"],["ai","Voice agent","Confirm or reschedule"],
      {branch:[{label:"Confirmed",steps:[["a","CRM","Mark confirmed"]]},{label:"Reschedule",steps:[["a","Calendar","Move appointment"]]}]},
      ["t","Calendar","No-show"],["r","Voice agent","Rebooking call"]]},
+
 ];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -1082,7 +1134,7 @@ function renderProjects(cat){
   const limited = cat==="All" && !showAll;
   const shown = limited ? list.filter(p => p.featured) : list;
   moreBtn.parentElement.hidden = cat!=="All";
-  moreBtn.textContent = showAll ? 'Show fewer' : `See all ${list.length} builds`;
+  moreBtn.textContent = showAll ? 'Show fewer builds' : `See all builds (${list.length - shown.length} more)`;
   moreBtn.setAttribute('aria-expanded', showAll);
   projBox.innerHTML = shown.map(p => `
   <article class="pcard">
