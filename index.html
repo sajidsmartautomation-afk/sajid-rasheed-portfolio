@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sajid Rasheed · Automation Portfolio</title>
-<meta name="description" content="Sajid Rasheed, CRM & AI Automation Specialist in Lahore. GoHighLevel, Follow Up Boss, Zapier, n8n, Make.com and AI agents.">
+<title>Sajid Rasheed · Real Estate CRM &amp; AI Automation</title>
+<meta name="description" content="Sajid Rasheed: Follow Up Boss, GoHighLevel and Zapier expert for US real estate. I connect every lead source to your CRM and build AI agents, so no lead is missed.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sajid-rasheed-portfolio.vercel.app/">
 <meta property="og:title" content="Sajid Rasheed · CRM &amp; AI Automation">
-<meta property="og:description" content="CRM setups, lead-source integrations and AI agents for US real estate teams, investors and lenders, using Follow Up Boss, GoHighLevel, Zapier, n8n and Claude.">
+<meta property="og:description" content="Follow Up Boss, GoHighLevel and Zapier expert for US real estate. I connect every lead source to your CRM and build AI agents, so no lead is missed.">
 <meta property="og:image" content="https://sajid-rasheed-portfolio.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Sajid Rasheed, CRM &amp; AI Automation">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sajid Rasheed · CRM &amp; AI Automation">
-<meta name="twitter:description" content="CRM setups, lead-source integrations and AI agents for US real estate teams, investors and lenders.">
+<meta name="twitter:description" content="Follow Up Boss, GoHighLevel, Zapier and AI automation for US real estate teams, investors and lenders.">
 <meta name="twitter:image" content="https://sajid-rasheed-portfolio.vercel.app/og-image.png">
 <link rel="canonical" href="https://sajid-rasheed-portfolio.vercel.app/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -116,6 +116,27 @@ main{padding-block:56px 64px}
 .skills h3{font-size:.98rem;margin-bottom:12px}
 @media (max-width:960px){.hiw,.skills{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.hiw,.skills{grid-template-columns:1fr}}
+
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.pillar{display:flex;flex-direction:column;gap:12px;padding:26px}
+.pillar .top{display:flex;align-items:center;gap:12px}
+.pillar .role{font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.pillar > p{color:var(--muted);font-size:.95rem}
+.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.9rem}
+.checks li{position:relative;padding-left:20px}
+.checks li::before{content:"";position:absolute;left:2px;top:.45em;width:9px;height:5px;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg)}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wall .card{padding:20px}
+.wall h3{font-size:.98rem;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
+.wall h3 small{font:400 .75rem var(--mono);color:var(--muted)}
+.into{margin-top:4px;padding:16px 20px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.into b{font-weight:700}
+.who3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.who3 .card{display:flex;flex-direction:column;gap:12px;padding:24px}
+.who3 .pain{color:var(--muted);font-size:.92rem}
+.who3 .checks{grid-template-columns:1fr}
+@media (max-width:960px){.pillars,.who3{grid-template-columns:1fr}.wall{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.wall{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.pillar{padding:20px}}
 
 /* strip + stats */
 .strip{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;align-items:center;padding:22px 0;border-block:1px solid var(--line)}
@@ -312,7 +333,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <div class="inner">
     <a class="brand" href="#top"><span class="mark">SR</span>Sajid Rasheed</a>
     <div class="links">
-      <a href="#results">Results</a><a href="#services">Services</a><a href="#projects">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a>
+      <a href="#expertise">Expertise</a><a href="#lead-sources">Lead sources</a><a href="#who">Who I help</a><a href="#projects">Work</a><a href="#experience">Experience</a>
     </div>
     <div style="display:flex;gap:8px"><a class="btn sm ghost" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a call</a><a class="btn sm" href="#contact">Hire me</a></div>
   </div>
@@ -324,35 +345,35 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <header class="hero">
     <div>
       <img class="avatar" src="/headshot.jpg" alt="Sajid Rasheed" width="88" height="88" onerror="this.remove()">
-      <h1>CRM &amp; AI automation that makes sure <em>no lead is missed.</em></h1>
-      <p class="lead">I build CRM setups, integrations and AI agents so every lead gets a fast reply, mainly for US real estate teams, investors and lenders.</p>
+      <h1>I connect every real estate lead to your CRM, so <em>no lead is missed.</em></h1>
+      <p class="lead">Follow Up Boss, GoHighLevel and Zapier expert for US real estate agents, teams, investors, wholesalers and lenders. I also build AI agents that qualify leads and run your CRM admin.</p>
       <div class="cta">
         <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
         <a class="btn ghost" href="/Sajid-Rasheed-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
         <a class="textlink" href="#projects">See my work <span aria-hidden="true">→</span></a>
       </div>
       <div class="facts">
-        <span>📍 Lahore, Pakistan</span><span>💼 CRM &amp; AI Automation Specialist</span><span>🌍 Remote · open to relocation</span>
+        <span>📍 Lahore, Pakistan</span><span>🏠 Real estate CRM &amp; AI automation</span><span>🌍 Remote · US business hours</span>
       </div>
     </div>
 
     <div class="run" aria-label="Example automation run">
-      <div class="run-head"><span>new-lead-intake · Zapier + FUB</span><span class="ok">● Succeeded</span></div>
+      <div class="run-head"><span>new-lead-intake · Follow Up Boss</span><span class="ok">● Succeeded</span></div>
       <div class="run-body">
-        <div class="node t"><b>Trigger</b><span>New lead from Meta Lead Ads</span><small>0.0s</small></div>
+        <div class="node t"><b>Trigger</b><span>New Zillow buyer inquiry</span><small>0.0s</small></div>
         <div class="wire"></div>
-        <div class="node"><b>Zapier</b><span>Create person in Follow Up Boss, tag source</span><small>1.2s</small></div>
+        <div class="node"><b>FUB</b><span>Create person, tag source, price + area</span><small>1.2s</small></div>
         <div class="wire d2"></div>
-        <div class="node"><b>FUB</b><span>Route to agent, start action plan</span><small>2.0s</small></div>
+        <div class="node"><b>Lead flow</b><span>Round robin to agent, start action plan</span><small>2.0s</small></div>
         <div class="wire d3"></div>
         <div class="node r"><b>Result</b><span>Lead gets a text, agent gets a task</span><small>&lt; 1 min</small></div>
       </div>
     </div>
   </header>
 
-  <section class="strip" aria-label="Platforms">
-    <p>Platforms I build on</p>
-    <span>GoHighLevel</span><span>Follow Up Boss</span><span>Zapier</span><span>n8n</span><span>Make.com</span><span>OpenAI</span><span>Claude</span><span>Claude Code</span><span>MCP</span><span>Gemini</span><span>Twilio</span>
+  <section class="strip" aria-label="Main tools">
+    <p>Main tools</p>
+    <span>Follow Up Boss</span><span>GoHighLevel</span><span>Zapier</span><span>n8n</span><span>Claude + MCP</span><span>OpenAI</span><span>Zillow</span><span>Realtor.com</span><span>PandaDoc</span><span>DocuSign</span>
   </section>
 
   <section class="stats" aria-label="At a glance">
@@ -365,48 +386,77 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <section class="sec" id="results">
     <div class="head">
       <p class="eyebrow">Results</p>
-      <h2>What I deliver for your business</h2>
+      <h2>What your team gets</h2>
     </div>
     <div class="hiw">
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Every new lead gets a fast reply</h3><p>Leads from ads, portals, texts and forms land in the CRM, go to the right rep and get an instant text, day or night.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>No lead lost between tools</h3><p>SMS tools, dialers, CRMs and e-signature stay in sync, so nothing depends on someone copying data by hand.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Less manual admin</h3><p>Contracts, onboarding, reports and data entry run on their own, and your team can manage the CRM in plain English.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Problems caught early</h3><p>Live workflows are monitored with error alerts, so a failed step gets fixed before leads are lost.</p></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Every lead gets a fast reply</h3><p>Portal, ad, text and website leads land in the CRM, go to the right agent and get an instant text, day or night.</p></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>No lead lost between tools</h3><p>SMS tools, dialers, Follow Up Boss, GoHighLevel and e-signature stay in sync. No copy-paste, no duplicates.</p></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Less admin for agents</h3><p>Contracts, deal folders, call notes and CRM updates happen on their own, so agents spend time on calls.</p></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Problems caught early</h3><p>Live Zaps and workflows are monitored with alerts, so a failed step gets fixed before a lead is lost.</p></div>
     </div>
   </section>
 
-  <section class="sec" id="services">
+  <section class="sec" id="expertise">
     <div class="head">
-      <p class="eyebrow">Services</p>
-      <h2>What I can set up for you</h2>
+      <p class="eyebrow">Expertise</p>
+      <h2>Four things I do really well</h2>
     </div>
-    <div class="services">
-      <article class="card svc">
-        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div>
-        <h3>GoHighLevel setup &amp; automation</h3>
-        <p>Pipelines, workflows, calendars and follow-up sequences, so every lead is contacted, booked and reminded automatically.</p>
-      </article>
-      <article class="card svc">
-        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
+    <div class="pillars">
+      <article class="card pillar">
+        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><span class="role">Follow Up Boss expert</span></div>
         <h3>Follow Up Boss for real estate</h3>
-        <p>Lead flow, round-robin routing, action plans and smart lists, so every lead has an owner and a next step.</p>
+        <p>Every lead source connected, routed to the right agent and followed up until it closes.</p>
+        <ul class="checks"><li>Lead sources by API + email parsing</li><li>Lead flow rules by source, price, area</li><li>Round robin, first-to-claim, lead ponds</li><li>Action plans for buyers, sellers, investors</li><li>Smart lists and daily call lists</li><li>Deal pipelines to closing</li><li>Tags, stages and custom fields</li><li>Teams, roles and permissions</li></ul>
       </article>
-      <article class="card svc">
-        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
-        <h3>Zapier &amp; Make.com integrations</h3>
-        <p>Meta ads, portals, SMS tools, dialers and e-signature connected to your CRM, so nobody copies data by hand.</p>
+      <article class="card pillar">
+        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><span class="role">Zapier expert</span></div>
+        <h3>Zapier: every tool talks to your CRM</h3>
+        <p>I connect the tools your team already uses to Follow Up Boss and GoHighLevel, in both directions.</p>
+        <ul class="checks"><li>Lead sources into FUB or GHL</li><li>SMS tools and dialers ↔ CRM</li><li>PandaDoc / DocuSign on deal stage</li><li>Google Sheets, Drive, Slack, ClickUp</li><li>Find-or-create, so no duplicates</li><li>Paths, Formatter, webhooks, email parser</li><li>Round robin with Zapier Tables</li><li>Monitoring and error alerts</li></ul>
       </article>
-      <article class="card svc">
-        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></svg></div>
-        <h3>n8n, AI agents &amp; Claude + MCP</h3>
-        <p>AI agents that qualify leads and answer questions, plus Claude connected to your CRM through MCP for plain-English admin.</p>
+      <article class="card pillar">
+        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div><span class="role">GoHighLevel for real estate</span></div>
+        <h3>GoHighLevel for agents and investors</h3>
+        <p>One system for follow-up, booking and re-engagement, set up for how real estate actually sells.</p>
+        <ul class="checks"><li>Buyer, seller and investor pipelines</li><li>SMS + email follow-up sequences</li><li>Missed-call text back</li><li>Calendars, reminders, no-show recovery</li><li>Database reactivation campaigns</li><li>Forms, funnels and landing pages</li><li>Custom triggers for investor workflows</li><li>Snapshots for fast team setups</li></ul>
+      </article>
+      <article class="card pillar">
+        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><span class="role">AI automation</span></div>
+        <h3>AI agents for real estate</h3>
+        <p>AI that qualifies leads, writes CRM notes and lets your team manage the CRM by asking in plain English.</p>
+        <ul class="checks"><li>AI SMS lead qualification (Hot/Warm/Cold)</li><li>Claude + MCP for FUB and GHL</li><li>AI call summaries saved to the CRM</li><li>Voice agents (VAPI, Retell) for speed-to-lead</li><li>n8n workflows and REST APIs</li><li>OpenAI, Claude and Gemini</li></ul>
       </article>
     </div>
   </section>
 
+  <section class="sec" id="lead-sources">
+    <div class="head">
+      <p class="eyebrow">Lead sources &amp; tools</p>
+      <h2>Every lead source, connected</h2>
+      <p>35 lead sources and tools I connect to your CRM, with native integrations, Zapier, webhooks or email parsing.</p>
+    </div>
+    <div class="wall">
+      <div class="card"><h3>Portals<small>5</small></h3><div class="chips"><span>Zillow</span><span>Realtor.com</span><span>Homes.com</span><span>Redfin</span><span>Trulia</span></div></div>
+      <div class="card"><h3>IDX &amp; websites<small>6</small></h3><div class="chips"><span>Ylopo</span><span>Real Geeks</span><span>Sierra Interactive</span><span>BoldTrail (kvCORE)</span><span>Carrot</span><span>WordPress / Elementor forms</span></div></div>
+      <div class="card"><h3>Investor &amp; wholesaler tools<small>7</small></h3><div class="chips"><span>Smarter Contact</span><span>Launch Control</span><span>BatchLeads</span><span>PropStream</span><span>REI Reply</span><span>Cold-calling dialers</span><span>Skip-traced lists</span></div></div>
+      <div class="card"><h3>Ads &amp; calls<small>6</small></h3><div class="chips"><span>Meta Lead Ads</span><span>Google Ads</span><span>CallRail</span><span>Twilio</span><span>Missed calls</span><span>Lead notification emails</span></div></div>
+      <div class="card"><h3>Deals &amp; documents<small>6</small></h3><div class="chips"><span>PandaDoc</span><span>DocuSign</span><span>Google Drive</span><span>Google Sheets</span><span>ClickUp</span><span>Slack</span></div></div>
+      <div class="card"><h3>Booking &amp; other<small>5</small></h3><div class="chips"><span>Calendly</span><span>Typeform / JotForm</span><span>Webinars &amp; open houses</span><span>Referral partners</span><span>CSV imports</span></div></div>
+    </div>
+    <p class="into">→ into <b>Follow Up Boss</b> · <b>GoHighLevel</b> · tagged by source, routed to the right agent, followed up automatically</p>
+  </section>
 
-
-
+  <section class="sec" id="who">
+    <div class="head">
+      <p class="eyebrow">Who I help</p>
+      <h2>Built for how real estate works</h2>
+    </div>
+    <div class="who3">
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Agents &amp; teams</h3><p class="pain">Portal and ad leads arrive in different places, and some wait too long for a first call.</p><ul class="checks"><li>Every source into FUB with the right tags</li><li>Round robin and lead ponds</li><li>Speed-to-lead alerts and re-assignment</li><li>Buyer and seller action plans</li></ul></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3L21 2M17 6l3 3M15 8l2 2"/></svg></div><h3>Investors &amp; wholesalers</h3><p class="pain">Hot replies sit in SMS tools and dialers until someone copies them into the CRM.</p><ul class="checks"><li>Smarter Contact / Launch Control → CRM</li><li>Dialer outcomes written back</li><li>AI SMS qualification</li><li>Offer → contract with PandaDoc or DocuSign</li></ul></div>
+      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z"/></svg></div><h3>Lenders</h3><p class="pain">Agents send buyers by email, and nobody sees the loan status.</p><ul class="checks"><li>Agent referrals straight into the CRM</li><li>Status updates back to the agent</li><li>Document request reminders</li><li>Pre-approval follow-up sequences</li></ul></div>
+    </div>
+  </section>
 
   <!-- ============ PROJECTS ============ -->
   <section class="sec" id="projects">
@@ -435,20 +485,6 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     </div>
   </section>
 
-  <section class="sec" id="skills">
-    <div class="head">
-      <p class="eyebrow">Skills</p>
-      <h2>Tools and skills</h2>
-    </div>
-    <div class="skills">
-      <div class="card"><h3>CRM</h3><div class="chips"><span>Follow Up Boss</span><span>GoHighLevel</span><span>HubSpot</span><span>CRM migration &amp; data cleanup</span></div></div>
-      <div class="card"><h3>Automation</h3><div class="chips"><span>Zapier</span><span>Make.com</span><span>n8n</span><span>REST APIs</span><span>Webhooks</span><span>JavaScript in n8n</span><span>Error handling &amp; monitoring</span></div></div>
-      <div class="card"><h3>AI</h3><div class="chips"><span>Claude</span><span>Claude Code</span><span>MCP</span><span>OpenAI</span><span>Gemini</span><span>Prompt engineering</span><span>AI agents &amp; chatbots</span><span>Voice agents (VAPI, Retell)</span></div></div>
-      <div class="card"><h3>Lead sources</h3><div class="chips"><span>Meta Lead Ads</span><span>Websites &amp; forms</span><span>Zillow</span><span>Realtor.com</span><span>Text marketing (Smarter Contact, Launch Control)</span><span>Cold-calling dialers</span></div></div>
-      <div class="card"><h3>Documents &amp; projects</h3><div class="chips"><span>DocuSign</span><span>PandaDoc</span><span>ClickUp</span><span>Airtable</span><span>Google Drive</span></div></div>
-      <div class="card"><h3>Other</h3><div class="chips"><span>Websites</span><span>Documentation</span><span>Python basics</span></div></div>
-    </div>
-  </section>
 
   <section class="sec" id="experience">
     <div class="head">
@@ -516,12 +552,12 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="hire-head">
       <p class="eyebrow">Hire me</p>
       <h2>Let's make sure <em>no lead is missed.</em></h2>
-      <p>Tell me about your CRM and lead sources. I'll show you what can be automated in Follow Up Boss, GoHighLevel, Zapier, Make.com or n8n.</p>
+      <p>Tell me about your CRM and lead sources. I'll show you what can be automated in Follow Up Boss, GoHighLevel and Zapier.</p>
     </div>
     <div class="hire-grid">
       <div class="offers">
         <div class="offer"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></div><div><h3>Full-time roles <span class="live">Open now</span></h3><p>Remote for US and worldwide teams, or onsite in Lahore / Karachi.</p></div></div>
-        <div class="offer"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><div><h3>Freelance projects</h3><p>CRM setups, lead-source integrations and AI agents for real estate teams, investors, lenders and other lead-driven businesses.</p></div></div>
+        <div class="offer"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><div><h3>Freelance projects</h3><p>Follow Up Boss, GoHighLevel, Zapier and AI builds for real estate agents, teams, investors, wholesalers and lenders.</p></div></div>
         <div class="hire-cta">
           <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
           <a class="btn wa" href="https://wa.me/923103560168" target="_blank" rel="noopener">WhatsApp me</a>
@@ -594,7 +630,7 @@ const PROJECTS = [
      {branch:[{label:"Hot",steps:[["a","FUB","Create + assign rep"]]},{label:"Warm",steps:[["a","FUB","Nurture action plan"]]},{label:"Cold",steps:[["a","SMS tool","Tag, stop texting"]]}]},
      ["r","Rep","Gets conversation summary"]]},
 
-  {cat:"n8n", kind:"Sample build", featured:true, title:"Workflow health monitor for Zapier and n8n",
+  {cat:"AI & n8n", kind:"Sample build", featured:true, title:"Workflow health monitor for Zapier and n8n",
    who:"Teams running many automations",
    problem:"Failed automations were noticed days later, after leads were already lost.",
    built:["n8n checks for failed Zapier and n8n runs every hour","Groups errors by workflow and step","Posts a Slack alert with the error and a link","Logs incidents to Google Sheets"],
@@ -620,33 +656,7 @@ const PROJECTS = [
      {branch:[{label:"Interested",steps:[["a","FUB","Stage \"Hot\", assign rep"]]},{label:"Callback",steps:[["a","FUB","Task on callback date"]]},{label:"Not interested",steps:[["a","FUB","Tag, remove from list"]]}]},
      ["r","Result","CRM matches the dialer"]]},
 
-  {cat:"Zapier", kind:"Real estate build", title:"Won deal → DocuSign → ClickUp onboarding",
-   who:"Service businesses",
-   problem:"After a deal was won, the agreement, client folder and onboarding tasks were all set up by hand.",
-   built:["Pipedrive won deal triggers the Zap","DocuSign envelope created from a template with deal fields","On completion: Google Drive client folder created and PDF saved","ClickUp onboarding tasks created and assigned"],
-   tools:["Pipedrive","DocuSign","Google Drive","ClickUp","Zapier"],
-   outcome:"Every new client gets the same onboarding, started the minute the agreement is signed.",
-   flow:[["t","Pipedrive","Deal marked Won"],["a","DocuSign","Envelope from template"],["t","DocuSign","Envelope completed"],["a","Google Drive","Create client folder, save PDF"],["a","ClickUp","Create onboarding tasks"],["r","Slack","Team notified"]]},
-
-  {cat:"Zapier", kind:"Real estate build", title:"Meta and website leads routed to the right CRM",
-   who:"Multi-brand businesses",
-   problem:"Leads from several forms and ad accounts needed to reach different CRMs and owners.",
-   built:["One Zap catches Meta Lead Ads and website form leads","Paths route by form or brand","Creates HubSpot contacts + deals, or Salesforce leads with an owner","Logs every lead to Google Sheets for reporting"],
-   tools:["Meta Lead Ads","Zapier","HubSpot","Salesforce","Google Sheets"],
-   outcome:"Each lead reaches the correct team without anyone sorting them manually.",
-   flow:[["t","Meta / Website","New lead submitted"],["f","Zapier Paths","Route by form or brand"],
-     {branch:[{label:"Brand A",steps:[["a","HubSpot","Create contact + deal"]]},{label:"Brand B",steps:[["a","Salesforce","Create lead, set owner"]]}]},
-     ["r","Google Sheets","Lead logged for reporting"]]},
-
-  {cat:"Zapier", kind:"Sample build", title:"Airtable lead database synced with GoHighLevel",
-   who:"Teams using Airtable as their database",
-   problem:"Lead status lived in Airtable while follow-up ran in GoHighLevel, and the two drifted apart.",
-   built:["Airtable status \"Ready\" creates or updates the GHL contact","Contact is added to the right GHL workflow","Booked appointments write status and date back to Airtable"],
-   tools:["Airtable","Zapier","GoHighLevel"],
-   outcome:"Both systems always show the same status.",
-   flow:[["t","Airtable","Record status → \"Ready\""],["a","GoHighLevel","Create/update contact, add to workflow"],["t","GoHighLevel","Appointment booked"],["r","Airtable","Status + date updated"]]},
-
-  {cat:"n8n + Zapier", kind:"Sample build", title:"Lead hub: Zapier collects, n8n processes",
+  {cat:"AI & n8n", kind:"Sample build", title:"Lead hub: Zapier collects, n8n processes",
    who:"Teams with many lead sources",
    problem:"Many lead sources, each with its own format, and complex logic that would need dozens of Zap steps.",
    built:["Zapier uses its app triggers to catch leads from SMS tools, dialers and websites","Each Zap sends the lead to one n8n webhook","n8n normalizes data with JavaScript, dedupes against the CRM and scores the lead with AI","Creates or updates the lead in Follow Up Boss through the API, with an error workflow for failures"],
@@ -654,41 +664,13 @@ const PROJECTS = [
    outcome:"One place for lead logic, fewer Zap tasks, and clean data in the CRM.",
    flow:[["t","Zapier","Leads from SMS, dialer, website"],["a","Zapier","POST to n8n webhook"],["a","n8n Code","Normalize phone + email"],["f","n8n","Dedupe via CRM API"],["ai","n8n AI","Score motivation from notes"],["a","n8n HTTP","Create/update in Follow Up Boss"],["r","Error workflow","Retry + alert on failure"]]},
 
-  {cat:"n8n + Zapier", kind:"Sample build", title:"Daily pipeline report from CRM APIs",
-   who:"Sales managers",
-   problem:"Managers built pipeline numbers by hand from CRM exports every morning.",
-   built:["n8n schedule runs every morning","HTTP requests pull deals from Pipedrive or HubSpot","Code node calculates counts and values per stage","Updates a Google Sheets dashboard and posts a Slack summary"],
-   tools:["n8n","Pipedrive","HubSpot","Google Sheets","Slack"],
-   outcome:"The team starts every day with up-to-date numbers.",
-   flow:[["t","n8n Schedule","Every morning"],["a","n8n HTTP","Pull deals from CRM API"],["a","n8n Code","Totals per stage"],["a","Google Sheets","Update dashboard"],["r","Slack","Daily summary posted"]]},
-
-  {cat:"AI agents", kind:"Real estate build", title:"Customer support chatbot with company knowledge",
-   who:"Any business",
-   problem:"The team answered the same customer questions every day.",
-   built:["Website chat sends messages to n8n","AI agent answers from the company's own documents","Unclear questions are handed to a person in Slack","Conversations are logged to the CRM"],
-   tools:["n8n","OpenAI","Gemini","Google Drive","Slack"],
-   outcome:"Common questions are answered instantly; people handle only complex cases.",
-   flow:[["t","Website chat","Customer message"],["ai","n8n AI agent","Answer from knowledge base"],["f","Confidence","Clear answer?"],
-     {branch:[{label:"Yes",steps:[["a","Chat","Reply to customer"]]},{label:"No",steps:[["a","Slack","Hand off to a person"]]}]},
-     ["r","CRM","Conversation logged"]]},
-
   {cat:"AI agents", kind:"Real estate build", title:"Internal operations assistant in Slack",
-   who:"Operations teams",
+   who:"Real estate operations teams",
    problem:"Staff interrupted each other to find leads, create tasks or look up processes.",
    built:["Slack message starts the n8n agent","Agent uses tools: search FUB, create ClickUp task, look up SOPs","Replies in the same Slack thread"],
    tools:["n8n","Gemini","Slack","Follow Up Boss","ClickUp"],
    outcome:"Quick answers and tasks without leaving Slack.",
    flow:[["t","Slack","Message to the bot"],["ai","n8n AI agent","Decides which tool to use"],["a","Tools","FUB search · ClickUp task · SOP lookup"],["r","Slack","Reply in thread"]]},
-
-  {cat:"GoHighLevel", kind:"Sample build", title:"GoHighLevel lead-to-booking system for any business",
-   who:"Home services, clinics, coaches, local businesses",
-   problem:"Leads came from ads, forms and calls, and many never got a reply or a booking.",
-   built:["Meta forms, website forms and missed calls all start one workflow","Opportunity created and assigned by round robin","Instant SMS + email, then a 7-day follow-up sequence","Bookings get reminders; no-replies go to long-term nurture; finished jobs get a review request"],
-   tools:["GoHighLevel","Meta Lead Ads","Calendars","Reputation management"],
-   outcome:"Faster replies, more bookings and more reviews, from one system.",
-   flow:[["t","Meta · form · missed call","New lead"],["a","GHL","Opportunity + round robin"],["a","GHL workflow","Instant SMS + email, 7-day sequence"],
-     {branch:[{label:"Booked",steps:[["a","GHL","Reminders 24h + 1h"]]},{label:"No reply",steps:[["a","GHL","Long-term nurture"]]}]},
-     ["r","After the job","Review request sent"]]},
 
   {cat:"Follow Up Boss", kind:"Sample build", title:"Zillow and Realtor.com leads auto-tagged and assigned in FUB",
    who:"Real estate agents & teams",
@@ -732,45 +714,15 @@ const PROJECTS = [
    outcome:"Agent and lender work from the same up-to-date information.",
    flow:[["t","FUB","Tag \"Needs pre-approval\""],["a","Zapier","Create lead in lender CRM"],["t","Lender CRM","Status changed"],["a","FUB","Add status note"],["r","Agent","Notified: pre-approved"]]},
 
-  {cat:"Make.com", kind:"Sample build", title:"Multi-step lead routing scenario in Make.com",
-   who:"Sales teams",
-   problem:"Lead routing needed many conditions that were expensive and hard to manage as separate Zaps.",
-   built:["Webhook receives leads from all forms","Router splits leads by service, location and budget","Each route creates the lead in the CRM with the right owner","Error handler retries and logs failed records"],
-   tools:["Make.com","Webhooks","CRM","Google Sheets"],
-   outcome:"One scenario handles all routing rules, with clear error handling.",
-   flow:[["t","Webhook","New lead"],["f","Router","Service · location · budget"],
-     {branch:[{label:"Route A",steps:[["a","CRM","Owner: Team A"]]},{label:"Route B",steps:[["a","CRM","Owner: Team B"]]}]},
-     ["r","Error handler","Retry + log failures"]]},
-
-  {cat:"Zapier", kind:"Sample build", title:"Calendly booking → CRM stage, reminders and no-show follow-up",
-   who:"Any business that books calls",
-   problem:"Bookings didn't update the pipeline, and no-shows were never followed up.",
-   built:["Calendly booking moves the CRM opportunity to Booked","Reminder texts are scheduled before the meeting","No-show triggers a reschedule text and a task","Cancelled meetings return the lead to follow-up"],
-   tools:["Calendly","Zapier","GoHighLevel","Follow Up Boss","Twilio"],
-   outcome:"Accurate pipeline stages and fewer lost no-shows.",
-   flow:[["t","Calendly","Meeting booked"],["a","CRM","Stage → Booked"],["a","Twilio","Reminder texts"],
-     {branch:[{label:"Attended",steps:[["a","CRM","Stage → Met"]]},{label:"No-show",steps:[["a","CRM","Reschedule text + task"]]}]},
-     ["r","Result","Pipeline always up to date"]]},
-
   {cat:"Zapier", kind:"Sample build", title:"Google Drive folders created for every new deal",
-   who:"Real estate & service teams",
+   who:"Real estate teams",
    problem:"Staff created deal folders by hand, with different names and structures.",
    built:["New deal in the CRM starts the Zap","Main folder created with a standard name (address or client)","Sub-folders for contracts, photos and documents","Folder link saved back to the CRM and shared with the team"],
    tools:["Zapier","Google Drive","Follow Up Boss","Pipedrive"],
    outcome:"Every deal has the same organized folder, linked from the CRM.",
    flow:[["t","CRM","New deal created"],["a","Google Drive","Create main folder"],["a","Google Drive","Create sub-folders"],["a","CRM","Save folder link"],["r","Team","Folder shared"]]},
 
-  {cat:"Zapier", kind:"Sample build", title:"Typeform survey lead scoring → HubSpot",
-   who:"B2B and service companies",
-   problem:"All form leads were treated the same, so sales spent time on low-fit leads.",
-   built:["Typeform answers start the Zap","Score calculated from budget, timeline and company size","High scores create a HubSpot deal and assign a rep","Low scores join an email nurture sequence"],
-   tools:["Typeform","Zapier","HubSpot"],
-   outcome:"Sales focuses on the best-fit leads first.",
-   flow:[["t","Typeform","Survey submitted"],["a","Zapier","Calculate lead score"],
-     {branch:[{label:"High score",steps:[["a","HubSpot","Deal + assign rep"]]},{label:"Low score",steps:[["a","HubSpot","Nurture sequence"]]}]},
-     ["r","Result","Reps call best leads first"]]},
-
-  {cat:"Make.com", kind:"Sample build", title:"CRM migration with field mapping and cleanup",
+  {cat:"Zapier", kind:"Sample build", title:"CRM migration with field mapping and cleanup",
    who:"Businesses switching CRMs",
    problem:"Moving years of contacts, tags and notes between CRMs risked lost and duplicated data.",
    built:["Exported old CRM data and mapped every field to the new CRM","Cleaned phones, emails and tags before import","Imported contacts, then notes and history through the API","Checked record counts and spot-checked samples after import"],
@@ -786,17 +738,7 @@ const PROJECTS = [
    outcome:"Consistent call notes and clear next steps after every call.",
    flow:[["t","Dialer","Call ended + recording"],["a","n8n","Get transcript"],["ai","AI","Summary, key facts, next step"],["a","FUB","Save note"],["r","FUB","Next-step task created"]]},
 
-  {cat:"AI agents", kind:"Sample build", title:"AI first-reply drafts for new inquiries",
-   who:"Any business with form leads",
-   problem:"First replies were slow and generic.",
-   built:["Form answers sent to n8n","AI writes a personal reply in the company's tone","Rep approves in Slack, or it sends automatically for simple cases","Reply logged in the CRM"],
-   tools:["n8n","Claude","OpenAI","Slack","CRM"],
-   outcome:"Fast, personal first replies without writing each one.",
-   flow:[["t","Website form","New inquiry"],["ai","AI","Draft personal reply"],["f","Approval","Simple case?"],
-     {branch:[{label:"Yes",steps:[["a","Email / SMS","Send automatically"]]},{label:"No",steps:[["a","Slack","Rep approves draft"]]}]},
-     ["r","CRM","Reply logged"]]},
-
-  {cat:"n8n", kind:"Sample build", title:"Property data lookup added to every lead",
+  {cat:"AI & n8n", kind:"Sample build", title:"Property data lookup added to every lead",
    who:"Real estate investors",
    problem:"Acquisition reps looked up property details by hand before every call.",
    built:["New lead with an address triggers n8n","HTTP request calls a property data API","JSON response mapped to CRM custom fields","Rep sees property details before calling"],
@@ -805,7 +747,7 @@ const PROJECTS = [
    flow:[["t","CRM","New lead with address"],["a","n8n HTTP","Property data API"],["a","n8n","Map JSON to fields"],["r","CRM","Property details on lead"]]},
 
   {cat:"GoHighLevel", kind:"Sample build", title:"GoHighLevel snapshot for fast client launches",
-   who:"Marketing agencies",
+   who:"Real estate teams and agencies",
    problem:"Every new client account was built from scratch.",
    built:["Built a full sub-account: pipelines, workflows, calendars, forms, templates","Saved it as a snapshot","New client: load snapshot, set custom values, connect phone and email","Account ready to use the same day"],
    tools:["GoHighLevel","Snapshots","Custom values"],
@@ -813,7 +755,7 @@ const PROJECTS = [
    flow:[["t","Agency","New client signed"],["a","GHL","Load snapshot"],["a","GHL","Set custom values"],["a","GHL","Connect phone + email"],["r","Client","Account live"]]},
 
   {cat:"GoHighLevel", kind:"Sample build", title:"Missed-call text back and review requests",
-   who:"Local businesses",
+   who:"Real estate agents & teams",
    problem:"Missed calls became lost customers, and happy customers rarely left reviews.",
    built:["Missed call triggers an instant text","Reply creates a contact and opportunity","Finished job triggers a review request","Unhappy replies alert the owner instead of asking for a review"],
    tools:["GoHighLevel","Reputation management"],
@@ -821,14 +763,14 @@ const PROJECTS = [
    flow:[["t","Phone","Missed call"],["a","GHL","Instant text back"],["a","GHL","Contact + opportunity"],["t","GHL","Job completed"],["r","GHL","Review request sent"]]},
 
   {cat:"GoHighLevel", kind:"Sample build", title:"Database reactivation campaign",
-   who:"Any business with old leads",
+   who:"Agents and investors with old leads",
    problem:"Thousands of old leads sat in the CRM with no follow-up.",
    built:["Smart list of leads with no activity in 90+ days","Text campaign with a simple offer or question","AI bot handles replies and qualifies interest","Interested leads go back into the pipeline with a task"],
    tools:["GoHighLevel","Conversation AI","SMS"],
    outcome:"Old leads turn into new conversations and appointments.",
    flow:[["t","GHL","Leads inactive 90+ days"],["a","GHL","Reactivation text"],["ai","GHL AI bot","Handles replies"],["f","Interested?","Qualify"],["r","Pipeline","Back in pipeline + task"]]},
 
-  {cat:"Voice AI", kind:"Sample build", title:"VAPI outbound voice agent that qualifies and books leads",
+  {cat:"AI agents", kind:"Sample build", title:"VAPI outbound voice agent that qualifies and books leads",
    who:"Real estate investors, agents and service businesses",
    problem:"New leads went cold because the team couldn't call every lead within minutes.",
    built:["New CRM lead starts an n8n workflow that places a VAPI outbound call","Voice agent asks qualifying questions with a tuned prompt","Function calls check the calendar and book during the call","End-of-call webhook sends transcript and summary back to the CRM"],
@@ -837,26 +779,6 @@ const PROJECTS = [
    flow:[["t","CRM","New lead created"],["a","n8n","Start VAPI outbound call"],["ai","VAPI voice agent","Qualifying conversation"],
      {branch:[{label:"Qualified",steps:[["a","Calendar","Book on the call"]]},{label:"Not now",steps:[["a","CRM","Nurture + callback task"]]}]},
      ["r","Webhook → CRM","Transcript + summary saved"]]},
-
-  {cat:"Voice AI", kind:"Sample build", title:"Retell AI receptionist for inbound calls",
-   who:"Clinics, home services, real estate offices, local businesses",
-   problem:"After-hours and busy-time calls went to voicemail, and many callers never called back.",
-   built:["Business number connected to a Retell AI agent","Agent answers FAQs from the business's own information","Books appointments, creates callbacks, or transfers urgent calls to a person","Post-call webhook to n8n logs the call and summary in the CRM"],
-   tools:["Retell AI","n8n","Twilio","GoHighLevel","Slack"],
-   outcome:"Every call is answered, logged and followed up, 24/7.",
-   flow:[["t","Phone","Inbound call"],["ai","Retell AI agent","Greets, answers FAQs"],["f","Intent","What does the caller need?"],
-     {branch:[{label:"Book",steps:[["a","Calendar","Appointment booked"]]},{label:"Urgent",steps:[["a","Phone","Transfer to a person"]]},{label:"Question",steps:[["a","CRM","Callback task"]]}]},
-     ["r","n8n → CRM","Call + summary logged"]]},
-
-  {cat:"Voice AI", kind:"Sample build", title:"Appointment confirmation and no-show recovery calls",
-   who:"Clinics, real estate teams, service businesses",
-   problem:"No-shows wasted calendar time, and staff had no time to call everyone the day before.",
-   built:["Day before each appointment, n8n starts a VAPI or Retell call","Agent confirms, reschedules or cancels in a natural conversation","Calendar and CRM updated based on the answer","No-shows get an automatic call to rebook"],
-   tools:["VAPI","Retell AI","n8n","Calendar","GoHighLevel"],
-   outcome:"Higher show rates and a calendar that stays accurate.",
-   flow:[["t","n8n Schedule","Day before appointment"],["ai","Voice agent","Confirm or reschedule"],
-     {branch:[{label:"Confirmed",steps:[["a","CRM","Mark confirmed"]]},{label:"Reschedule",steps:[["a","Calendar","Move appointment"]]}]},
-     ["t","Calendar","No-show"],["r","Voice agent","Rebooking call"]]},
 
 ];
 
