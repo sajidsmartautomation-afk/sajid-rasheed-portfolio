@@ -121,6 +121,7 @@ main{padding-block:56px 64px}
 .pillar{display:flex;flex-direction:column;gap:12px;padding:26px}
 .pillar .top{display:flex;align-items:center;gap:12px}
 .pillar .role{font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.pillar.hl{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
 .pillar > p{color:var(--muted);font-size:.95rem}
 .checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.9rem}
 .checks li{position:relative;padding-left:20px}
@@ -385,7 +386,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <a class="textlink" href="#projects">See my work <span aria-hidden="true">→</span></a>
       </div>
       <div class="facts">
-        <span>📍 Karachi, Pakistan</span><span>🏠 Real estate CRM &amp; AI automation</span><span>🌍 Remote · US business hours</span>
+        <span>📍 Karachi, Pakistan</span><span>🏠 Real estate CRM &amp; AI automation</span><span>🧑‍💻 CRM virtual assistant</span><span>🌍 Remote · US business hours</span>
       </div>
     </div>
 
@@ -431,32 +432,44 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <section class="sec" id="expertise">
     <div class="head">
       <p class="eyebrow">Expertise</p>
-      <h2>Four things I do really well</h2>
+      <h2>What I do for real estate teams</h2>
     </div>
     <div class="pillars">
       <article class="card pillar">
         <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><span class="role">Follow Up Boss expert</span></div>
         <h3>Follow Up Boss for real estate</h3>
         <p>Every lead source connected, routed to the right agent and followed up until it closes.</p>
-        <ul class="checks"><li>Lead sources by API + email parsing</li><li>Lead flow rules by source, price, area</li><li>Round robin, first-to-claim, lead ponds</li><li>Action plans for buyers, sellers, investors</li><li>Smart lists and daily call lists</li><li>Deal pipelines to closing</li><li>Tags, stages and custom fields</li><li>Teams, roles and permissions</li></ul>
+        <ul class="checks"><li>Automations 2.0: tag, stage and manual triggers</li><li>Action plans moved to Automations 2.0</li><li>Automations that start other automations</li><li>Lead Flow by source, price and area</li><li>Round robin, first-to-claim and ponds</li><li>Smart Lists and daily call lists</li><li>Lead sources by API and email parsing</li><li>Deal pipelines, stages and custom fields</li><li>Teams, roles and permissions</li><li>FUB Pixel and website lead tracking</li></ul>
       </article>
       <article class="card pillar">
         <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div><span class="role">GoHighLevel for real estate</span></div>
         <h3>GoHighLevel for agents and investors</h3>
-        <p>One system for follow-up, booking and re-engagement, set up for how real estate actually sells.</p>
-        <ul class="checks"><li>Buyer, seller and investor pipelines</li><li>SMS + email follow-up sequences</li><li>Missed-call text back</li><li>Calendars, reminders, no-show recovery</li><li>Database reactivation campaigns</li><li>Forms, funnels and landing pages</li><li>Custom triggers for investor workflows</li><li>Snapshots for fast team setups</li></ul>
+        <p>One system for follow-up, booking and re-engagement, with GoHighLevel's built-in AI doing the first reply.</p>
+        <ul class="checks"><li>Conversation AI for SMS and chat replies</li><li>Voice AI to answer calls and book</li><li>AI Employee setup and tuning</li><li>Workflow AI and custom triggers</li><li>Buyer, seller and investor pipelines</li><li>SMS and email follow-up sequences</li><li>Missed-call text back</li><li>Calendars, reminders, no-show recovery</li><li>Database reactivation and AI campaigns</li><li>Snapshots, forms and funnels</li></ul>
       </article>
       <article class="card pillar">
         <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><span class="role">Zapier expert</span></div>
         <h3>Zapier: every tool talks to your CRM</h3>
-        <p>I connect the tools your team already uses to Follow Up Boss and GoHighLevel, in both directions.</p>
-        <ul class="checks"><li>Lead sources into FUB or GHL</li><li>SMS tools and dialers ↔ CRM</li><li>PandaDoc / DocuSign on deal stage</li><li>Google Sheets, Drive, Slack, ClickUp</li><li>Find-or-create, so no duplicates</li><li>Paths, Formatter, webhooks, email parser</li><li>Round robin with Zapier Tables</li><li>Monitoring and error alerts</li></ul>
+        <p>Next-gen Zaps that connect your tools to Follow Up Boss and GoHighLevel in both directions, with AI steps where they help.</p>
+        <ul class="checks"><li>Zapier MCP: Claude and ChatGPT act in your apps</li><li>AI by Zapier steps that read and sort leads</li><li>Zapier Tables for round robin and lead logs</li><li>Interfaces and Forms for team tools</li><li>Lead sources into FUB or GHL</li><li>SMS tools and dialers ↔ CRM</li><li>Find-or-create, so no duplicates</li><li>PandaDoc / DocuSign on deal stage</li><li>Paths, Formatter, webhooks, email parser</li><li>Monitoring and error alerts</li></ul>
       </article>
       <article class="card pillar">
         <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><span class="role">AI automation</span></div>
         <h3>AI agents for real estate</h3>
-        <p>AI that qualifies leads, writes CRM notes and lets your team manage the CRM by asking in plain English.</p>
-        <ul class="checks"><li>AI SMS lead qualification (Hot/Warm/Cold)</li><li>Claude + MCP for FUB and GHL</li><li>AI call summaries saved to the CRM</li><li>Voice agents (VAPI, Retell) for speed-to-lead</li><li>n8n workflows and REST APIs</li><li>OpenAI, Claude and Gemini</li></ul>
+        <p>AI that replies in seconds, qualifies leads, writes CRM notes and lets your team run the CRM by asking in plain English.</p>
+        <ul class="checks"><li>Claude + MCP for Follow Up Boss and GoHighLevel</li><li>AI SMS lead qualification (Hot/Warm/Cold)</li><li>Voice agents (Vapi, Retell) for speed-to-lead</li><li>AI call summaries saved to the CRM</li><li>AI follow-up drafts agents can send in one tap</li><li>OpenAI, Claude and Gemini</li></ul>
+      </article>
+      <article class="card pillar hl">
+        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></div><span class="role">CRM virtual assistant</span></div>
+        <h3>Your CRM virtual assistant</h3>
+        <p>Day-to-day CRM work handled for you in Follow Up Boss and GoHighLevel, so agents only see clean lists and hot leads.</p>
+        <ul class="checks"><li>Daily lead review and assignment</li><li>Tags, stages and notes kept up to date</li><li>Duplicate merges and data cleanup</li><li>Smart Lists and call lists every morning</li><li>New agent setup and permissions</li><li>Weekly lead and pipeline reports</li><li>Fixes when a lead source stops</li><li>US business hours</li></ul>
+      </article>
+      <article class="card pillar">
+        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><span class="role">Data migration</span></div>
+        <h3>Move and clean your CRM data</h3>
+        <p>Switch CRMs without losing contacts, notes or history, and start with data your team can trust.</p>
+        <ul class="checks"><li>Moves from REsimpli, Podio, kvCORE and more</li><li>Field mapping before anything is imported</li><li>Notes, tags, stages and history carried over</li><li>Duplicates found and merged</li><li>Phone and email formats cleaned</li><li>Test import, then the full move</li></ul>
       </article>
     </div>
   </section>
@@ -601,6 +614,12 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <details class="card"><summary>Can AI really reply to my leads?</summary><p>It can handle the first conversation: it asks about timeline, budget and area, then marks the lead hot, warm or cold in your CRM. Hot leads go straight to an agent, so people still close the deals.</p></details>
       <details class="card"><summary>We pay for a CRM, but the team barely uses it. Can you fix that?</summary><p>Usually, yes. Most of the time the CRM has too many manual steps. I clean up stages and tags, automate the busy work and build simple daily call lists so agents open it every morning.</p></details>
       <details class="card"><summary>Which hours do you work?</summary><p>I work in US business hours from Pakistan, so you can reach me during your day for calls, questions and quick fixes.</p></details>
+      <details class="card"><summary>Can you move my contacts from another CRM into Follow Up Boss or GoHighLevel?</summary><p>Yes. I map every field first, run a small test import, and then move contacts, notes, tags and stages, so your team picks up where it left off.</p></details>
+      <details class="card"><summary>How do you stop duplicate contacts?</summary><p>Duplicates usually come from several tools creating the same person. I set every integration to search for the contact first and update it, and I merge the duplicates that already exist.</p></details>
+      <details class="card"><summary>Can you work as our CRM virtual assistant?</summary><p>Yes. Besides building, I can run the CRM day to day: assign and review leads, keep tags and stages clean, prepare call lists and send you a weekly report.</p></details>
+      <details class="card"><summary>We still use action plans in Follow Up Boss. Can you move us to Automations 2.0?</summary><p>Yes. I rebuild your action plans as automations, add tag and stage triggers so Zapier and other tools can start them, and test each one before you switch.</p></details>
+      <details class="card"><summary>Can Claude or ChatGPT work inside our CRM?</summary><p>Yes, through MCP. Your team can ask things like &quot;Which new leads haven't been called today?&quot; or &quot;Add a note and a follow-up task&quot;, and the AI does it in Follow Up Boss or GoHighLevel.</p></details>
+      <details class="card"><summary>Do you work with investor CRMs like REsimpli or Podio?</summary><p>I connect them to your lead sources, SMS tools and dialers through native integrations or Zapier. If you want to switch, I can move your data into Follow Up Boss or GoHighLevel.</p></details>
       <details class="card"><summary>How do we get started?</summary><p>Book a 30-minute call. We go through your lead sources and CRM together, and I send you a short plan of what to automate first.</p></details>
     </div>
   </section>
