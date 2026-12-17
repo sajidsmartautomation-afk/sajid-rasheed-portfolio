@@ -132,16 +132,6 @@ main{padding-block:56px 64px}
 .wall h3 small{font:400 .75rem var(--mono);color:var(--muted)}
 .into{margin-top:4px;padding:16px 20px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
 .into b{font-weight:700}
-.spot{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.spot .card{display:flex;flex-direction:column;gap:12px;padding:26px;border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
-.spot .tag{font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-.spot p{color:var(--muted);font-size:.95rem}
-.spot .chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.86rem;margin-top:auto}
-.spot .chain span{background:var(--sunk);border:1px solid var(--line);border-radius:6px;padding:3px 9px}
-.spot .chain span.t{background:var(--trigger-soft);border-color:transparent;color:var(--trigger);font-weight:600}
-.spot .chain span.r{background:var(--ok-soft);border-color:transparent;color:var(--ok);font-weight:600}
-.spot .chain em{font-style:normal;color:var(--muted);font-family:var(--mono)}
-@media (max-width:960px){.spot{grid-template-columns:1fr}}
 .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;align-items:start}
 .faq details{padding:0}
 .faq summary{cursor:pointer;list-style:none;padding:18px 48px 18px 22px;font:600 1rem/1.35 var(--display);position:relative}
@@ -376,7 +366,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div>
       <img class="avatar" src="/headshot.jpg" alt="Sajid Rasheed" width="88" height="88" onerror="this.remove()">
       <h1>I connect every real estate lead to your CRM, so <em>no lead is missed.</em></h1>
-      <p class="lead">I build CRM setups, lead-source integrations and AI agents that make sure every lead gets a fast reply, using Follow Up Boss, GoHighLevel, Zapier and Claude with MCP. Built for US real estate agents, teams, investors, wholesalers and lenders.</p>
+      <p class="lead">I build CRM setups, lead-source integrations and AI agents that make sure every lead gets a fast reply, using Follow Up Boss, GoHighLevel, Zapier and MCP. Built for US real estate agents, teams, investors, wholesalers and lenders.</p>
       <div class="cta">
         <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
         <a class="textlink" href="#projects">See my work <span aria-hidden="true">→</span></a>
@@ -410,21 +400,6 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="stat"><strong>5</strong><small>real estate client types: agents, teams, investors, wholesalers, lenders</small></div>
     <div class="stat"><strong>180+</strong><small>real estate tools I connect to Follow Up Boss and GoHighLevel</small></div>
     <div class="stat"><strong>L1 + L2</strong><small>n8n certified</small></div>
-  </section>
-
-  <section class="spot" aria-label="Highlights">
-    <div class="card">
-      <span class="tag">Zapier expert</span>
-      <h3>Any real estate tool, connected to your CRM through Zapier</h3>
-      <p>The tools on this page are only the ones I've already worked with. If your dialer, SMS platform, website, form or lead vendor has a Zapier app, a webhook or an API, I can bring its leads and updates into Follow Up Boss or GoHighLevel with clean fields, the right tags and no duplicates.</p>
-      <div class="chain"><span class="t">Your tool</span><em>→</em><span>Zapier</span><em>→</em><span>Find or create</span><em>→</em><span class="r">FUB / GHL</span></div>
-    </div>
-    <div class="card">
-      <span class="tag">E-signature automation</span>
-      <h3>Deal closed in the CRM, contract out for signature</h3>
-      <p>When a deal is marked closed in Follow Up Boss or GoHighLevel (or reaches any stage you pick), the PandaDoc or DocuSign document is filled from the CRM record and sent on its own. Once it's signed, the PDF is filed and the CRM is updated.</p>
-      <div class="chain"><span class="t">Deal closed</span><em>→</em><span>Zapier</span><em>→</em><span>PandaDoc / DocuSign</span><em>→</em><span class="r">Signed + filed</span></div>
-    </div>
   </section>
 
   <section class="sec" id="results">
@@ -464,7 +439,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <p>If a real estate tool has a Zapier app, I can connect it to Follow Up Boss or GoHighLevel in both directions, with AI steps where they help. Not just the tools listed here.</p>
         <ul class="checks"><li>Zapier MCP: Claude and ChatGPT act in your apps</li><li>AI by Zapier steps that read and sort leads</li><li>Zapier Tables for round robin and lead logs</li><li>Interfaces and Forms for team tools</li><li>Lead sources into FUB or GHL</li><li>SMS tools and dialers ↔ CRM</li><li>Find-or-create, so no duplicates</li><li>Any tool with a Zapier app, webhook or API</li><li>Paths, Formatter, webhooks, email parser</li><li>Monitoring and error alerts</li></ul>
       </article>
-      <article class="card pillar hl">
+      <article class="card pillar">
         <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 17c1.5-2 2.5-2 3 0s1.5 2 3 0"/></svg></div><span class="role">PandaDoc &amp; DocuSign</span></div>
         <h3>E-signature that runs off your CRM</h3>
         <p>Contracts go out the moment a deal is closed in the CRM, already filled in, so nobody retypes names, addresses or prices.</p>
