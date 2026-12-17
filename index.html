@@ -135,6 +135,12 @@ main{padding-block:56px 64px}
 .wall h3 small{font:400 .75rem var(--mono);color:var(--muted)}
 .into{margin-top:4px;padding:16px 20px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
 .into b{font-weight:700}
+.about{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center}
+.about img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--sunk)}
+.about .txt{display:flex;flex-direction:column;gap:14px;font-size:1.02rem;max-width:40em}
+.about .txt p{color:var(--muted)}
+.about .txt p b{color:var(--ink)}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:24px}.about img{max-width:280px}}
 .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;align-items:start}
 .faq details{padding:0}
 .faq summary{cursor:pointer;list-style:none;padding:18px 48px 18px 22px;font:600 1rem/1.35 var(--display);position:relative}
@@ -356,7 +362,7 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <div class="inner">
     <a class="brand" href="#top"><span class="mark">SR</span>Sajid Rasheed</a>
     <div class="links">
-      <a href="#expertise">Expertise</a><a href="#tools">Tools</a><a href="#who">Who I help</a><a href="#projects">Work</a><a href="#faq">FAQ</a>
+      <a href="#expertise">Expertise</a><a href="#tools">Tools</a><a href="#who">Who I help</a><a href="#projects">Work</a><a href="#about">About</a><a href="#faq">FAQ</a>
     </div>
     <div style="display:flex;gap:8px"><a class="btn sm ghost" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a call</a><a class="btn sm" href="#contact">Hire me</a></div>
   </div>
@@ -535,6 +541,21 @@ footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     </div>
   </section>
 
+
+  <section class="sec" id="about">
+    <div class="head">
+      <p class="eyebrow">About</p>
+      <h2>The person behind your CRM</h2>
+    </div>
+    <div class="about">
+      <img src="/portrait.jpg" alt="Sajid Rasheed" width="640" height="800" loading="lazy">
+      <div class="txt">
+        <p>I'm <b>Sajid Rasheed</b>, a CRM and automation specialist at <b>TechnStack</b>, based in Karachi and working US business hours. For more than 4 years I've been turning messy lead flow into systems that run on their own.</p>
+        <p>My deep work is in <b>Follow Up Boss</b> and <b>GoHighLevel</b>: full setups, ongoing management and day-to-day CRM virtual assistant support for agents, teams, investors, wholesalers and lenders. Around that, I use <b>Zapier</b> to connect whatever else your business runs on, from dialers and SMS tools to IDX websites and PandaDoc or DocuSign contracts.</p>
+        <p>I keep things simple: one clear plan, tested before launch, and monitored after, so your team spends its time on calls, not on the CRM.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="sec" id="faq">
     <div class="head">
