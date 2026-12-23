@@ -32,7 +32,7 @@ services.addEventListener("mouseleave", () => services.classList.remove("shut"))
 // Menu highlight follows the scroll: each data-nav section names the menu link it belongs to
 const navSections = [...document.querySelectorAll("main [data-nav]")];
 if (navSections.length) {
-  const links = [...document.querySelectorAll("#menu > a, #menu .dd > a")];
+  const links = [...document.querySelectorAll("#menu > a, #menu .dd > a, .talk")];
   const pageLink = links.find((link) => link.hasAttribute("aria-current"));
   let active = pageLink;
   let queued = false;

@@ -2198,12 +2198,6 @@ nav #menu .dd.shut:hover .ddm {
     display: none;
   }
 }
-@media (min-width: 480px) and (max-width: 680px) {
-  nav #menu {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-  }
-}
 
 .intro {
   display: grid;
@@ -2326,4 +2320,61 @@ nav #menu .dd.shut:hover .ddm {
 .side {
   display: grid;
   gap: 20px;
+}
+
+/* Contact us: separate button with a slow light sweep */
+.talk {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(45, 212, 191, 0.28);
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.talk:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 26px rgba(45, 212, 191, 0.45);
+}
+.talk svg {
+  transition: transform 0.2s;
+}
+.talk:hover svg {
+  transform: translateX(4px);
+}
+.talk[aria-current] {
+  background: #fff;
+  color: #0f2a44;
+}
+.talk::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%);
+  background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.6) 50%, transparent 65%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .talk::after {
+    animation: sweep 5s ease-in-out infinite;
+  }
+  @keyframes sweep {
+    0%,
+    70% {
+      transform: translateX(-110%);
+    }
+    100% {
+      transform: translateX(110%);
+    }
+  }
+}
+@media (min-width: 480px) and (max-width: 680px) {
+  nav #menu > a,
+  nav #menu .dd {
+    flex-basis: 22%;
+  }
 }
