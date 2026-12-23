@@ -1,861 +1,993 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sajid Rasheed · Real Estate CRM &amp; AI Automation</title>
-<meta name="description" content="Sajid Rasheed: Follow Up Boss, GoHighLevel and Zapier expert for US real estate. I connect every lead source to your CRM and build AI agents, so no lead is missed.">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#14243F">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://sajid-rasheed-portfolio.vercel.app/">
-<meta property="og:title" content="Sajid Rasheed · CRM &amp; AI Automation">
-<meta property="og:description" content="Follow Up Boss, GoHighLevel and Zapier expert for US real estate. I connect every lead source to your CRM and build AI agents, so no lead is missed.">
-<meta property="og:image" content="https://sajid-rasheed-portfolio.vercel.app/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Sajid Rasheed, CRM &amp; AI Automation">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Sajid Rasheed · CRM &amp; AI Automation">
-<meta name="twitter:description" content="Follow Up Boss, GoHighLevel, Zapier and AI automation for US real estate teams, investors and lenders.">
-<meta name="twitter:image" content="https://sajid-rasheed-portfolio.vercel.app/og-image.png">
-<link rel="canonical" href="https://sajid-rasheed-portfolio.vercel.app/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<style>
-/* Layout: one centered column on a faint dot-grid "workflow canvas"; every automation reads as a trigger → action → result chain */
-:root{
-  --bg:#F7F5F0; --surface:#FFFFFF; --sunk:#F0ECE3; --ink:#14243F; --muted:#5A6476; --line:#E3DDD0;
-  --accent:#8F6420; --accent-ink:#FFFFFF; --accent-soft:#F5EBD8; --trigger:#A44B23; --trigger-soft:#F9E7DD;
-  --ok:#2B7A57; --ok-soft:#E0F0E6; --ai:#6A4BC4; --btn:#14243F; --btn-ink:#FFFFFF;
-  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
-  --body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
-  --shadow:0 1px 2px rgba(14,27,51,.06),0 8px 24px rgba(14,27,51,.06);
-}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#0B1322; --surface:#121D31; --sunk:#0E1829; --ink:#EEF0F4; --muted:#A3ACBB; --line:#26324A;
-  --accent:#E0B566; --accent-ink:#0B1322; --accent-soft:#2A2314; --trigger:#EE9E74; --trigger-soft:#2E1F18;
-  --ok:#5FCB97; --ok-soft:#13302A; --ai:#B9A0FF; --btn:#E0B566; --btn-ink:#0B1322; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25); color-scheme:dark}}
-:root[data-theme="dark"]{
-  --bg:#0B1322; --surface:#121D31; --sunk:#0E1829; --ink:#EEF0F4; --muted:#A3ACBB; --line:#26324A;
-  --accent:#E0B566; --accent-ink:#0B1322; --accent-soft:#2A2314; --trigger:#EE9E74; --trigger-soft:#2E1F18;
-  --ok:#5FCB97; --ok-soft:#13302A; --ai:#B9A0FF; --btn:#E0B566; --btn-ink:#0B1322; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25); color-scheme:dark}
-
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);
-  background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:24px 24px}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
-.gutter{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.inner{max-width:1100px;margin:0 auto}
-h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.15}
-h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:700;letter-spacing:-.01em}
-h3{font-size:1.12rem;font-weight:700}
-h4{font-size:1rem;font-weight:700}
-p{margin:0}
-a{color:var(--accent)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
-.eyebrow{font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.muted{color:var(--muted)}
-
-/* nav */
-nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:color-mix(in srgb,var(--surface) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-nav .inner{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;font:700 1.05rem var(--display);color:var(--ink);text-decoration:none;white-space:nowrap}
-.mark{width:32px;height:32px;border-radius:8px;background:var(--ink);color:var(--bg);box-shadow:inset 0 -3px 0 var(--accent);display:grid;place-items:center;font:700 .85rem var(--mono)}
-.links{display:flex;gap:22px}
-.links a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:500}
-.links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;gap:8px;font:600 .93rem var(--body);border:1px solid var(--btn);background:var(--btn);color:var(--btn-ink);padding:11px 18px;border-radius:9px;cursor:pointer;text-decoration:none;transition:transform .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
-.textlink{display:inline-flex;align-items:center;gap:6px;font:600 .93rem var(--body);color:var(--ink);text-decoration:none;padding:11px 4px}
-.textlink span{transition:transform .15s}.textlink:hover{color:var(--accent)}.textlink:hover span{transform:translateX(3px)}
-.btn.sm{padding:8px 14px;font-size:.86rem}
-
-main{padding-block:56px 64px}
-.stack{display:flex;flex-direction:column;gap:104px}
-
-/* hero */
-.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(2.4rem,6vw,4.1rem);font-weight:800;letter-spacing:-.025em;margin-top:20px}
-.hero .me + h1{margin-top:22px}
-.me{display:flex;align-items:center;gap:16px}
-.me p{display:flex;flex-direction:column;gap:2px;font-size:.95rem;color:var(--muted);line-height:1.45}
-.me p b{font:700 1.05rem var(--display);color:var(--ink)}
-.hero > div > h1:first-child{margin-top:0}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.lead{font-size:1.12rem;color:var(--muted);max-width:34em;margin-top:20px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font:400 .84rem var(--mono);color:var(--muted)}
-
-.run{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden;min-width:0}
-.run-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);font:500 .78rem var(--mono);color:var(--muted);gap:8px}
-.run-head .ok{color:var(--ok);white-space:nowrap}
-.run-body{padding:18px;display:flex;flex-direction:column}
-.node{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:11px 13px;background:var(--sunk)}
-.node b{font:500 .66rem var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border-radius:4px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
-.node.t b{background:var(--trigger-soft);color:var(--trigger)}
-.node.r b{background:var(--ok-soft);color:var(--ok)}
-.node span{font-size:.9rem;min-width:0}
-.node small{font:400 .72rem var(--mono);color:var(--muted);white-space:nowrap}
-.wire{width:2px;height:20px;background:var(--line);margin-left:28px}
-@media (prefers-reduced-motion:no-preference){
-  .wire{background:linear-gradient(var(--accent),var(--accent)) 0 -20px/2px 20px no-repeat,var(--line);animation:flow 2.4s infinite}
-  .wire.d2{animation-delay:.6s}.wire.d3{animation-delay:1.2s}
-  @keyframes flow{to{background-position:0 20px,0 0}}
-}
-
-.avatar{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--surface);box-shadow:var(--shadow);background:var(--sunk)}
-@media (max-width:640px){.avatar{width:68px;height:68px}}
-.hiw{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.hiw .card{display:flex;flex-direction:column;gap:12px;padding:22px}
-.hiw p{color:var(--muted);font-size:.9rem}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.skills .card{padding:20px}
-.skills h3{font-size:.98rem;margin-bottom:12px}
-@media (max-width:960px){.hiw,.skills{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:640px){.hiw,.skills{grid-template-columns:1fr}}
-
-.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.pillar{display:flex;flex-direction:column;gap:12px;padding:26px}
-.pillar .top{display:flex;align-items:center;gap:12px}
-.pillar .role{font:500 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
-.pillar.hl{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent) inset}
-.pillar > p{color:var(--muted);font-size:.95rem}
-.checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:.9rem}
-.checks li{position:relative;padding-left:20px}
-.checks li::before{content:"";position:absolute;left:2px;top:.45em;width:9px;height:5px;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg)}
-.wall{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.wall .card{padding:20px}
-.wall h3{font-size:.98rem;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
-.wall h3 small{font:400 .75rem var(--mono);color:var(--muted)}
-.into{margin-top:4px;padding:16px 20px;border-radius:14px;background:var(--accent-soft);color:var(--ink);font-size:.95rem;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
-.into b{font-weight:700}
-.about{display:grid;grid-template-columns:300px 1fr;gap:40px;align-items:center}
-.about img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--sunk)}
-.about .txt{display:flex;flex-direction:column;gap:14px;font-size:1.02rem;max-width:40em}
-.about .txt p{color:var(--muted)}
-.about .txt p b{color:var(--ink)}
-@media (max-width:760px){.about{grid-template-columns:1fr;gap:24px}.about img{max-width:280px}}
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;align-items:start}
-.faq details{padding:0}
-.faq summary{cursor:pointer;list-style:none;padding:18px 48px 18px 22px;font:600 1rem/1.35 var(--display);position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font:500 1.3rem/1 var(--mono);color:var(--accent)}
-.faq details[open] summary::after{content:"–"}
-.faq details p{padding:0 22px 20px;color:var(--muted);font-size:.92rem}
-@media (max-width:760px){.faq{grid-template-columns:1fr}}
-.who3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.who3 .card{display:flex;flex-direction:column;gap:12px;padding:24px}
-.who3 .pain{color:var(--muted);font-size:.92rem}
-.who3 .checks{grid-template-columns:1fr}
-@media (max-width:960px){.pillars,.who3{grid-template-columns:1fr}.wall{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:640px){.wall{grid-template-columns:1fr}.checks{grid-template-columns:1fr}.pillar{padding:20px}}
-
-.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font:500 .8rem var(--mono);color:var(--muted)}
-.legend span{display:inline-flex;align-items:center;gap:8px}
-.m{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
-.m.n{background:var(--ok)}.m.z{background:var(--trigger)}.m.a{background:var(--ai)}
-.crm .core{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;background:var(--accent-soft);border-radius:10px;padding:16px 18px;margin-bottom:14px}
-.crm .core div{display:flex;gap:8px;flex-wrap:wrap}
-.crm .core p{flex:1 1 320px;margin:0;font-size:.92rem}
-.tool.big{font-size:.95rem;font-weight:600;background:var(--surface);border-color:var(--accent);padding:6px 12px}
-.cgrps{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 24px}
-.cgrp h4{font:600 .85rem var(--body);margin:0 0 8px}
-@media (max-width:760px){.cgrps{grid-template-columns:1fr}}
-.tdesc{color:var(--muted);font-size:.88rem;margin:-4px 0 12px}
-.tmore{margin-top:10px}
-.tmore summary{cursor:pointer;list-style:none;display:inline-block;font:500 .78rem var(--mono);color:var(--accent);padding:4px 0}
-.tmore summary::-webkit-details-marker{display:none}
-.tmore[open] summary{display:none}
-.tcta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;background:var(--accent-soft);border-radius:14px;padding:18px 22px}
-.tcta p{margin:0}
-.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.tools .card{padding:20px}
-.tools h3{font-size:.98rem;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
-.tools h3 small{font:400 .75rem var(--mono);color:var(--muted)}
-.tool{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;background:var(--sunk);border:1px solid var(--line);border-radius:6px;padding:4px 9px;max-width:100%}
-.tool .m+.m{margin-left:-3px}
-.tool small{font:500 .7rem var(--mono);color:var(--muted)}
-@media (max-width:760px){.tools{grid-template-columns:1fr}}
-
-/* strip + stats */
-.strip{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;align-items:center;padding:22px 0;border-block:1px solid var(--line)}
-.strip p{font:500 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);width:100%;text-align:center}
-.strip span{font:700 1.05rem var(--display);color:var(--muted)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.stat{background:var(--surface);padding:22px}
-.stat strong{display:block;font:800 2.1rem/1 var(--display);font-variant-numeric:tabular-nums}
-.stat small{display:block;margin-top:8px;color:var(--muted);font-size:.86rem}
-
-.sec{display:flex;flex-direction:column;gap:32px}
-.head{display:flex;flex-direction:column;gap:12px;max-width:46em}
-.head p{color:var(--muted);font-size:1.05rem}
-
-/* services */
-.services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
-.svc{display:flex;flex-direction:column;gap:10px}
-.ico{width:40px;height:40px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
-.svc p{color:var(--muted);font-size:.95rem}
-.svc a{font-weight:600;font-size:.9rem;text-decoration:none;margin-top:auto}
-.tags{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:6px}
-.tags li,.tags i{font:normal 500 .74rem var(--mono);border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--muted)}
-
-/* deep-dive platform sections */
-.platform{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);overflow:hidden}
-.p-head{display:grid;grid-template-columns:1.3fr 1fr;gap:32px;padding:36px;border-bottom:1px solid var(--line);align-items:start}
-.p-head h2{margin-top:12px}
-.p-head p{color:var(--muted);margin-top:14px;font-size:1.03rem}
-.who{display:flex;flex-direction:column;gap:10px;background:var(--sunk);border:1px solid var(--line);border-radius:12px;padding:18px}
-.who h4{font:500 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.p-body{padding:36px;display:flex;flex-direction:column;gap:36px}
-.sub{font:500 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
-.caps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px 28px}
-.cap{display:flex;gap:12px;min-width:0}
-.cap::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:2px;background:var(--accent)}
-.cap p{color:var(--muted);font-size:.9rem;margin-top:2px}
-.inds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.ind{border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px;min-width:0}
-.ind p{color:var(--muted);font-size:.9rem}
-.flowrow{display:flex;align-items:stretch;gap:0;overflow-x:auto;padding-bottom:4px}
-.flowrow .node{flex:1 1 0;min-width:160px;grid-template-columns:1fr;gap:6px;align-content:start}
-.flowrow .arrow{flex:none;width:28px;display:grid;place-items:center;color:var(--muted)}
-
-/* zap / n8n recipes */
-.recipes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
-.recipe{border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;background:var(--surface);min-width:0}
-.recipe .chain{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.88rem}
-.recipe .chain span{background:var(--sunk);border:1px solid var(--line);border-radius:6px;padding:3px 9px}
-.recipe .chain span.t{background:var(--trigger-soft);border-color:transparent;color:var(--trigger);font-weight:600}
-.recipe .chain em{font-style:normal;color:var(--muted);font-family:var(--mono)}
-.recipe p{color:var(--muted);font-size:.9rem}
-.filters{display:flex;flex-wrap:wrap;gap:8px}
-.filters button{font:500 .85rem var(--body);border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:7px 14px;border-radius:999px;cursor:pointer}
-.filters button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-
-/* projects with diagrams */
-.filters button small{font:500 .72rem var(--mono);opacity:.7;margin-left:4px}
-.plist{display:flex;flex-direction:column;gap:20px}
-.more-wrap{display:flex;justify-content:center;margin-top:24px}.more-wrap[hidden]{display:none}
-.pcard{background:var(--surface);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}
-.pinfo{padding:28px;display:flex;flex-direction:column;gap:14px;min-width:0}
-.pmeta{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.kind{font:500 .7rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ok);background:var(--ok-soft);padding:3px 9px;border-radius:999px}
-.kind.sample{color:var(--muted);background:var(--sunk)}
-.pinfo h3{font-size:1.35rem}
-.pwho{color:var(--muted);font-size:.9rem;margin-top:-8px}
-.lbl{font:500 .7rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
-.pinfo ul:not(.tags){margin:0;padding-left:18px;font-size:.95rem}
-.pinfo li+li{margin-top:4px}
-.outcome{color:var(--ok);font-weight:500}
-.dia{background:var(--sunk);border-left:1px solid var(--line);padding:28px;display:flex;flex-direction:column;justify-content:center;min-width:0;
-  background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:18px 18px}
-.st{display:flex;flex-direction:column;gap:4px;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:9px 12px;background:var(--surface);min-width:0}
-.st b{font:500 .66rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
-.st span{font-size:.88rem;line-height:1.35}
-.st.t{border-left-color:var(--trigger)}.st.t b{color:var(--trigger)}
-.st.f{border-left-color:var(--muted);border-style:dashed;border-left-style:solid}.st.f b{color:var(--muted)}
-.st.ai{border-left-color:var(--ai)}.st.ai b{color:var(--ai)}
-.st.r{border-left-color:var(--ok)}.st.r b{color:var(--ok)}
-.conn{width:2px;height:16px;background:var(--line);margin-left:22px;flex:none}
-.branch{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px;border:1px dashed var(--line);border-radius:12px;padding:10px}
-.bcol{display:flex;flex-direction:column;gap:6px;min-width:0}
-.blabel{font:500 .68rem var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
-.bcol .conn{margin-left:14px;height:10px}
-
-/* lead sources panel */
-.sources{display:flex;flex-direction:column;gap:20px;padding:28px}
-.src-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.src-count{font:500 .8rem var(--mono);color:var(--ok);background:var(--ok-soft);padding:4px 10px;border-radius:999px}
-.src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px 24px}
-.src-group{min-width:0}
-.src-group .chips span{background:var(--trigger-soft);border-color:transparent;color:var(--ink)}
-.src-to{border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:.95rem}
-.src-to b{color:var(--ink);font-weight:600}
-
-/* process */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);counter-reset:s}
-.step{padding-right:18px;position:relative;display:flex;flex-direction:column;gap:10px}
-.step::before{counter-increment:s;content:"0" counter(s);font:500 .8rem var(--mono);color:var(--accent);background:var(--surface);border:1px solid var(--accent);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;position:relative;z-index:1;flex:none}
-.step::after{content:"";position:absolute;top:20px;left:40px;right:0;height:1px;background:var(--line)}
-.step:last-child::after{display:none}
-.step p{color:var(--muted);font-size:.9rem;margin-top:4px}
-
-/* toolkit */
-.tk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.tk .card{padding:20px}
-.tk h3{font-size:.98rem;margin-bottom:12px;display:flex;justify-content:space-between;gap:8px}
-.tk h3 small{font:400 .75rem var(--mono);color:var(--muted)}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips span{font-size:.84rem;background:var(--sunk);border:1px solid var(--line);border-radius:6px;padding:4px 9px}
-
-
-/* contact / hire me */
-.contact{position:relative;overflow:hidden;border-radius:24px;padding:56px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow)}
-.contact::before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--ink),var(--accent))}
-.hire{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center}
-.hire > *{min-width:0}
-.hire-pitch{display:flex;flex-direction:column;gap:18px}
-.hire-pitch h2{font-size:clamp(2rem,4.2vw,2.9rem);font-weight:800;letter-spacing:-.02em}
-.hire-pitch h2 em{font-style:normal;color:var(--accent)}
-.hire-pitch > p{color:var(--muted);font-size:1.05rem;max-width:32em}
-.avail{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:14px;background:var(--ok-soft);border:1px solid color-mix(in srgb,var(--ok) 25%,transparent)}
-.avail .dot{flex:none;width:10px;height:10px;margin-top:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px color-mix(in srgb,var(--ok) 20%,transparent)}
-.avail b{display:block;color:var(--ink);font-weight:600}
-.avail span{color:var(--muted);font-size:.92rem}
-.hire-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
-.contact .btn{padding:13px 22px}
-.contact .btn.wa{background:#25D366;border-color:#25D366;color:#06301A}
-.clist{list-style:none;margin:0;padding:6px 0;background:var(--sunk);border:1px solid var(--line);border-radius:18px}
-.clist li{display:flex;align-items:center;gap:14px;padding:14px 22px;min-width:0}
-.clist li+li{border-top:1px solid var(--line)}
-.clist .ico{width:38px;height:38px;border-radius:10px;background:var(--surface);border:1px solid var(--line);color:var(--accent)}
-.clist .txt{display:flex;flex-direction:column;min-width:0;flex:1}
-.clist small{font:500 .68rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.clist a,.clist b{color:var(--ink);font-weight:500;text-decoration:none;overflow-wrap:break-word}
-.clist a:hover{color:var(--accent);text-decoration:underline}
-@media (max-width:420px){nav .btn.ghost{display:none}}
-.copy{font:500 .64rem var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--surface);color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:1px 7px;margin-left:6px;cursor:pointer;vertical-align:1px}
-.copy:hover{border-color:var(--accent);color:var(--accent)}
-
-footer{border-top:1px solid var(--line);padding-block:24px;font:400 .8rem var(--mono);color:var(--muted)}
-footer .inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
-
-@media (max-width:960px){
-  .links{display:none}
-  .hero,.p-head{grid-template-columns:1fr}
-  .hire{grid-template-columns:minmax(0,1fr)}
-  .hire{gap:32px}
-  .caps,.inds,.tk{grid-template-columns:repeat(2,1fr)}
-  .steps{grid-template-columns:1fr;gap:20px}
-  .step{flex-direction:row;align-items:flex-start;padding:0;gap:14px}
-  .step::after{display:none}
-  .flowrow{flex-direction:column}
-  .flowrow .node{min-width:0}
-  .flowrow .arrow{width:auto;height:22px;transform:rotate(90deg)}
-}
-@media (max-width:960px){
-  .pcard{grid-template-columns:1fr}
-  .dia{border-left:0;border-top:1px solid var(--line)}
-}
-@media (max-width:640px){
-  .pinfo,.dia{padding:20px}
-  .branch{grid-template-columns:1fr}
-  .services,.caps,.inds,.tk,.recipes{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .p-head,.p-body{padding:22px}
-  .contact{padding:32px 20px;border-radius:20px}
-  .clist li{padding:12px 16px;gap:12px}
-  .hire-cta .btn{flex:1 1 100%;justify-content:center}
-  .node small{display:none}
-}
-</style>
-</head>
-<body>
-
-<nav class="gutter">
-  <div class="inner">
-    <a class="brand" href="#top"><span class="mark">SR</span>Sajid Rasheed</a>
-    <div class="links">
-      <a href="#expertise">Expertise</a><a href="#tools">Tools</a><a href="#who">Who I help</a><a href="#projects">Work</a><a href="#about">About</a><a href="#faq">FAQ</a>
-    </div>
-    <div style="display:flex;gap:8px"><a class="btn sm ghost" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a call</a><a class="btn sm" href="#contact">Hire me</a></div>
-  </div>
-</nav>
-
-<main class="gutter" id="top">
-<div class="inner stack">
-
-  <header class="hero">
-    <div>
-      <div class="me"><img class="avatar" src="/headshot.jpg" alt="Sajid Rasheed, real estate CRM and automation specialist" width="88" height="88" onerror="this.remove()"><p><b>Hi, I'm Sajid.</b><span>Follow Up Boss &amp; GoHighLevel expert, 4+ years in real estate CRM &amp; automation.</span></p></div>
-      <h1>I connect every real estate lead to your CRM, so <em>no lead is missed.</em></h1>
-      <p class="lead">I build CRM setups, lead-source integrations and AI agents that make sure every lead gets a fast reply, using Follow Up Boss, GoHighLevel, Zapier and MCP. Built for US real estate agents, teams, investors, wholesalers and lenders.</p>
-      <div class="cta">
-        <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
-        <a class="textlink" href="#projects">See my work <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="facts">
-        <span>📍 Karachi, Pakistan</span><span>🏠 Real estate CRM &amp; AI automation</span><span>🧑‍💻 CRM virtual assistant</span><span>🌍 Remote · US business hours</span>
-      </div>
-    </div>
-
-    <div class="run" aria-label="Example automation run">
-      <div class="run-head"><span>new-lead-intake · Follow Up Boss</span><span class="ok">● Succeeded</span></div>
-      <div class="run-body">
-        <div class="node t"><b>Trigger</b><span>New Zillow buyer inquiry</span><small>0.0s</small></div>
-        <div class="wire"></div>
-        <div class="node"><b>FUB</b><span>Create person, tag source, price + area</span><small>1.2s</small></div>
-        <div class="wire d2"></div>
-        <div class="node"><b>Lead flow</b><span>Round robin to agent, start action plan</span><small>2.0s</small></div>
-        <div class="wire d3"></div>
-        <div class="node r"><b>Result</b><span>Lead gets a text, agent gets a task</span><small>&lt; 1 min</small></div>
-      </div>
-    </div>
-  </header>
-
-  <section class="strip" aria-label="Main tools">
-    <p>Main tools</p>
-    <span>Follow Up Boss</span><span>GoHighLevel</span><span>Zapier</span><span>PandaDoc</span><span>DocuSign</span><span>n8n</span><span>Claude + MCP</span><span>OpenAI</span><span>Zillow</span><span>Realtor.com</span>
-  </section>
-
-  <section class="stats" aria-label="At a glance">
-    <div class="stat"><strong>4+ yrs</strong><small>experience in CRM, automation &amp; IT</small></div>
-    <div class="stat"><strong>5</strong><small>real estate client types: agents, teams, investors, wholesalers, lenders</small></div>
-    <div class="stat"><strong>180+</strong><small>real estate tools I connect to Follow Up Boss and GoHighLevel</small></div>
-    <div class="stat"><strong>L1 + L2</strong><small>n8n certified</small></div>
-  </section>
-
-  <section class="sec" id="results">
-    <div class="head">
-      <p class="eyebrow">Results</p>
-      <h2>What your team gets</h2>
-    </div>
-    <div class="hiw">
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Every lead gets a fast reply</h3><p>Portal, ad, text and website leads land in the CRM, go to the right agent and get an instant text, day or night.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></div><h3>No lead lost between tools</h3><p>SMS tools, dialers, Follow Up Boss, GoHighLevel and e-signature stay in sync. No copy-paste, no duplicates.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Less admin for agents</h3><p>Contracts sent when a deal closes, deal folders, call notes and CRM updates happen on their own, so agents spend time on calls.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Problems caught early</h3><p>Live Zaps and workflows are monitored with alerts, so a failed step gets fixed before a lead is lost.</p></div>
-    </div>
-  </section>
-
-  <section class="sec" id="expertise">
-    <div class="head">
-      <p class="eyebrow">Expertise</p>
-      <h2>What I do for real estate teams</h2>
-    </div>
-    <div class="pillars">
-      <article class="card pillar">
-        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><span class="role">Follow Up Boss expert</span></div>
-        <h3>Follow Up Boss for real estate</h3>
-        <p>Every lead source connected, routed to the right agent and followed up until it closes.</p>
-        <ul class="checks"><li>Automations 2.0: tag, stage and manual triggers</li><li>Action plans moved to Automations 2.0</li><li>Automations that start other automations</li><li>Lead Flow by source, price and area</li><li>Round robin, first-to-claim and ponds</li><li>Smart Lists and daily call lists</li><li>Lead sources by API and email parsing</li><li>Deal pipelines, stages and custom fields</li><li>Teams, roles and permissions</li><li>FUB Pixel and website lead tracking</li></ul>
-      </article>
-      <article class="card pillar">
-        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div><span class="role">GoHighLevel for real estate</span></div>
-        <h3>GoHighLevel for agents and investors</h3>
-        <p>One system for follow-up, booking and re-engagement, with GoHighLevel's built-in AI doing the first reply.</p>
-        <ul class="checks"><li>Conversation AI for SMS and chat replies</li><li>Voice AI to answer calls and book</li><li>AI Employee setup and tuning</li><li>Workflow AI and custom triggers</li><li>Buyer, seller and investor pipelines</li><li>SMS and email follow-up sequences</li><li>Missed-call text back</li><li>Calendars, reminders, no-show recovery</li><li>Database reactivation and AI campaigns</li><li>Snapshots, forms and funnels</li></ul>
-      </article>
-      <article class="card pillar">
-        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div><span class="role">Zapier expert</span></div>
-        <h3>Zapier: every tool talks to your CRM</h3>
-        <p>If a real estate tool has a Zapier app, I can connect it to Follow Up Boss or GoHighLevel in both directions, with AI steps where they help. Not just the tools listed here.</p>
-        <ul class="checks"><li>Zapier MCP: Claude and ChatGPT act in your apps</li><li>AI by Zapier steps that read and sort leads</li><li>Zapier Tables for round robin and lead logs</li><li>Interfaces and Forms for team tools</li><li>Lead sources into FUB or GHL</li><li>SMS tools and dialers ↔ CRM</li><li>Find-or-create, so no duplicates</li><li>Any tool with a Zapier app, webhook or API</li><li>Paths, Formatter, webhooks, email parser</li><li>Monitoring and error alerts</li></ul>
-      </article>
-      <article class="card pillar">
-        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 17c1.5-2 2.5-2 3 0s1.5 2 3 0"/></svg></div><span class="role">PandaDoc &amp; DocuSign</span></div>
-        <h3>E-signature that runs off your CRM</h3>
-        <p>Contracts go out the moment a deal is closed in the CRM, already filled in, so nobody retypes names, addresses or prices.</p>
-        <ul class="checks"><li>Deal closed in FUB or GHL sends the document</li><li>Any stage or tag can be the trigger</li><li>PandaDoc and DocuSign templates with CRM fields</li><li>Buyer, seller and assignment contracts</li><li>Signer order and reminders</li><li>Signed PDF saved to Google Drive</li><li>CRM stage and notes updated when signed</li><li>Team alert when a contract is completed</li></ul>
-      </article>
-      <article class="card pillar">
-        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></div><span class="role">AI automation</span></div>
-        <h3>AI agents for real estate</h3>
-        <p>AI that replies in seconds, qualifies leads, writes CRM notes and lets your team run the CRM by asking in plain English.</p>
-        <ul class="checks"><li>Claude + MCP for Follow Up Boss and GoHighLevel</li><li>AI SMS lead qualification (Hot/Warm/Cold)</li><li>Voice agents (Vapi, Retell) for speed-to-lead</li><li>AI call summaries saved to the CRM</li><li>AI follow-up drafts agents can send in one tap</li><li>OpenAI, Claude and Gemini</li></ul>
-      </article>
-      <article class="card pillar hl">
-        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></div><span class="role">CRM virtual assistant</span></div>
-        <h3>Your CRM virtual assistant</h3>
-        <p>Day-to-day CRM work handled for you in Follow Up Boss and GoHighLevel, so agents only see clean lists and hot leads.</p>
-        <ul class="checks"><li>Daily lead review and assignment</li><li>Tags, stages and notes kept up to date</li><li>Duplicate merges and data cleanup</li><li>Smart Lists and call lists every morning</li><li>New agent setup and permissions</li><li>Weekly lead and pipeline reports</li><li>Fixes when a lead source stops</li><li>US business hours</li></ul>
-      </article>
-      <article class="card pillar" style="grid-column:1/-1">
-        <div class="top"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><span class="role">Data migration</span></div>
-        <h3>Move and clean your CRM data</h3>
-        <p>Switch CRMs without losing contacts, notes or history, and start with data your team can trust.</p>
-        <ul class="checks"><li>Moves from REsimpli, Podio, kvCORE and more</li><li>Field mapping before anything is imported</li><li>Notes, tags, stages and history carried over</li><li>Duplicates found and merged</li><li>Phone and email formats cleaned</li><li>Test import, then the full move</li></ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="sec" id="tools">
-    <div class="head">
-      <p class="eyebrow">Integrations</p>
-      <h2>Already using these? I'll connect them to your CRM.</h2>
-      <p>180+ real estate tools, from portals and SMS tools to dialers, e-signature and AI voice. Each one feeds Follow Up Boss or GoHighLevel through a native integration, Zapier, Make, n8n or the API, so every lead lands with the right source, tags and owner, and follow-up starts on its own.</p>
-    </div>
-    <div class="tools">
-      <div class="card crm" style="grid-column:1/-1"><h3>CRMs<small>49</small></h3>
-        <div class="core"><div><span class="tool big">Follow Up Boss</span><span class="tool big">GoHighLevel</span></div><p><b>Full setup and ongoing management.</b> Lead flow, action plans, pipelines, workflows and day-to-day CRM admin, as your CRM specialist or virtual assistant.</p></div>
-        <p class="tdesc">Every other CRM below: I connect it to your lead sources and tools through native integrations, Zapier, Make or n8n, or move your data into Follow Up Boss or GoHighLevel.</p>
-        <div class="cgrps"><div class="cgrp"><h4>Investor &amp; wholesaling CRMs</h4><div class="chips"><span class="tool">REsimpli</span><span class="tool">Podio</span><span class="tool">InvestorFuse</span><span class="tool">FreedomSoft</span><span class="tool">Left Main REI</span><span class="tool">REIPro</span></div><details class="tmore"><summary>+ 5 more</summary><div class="chips"><span class="tool">Forefront CRM</span><span class="tool">REI BlackBook</span><span class="tool">InvestorLift</span><span class="tool">Pebble</span><span class="tool">Carrot CRM</span></div></details></div><div class="cgrp"><h4>Agent &amp; team CRMs</h4><div class="chips"><span class="tool">Lofty</span><span class="tool">kvCORE</span><span class="tool">BoomTown</span><span class="tool">Real Geeks</span><span class="tool">Chime</span></div><details class="tmore"><summary>+ 3 more</summary><div class="chips"><span class="tool">Wise Agent</span><span class="tool">LionDesk</span><span class="tool">Propertybase</span></div></details></div><div class="cgrp"><h4>General CRMs</h4><div class="chips"><span class="tool">Salesforce</span><span class="tool">HubSpot</span><span class="tool">Zoho CRM</span><span class="tool">Pipedrive</span><span class="tool">Keap</span></div><details class="tmore"><summary>+ 14 more</summary><div class="chips"><span class="tool">Monday CRM</span><span class="tool">Freshsales</span><span class="tool">Microsoft Dynamics 365</span><span class="tool">ActiveCampaign</span><span class="tool">Copper CRM</span><span class="tool">Insightly</span><span class="tool">Close CRM</span><span class="tool">Nutshell</span><span class="tool">Zendesk Sell</span><span class="tool">Bitrix24</span><span class="tool">Agile CRM</span><span class="tool">Capsule CRM</span><span class="tool">Creatio</span><span class="tool">Odoo CRM</span></div></details></div><div class="cgrp"><h4>Commercial real estate CRMs</h4><div class="chips"><span class="tool">AscendixRE</span><span class="tool">Apto</span><span class="tool">Buildout</span><span class="tool">VTS</span><span class="tool">DealCloud</span></div><details class="tmore"><summary>+ 4 more</summary><div class="chips"><span class="tool">ClientLook</span><span class="tool">REthink CRM</span><span class="tool">Juniper Square</span><span class="tool">Dealpath</span></div></details></div></div></div>
-      <div class="card"><h3>Lead sources, portals &amp; IDX websites<small>17</small></h3><p class="tdesc">Every new inquiry, including IDX website sign-ups, lands in Follow Up Boss with its source, tags and the right agent.</p><div class="chips"><span class="tool">Zillow</span><span class="tool">Realtor.com</span><span class="tool">Facebook &amp; Instagram Lead Ads</span><span class="tool">Google Ads</span><span class="tool">Ylopo</span><span class="tool">Sierra Interactive</span><span class="tool">RealSavvy</span><span class="tool">Showcase IDX</span></div><details class="tmore"><summary>+ 9 more</summary><div class="chips"><span class="tool">Website forms</span><span class="tool">Homes.com</span><span class="tool">IDX Broker</span><span class="tool">iHomefinder</span><span class="tool">AgentFire</span><span class="tool">HomeLight</span><span class="tool">FastExpert</span><span class="tool">RealScout</span><span class="tool">Lead emails (email parser)</span></div></details></div>
-      <div class="card"><h3>Text marketing &amp; SMS<small>12</small></h3><p class="tdesc">Interested replies leave the SMS tool and become CRM leads with a task.</p><div class="chips"><span class="tool">Smarter Contact</span><span class="tool">Launch Control</span><span class="tool">BatchLeads SMS</span><span class="tool">REI Reply</span><span class="tool">Salesmsg</span><span class="tool">Twilio</span></div><details class="tmore"><summary>+ 6 more</summary><div class="chips"><span class="tool">LeadSherpa</span><span class="tool">Textedly</span><span class="tool">SimpleTexting</span><span class="tool">EZ Texting</span><span class="tool">Aloware</span><span class="tool">Ringless voicemail</span></div></details></div>
-      <div class="card"><h3>Cold calling &amp; dialers<small>14</small></h3><p class="tdesc">Call outcomes are written back, so hot sellers never wait in a spreadsheet.</p><div class="chips"><span class="tool">BatchDialer</span><span class="tool">CallTools</span><span class="tool">Mojo Dialer</span><span class="tool">ReadyMode</span><span class="tool">PhoneBurner</span><span class="tool">CallRail</span></div><details class="tmore"><summary>+ 8 more</summary><div class="chips"><span class="tool">JustCall</span><span class="tool">Kixie</span><span class="tool">Aircall</span><span class="tool">VICIdial</span><span class="tool">Five9</span><span class="tool">Orum</span><span class="tool">Nooks</span><span class="tool">CallAction</span></div></details></div>
-      <div class="card"><h3>Lists &amp; property data<small>10</small></h3><p class="tdesc">Pulled and skip-traced lists go to the dialer, the SMS tool and the CRM without duplicates.</p><div class="chips"><span class="tool">PropStream</span><span class="tool">BatchLeads / BatchData</span><span class="tool">DealMachine</span><span class="tool">PropertyRadar</span><span class="tool">REISift</span><span class="tool">Apify</span></div><details class="tmore"><summary>+ 4 more</summary><div class="chips"><span class="tool">ListSource</span><span class="tool">Privy</span><span class="tool">Skip Genie</span><span class="tool">DataTree</span></div></details></div>
-      <div class="card"><h3>AI voice &amp; agents<small>9</small></h3><p class="tdesc">AI answers, qualifies and books leads, then saves the summary to the CRM.</p><div class="chips"><span class="tool">Vapi</span><span class="tool">Retell AI</span><span class="tool">Bland AI</span><span class="tool">Synthflow</span><span class="tool">OpenAI</span><span class="tool">Claude with MCP</span></div><details class="tmore"><summary>+ 3 more</summary><div class="chips"><span class="tool">ElevenLabs</span><span class="tool">Air AI</span><span class="tool">Gemini</span></div></details></div>
-      <div class="card"><h3>E-signature &amp; transactions<small>11</small></h3><p class="tdesc">Contracts are filled from CRM data and sent when a deal reaches the right stage.</p><div class="chips"><span class="tool">DocuSign</span><span class="tool">PandaDoc</span><span class="tool">Dotloop</span><span class="tool">SignNow</span><span class="tool">SkySlope</span></div><details class="tmore"><summary>+ 6 more</summary><div class="chips"><span class="tool">Dropbox Sign</span><span class="tool">Authentisign</span><span class="tool">BoldSign</span><span class="tool">Adobe Acrobat Sign</span><span class="tool">Jotform Sign</span><span class="tool">Brokermint</span></div></details></div>
-      <div class="card"><h3>Email &amp; nurture<small>13</small></h3><p class="tdesc">Long-term nurture keeps past leads and clients warm without manual sends.</p><div class="chips"><span class="tool">Mailchimp</span><span class="tool">ActiveCampaign</span><span class="tool">Brevo</span><span class="tool">Instantly</span><span class="tool">Gmail</span></div><details class="tmore"><summary>+ 8 more</summary><div class="chips"><span class="tool">Constant Contact</span><span class="tool">Klaviyo</span><span class="tool">Smartlead</span><span class="tool">Mailgun</span><span class="tool">SendGrid</span><span class="tool">BombBomb</span><span class="tool">Homebot</span><span class="tool">Fello</span></div></details></div>
-      <div class="card"><h3>Appointment scheduling<small>9</small></h3><p class="tdesc">Booked calls show up in the CRM, and reminders cut no-shows.</p><div class="chips"><span class="tool">Calendly</span><span class="tool">Cal.com</span><span class="tool">Acuity Scheduling</span><span class="tool">Google Calendar</span><span class="tool">Chili Piper</span></div><details class="tmore"><summary>+ 4 more</summary><div class="chips"><span class="tool">OnceHub</span><span class="tool">YouCanBook.me</span><span class="tool">Microsoft Bookings</span><span class="tool">Microsoft Outlook</span></div></details></div>
-      <div class="card"><h3>Forms &amp; data collection<small>8</small></h3><p class="tdesc">Seller, buyer and intake forms create or update the lead, with no copy and paste.</p><div class="chips"><span class="tool">Jotform</span><span class="tool">Typeform</span><span class="tool">Google Forms</span><span class="tool">Gravity Forms</span><span class="tool">Fillout</span></div><details class="tmore"><summary>+ 3 more</summary><div class="chips"><span class="tool">Formstack</span><span class="tool">SurveyMonkey</span><span class="tool">Cognito Forms</span></div></details></div>
-      <div class="card"><h3>Phone, chat &amp; video<small>10</small></h3><p class="tdesc">Team alerts, calls and messages all tie back to the lead.</p><div class="chips"><span class="tool">Slack</span><span class="tool">OpenPhone</span><span class="tool">Zoom</span><span class="tool">Google Workspace</span><span class="tool">WhatsApp Business</span></div><details class="tmore"><summary>+ 5 more</summary><div class="chips"><span class="tool">Microsoft Teams</span><span class="tool">Google Meet</span><span class="tool">RingCentral</span><span class="tool">Dialpad</span><span class="tool">GoTo Connect</span></div></details></div>
-      <div class="card"><h3>Project management<small>12</small></h3><p class="tdesc">Deals and tasks show up in the board your team already uses.</p><div class="chips"><span class="tool">ClickUp</span><span class="tool">Trello</span><span class="tool">Asana</span><span class="tool">Monday.com</span><span class="tool">Airtable</span><span class="tool">Google Sheets</span></div><details class="tmore"><summary>+ 6 more</summary><div class="chips"><span class="tool">Notion</span><span class="tool">Basecamp</span><span class="tool">Wrike</span><span class="tool">Teamwork</span><span class="tool">Slack Lists</span><span class="tool">Google Drive</span></div></details></div>
-      <div class="card"><h3>Automation layer<small>10</small></h3><p class="tdesc">The glue between everything, with error alerts on every workflow.</p><div class="chips"><span class="tool">Zapier</span><span class="tool">Make</span><span class="tool">n8n</span><span class="tool">Webhooks</span><span class="tool">REST APIs</span></div><details class="tmore"><summary>+ 5 more</summary><div class="chips"><span class="tool">Pabbly Connect</span><span class="tool">Integrately</span><span class="tool">Albato</span><span class="tool">Workato</span><span class="tool">API Nation</span></div></details></div>
-    </div>
-    <div class="tcta"><p><b>Don't see your tool?</b> These are only examples. If it has a Zapier app, webhooks or an API, I can connect it to your CRM.</p><a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Ask about your stack</a></div>
-  </section>
-
-  <section class="sec" id="who">
-    <div class="head">
-      <p class="eyebrow">Who I help</p>
-      <h2>Built for how real estate works</h2>
-    </div>
-    <div class="who3">
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Agents &amp; teams</h3><p class="pain">Portal and ad leads arrive in different places, and some wait too long for a first call.</p><ul class="checks"><li>Every source into FUB with the right tags</li><li>Round robin and lead ponds</li><li>Speed-to-lead alerts and re-assignment</li><li>Buyer and seller action plans</li></ul></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="4.5"/><path d="M10.7 12.3L21 2M17 6l3 3M15 8l2 2"/></svg></div><h3>Investors, wholesalers &amp; land investors</h3><p class="pain">Hot replies sit in SMS tools and dialers until someone copies them into the CRM.</p><ul class="checks"><li>Smarter Contact / Launch Control → CRM</li><li>Dialer outcomes written back</li><li>Seller lists → dialer, SMS tool &amp; CRM</li><li>AI SMS qualification</li><li>Offer → contract with PandaDoc or DocuSign</li></ul></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z"/></svg></div><h3>Lenders</h3><p class="pain">Agents send buyers by email, and nobody sees the loan status.</p><ul class="checks"><li>Agent referrals straight into the CRM</li><li>Status updates back to the agent</li><li>Document request reminders</li><li>Pre-approval follow-up sequences</li></ul></div>
-    </div>
-  </section>
-
-  <!-- ============ PROJECTS ============ -->
-  <section class="sec" id="projects">
-    <div class="head">
-      <p class="eyebrow">Projects</p>
-      <h2>Systems I've built, step by step</h2>
-      <p>Each card shows the problem, what I built and the result. Client names are kept confidential.</p>
-    </div>
-    <div class="filters" role="group" aria-label="Filter projects" id="proj-filters"></div>
-    <div class="plist" id="proj-list"></div>
-    <div class="more-wrap"><button type="button" class="btn ghost" id="proj-more" aria-expanded="false"></button></div>
-  </section>
-
-
-
-  <section class="sec" id="how-i-work">
-    <div class="head">
-      <p class="eyebrow">How I work</p>
-      <h2>From first call to a CRM that runs itself</h2>
-    </div>
-    <div class="hiw">
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>1. Audit your CRM and lead sources</h3><p>On a call in US business hours, we map every lead source, where leads get stuck and what should happen to each one.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>2. Build the setup and automations</h3><p>Lead flow, action plans, pipelines and Zaps, with clear updates so you know what's done and what's next.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><h3>3. Test with real leads</h3><p>Real test leads and edge cases run through every workflow before anything goes live.</p></div>
-      <div class="card"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></div><h3>4. Launch, train and manage</h3><p>Your team gets a walkthrough and written docs, error alerts are switched on, and I can keep managing the CRM month to month.</p></div>
-    </div>
-  </section>
-
-
-  <section class="sec" id="about">
-    <div class="head">
-      <p class="eyebrow">About</p>
-      <h2>The person behind your CRM</h2>
-    </div>
-    <div class="about">
-      <img src="/portrait.jpg" alt="Sajid Rasheed" width="640" height="800" loading="lazy">
-      <div class="txt">
-        <p>I'm <b>Sajid Rasheed</b>, a CRM and automation specialist with a <b>Bachelor's in Computer Science</b>, based in Karachi and working US business hours. For more than 4 years I've been turning messy lead flow into systems that run on their own.</p>
-        <p>My deep work is in <b>Follow Up Boss</b> and <b>GoHighLevel</b>: full setups, ongoing management and day-to-day CRM virtual assistant support for agents, teams, investors, wholesalers and lenders. Around that, I use <b>Zapier</b> to connect whatever else your business runs on, from dialers and SMS tools to IDX websites and PandaDoc or DocuSign contracts.</p>
-        <p>I keep things simple: one clear plan, tested before launch, and monitored after, so your team spends its time on calls, not on the CRM.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="faq">
-    <div class="head">
-      <p class="eyebrow">FAQ</p>
-      <h2>Common questions</h2>
-    </div>
-    <div class="faq">
-      <details class="card"><summary>My leads come from Zillow, Facebook, my website and texting. Can they all go into one place?</summary><p>Yes, that's the core of what I do. Each source is connected to your CRM with its own tag, so you can see where every lead came from, and the right agent is notified within seconds.</p></details>
-      <details class="card"><summary>What happens if an automation stops working?</summary><p>Every workflow I build has error alerts. If a step fails, for example because an app changed its login or a field is missing, the alert reaches me and the lead isn't silently lost.</p></details>
-      <details class="card"><summary>Can AI really reply to my leads?</summary><p>It can handle the first conversation: it asks about timeline, budget and area, then marks the lead hot, warm or cold in your CRM. Hot leads go straight to an agent, so people still close the deals.</p></details>
-      <details class="card"><summary>We pay for a CRM, but the team barely uses it. Can you fix that?</summary><p>Usually, yes. Most of the time the CRM has too many manual steps. I clean up stages and tags, automate the busy work and build simple daily call lists so agents open it every morning.</p></details>
-      <details class="card"><summary>Which hours do you work?</summary><p>I work in US business hours from Pakistan, so you can reach me during your day for calls, questions and quick fixes.</p></details>
-      <details class="card"><summary>Can you move my contacts from another CRM into Follow Up Boss or GoHighLevel?</summary><p>Yes. I map every field first, run a small test import, and then move contacts, notes, tags and stages, so your team picks up where it left off.</p></details>
-      <details class="card"><summary>How do you stop duplicate contacts?</summary><p>Duplicates usually come from several tools creating the same person. I set every integration to search for the contact first and update it, and I merge the duplicates that already exist.</p></details>
-      <details class="card"><summary>Can you work as our CRM virtual assistant?</summary><p>Yes. Besides building, I can run the CRM day to day: assign and review leads, keep tags and stages clean, prepare call lists and send you a weekly report.</p></details>
-      <details class="card"><summary>We still use action plans in Follow Up Boss. Can you move us to Automations 2.0?</summary><p>Yes. I rebuild your action plans as automations, add tag and stage triggers so Zapier and other tools can start them, and test each one before you switch.</p></details>
-      <details class="card"><summary>Can Claude or ChatGPT work inside our CRM?</summary><p>Yes, through MCP. Your team can ask things like &quot;Which new leads haven't been called today?&quot; or &quot;Add a note and a follow-up task&quot;, and the AI does it in Follow Up Boss or GoHighLevel.</p></details>
-      <details class="card"><summary>Do you work with investor CRMs like REsimpli or Podio?</summary><p>I connect them to your lead sources, SMS tools and dialers through native integrations or Zapier. If you want to switch, I can move your data into Follow Up Boss or GoHighLevel.</p></details>
-      <details class="card"><summary>How do we get started?</summary><p>Book a 30-minute call. We go through your lead sources and CRM together, and I send you a short plan of what to automate first.</p></details>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="hire">
-      <div class="hire-pitch">
-        <p class="eyebrow">Hire me</p>
-        <h2>Let's make sure <em>no lead is missed.</em></h2>
-        <p>Tell me about your CRM and lead sources. I'll show you what can be automated in Follow Up Boss, GoHighLevel and Zapier.</p>
-        <div class="avail"><span class="dot"></span><div><b>Open to full-time roles</b><span>Remote for US and worldwide teams, or onsite in Lahore / Karachi.</span></div></div>
-        <div class="hire-cta">
-          <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">Book a 30-min call</a>
-          <a class="btn wa" href="https://wa.me/923103560168" target="_blank" rel="noopener">WhatsApp me</a>
+<html lang="en" data-p="teal">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Keyflow Systems | Real Estate CRM &amp; AI Automation Agency</title>
+    <meta
+      name="description"
+      content="We build CRM systems and AI automation for US real estate teams. Follow Up Boss, GoHighLevel and Zapier set up, connected and managed, so no lead is missed."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0F2A44" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Keyflow Systems" />
+    <meta property="og:url" content="https://sajid-rasheed-portfolio.vercel.app/" />
+    <meta property="og:title" content="Keyflow Systems | Real Estate CRM &amp; AI Automation Agency" />
+    <meta
+      property="og:description"
+      content="We build CRM systems and AI automation for US real estate teams. Follow Up Boss, GoHighLevel and Zapier set up, connected and managed, so no lead is missed."
+    />
+    <meta property="og:image" content="https://sajid-rasheed-portfolio.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Keyflow Systems, real estate CRM and AI automation agency" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="https://sajid-rasheed-portfolio.vercel.app/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/site.js" defer></script>
+  </head>
+  <body>
+    <nav class="gutter">
+      <div class="inner">
+        <a class="brand" href="/"
+          ><svg class="klogo" viewBox="590 217 1228 330" role="img" aria-label="Keyflow Systems">
+            <path
+              fill="var(--logo-n)"
+              fill-rule="evenodd"
+              d="M677 538C671 532 671 534 671 475L671 422L675 417C680 411 684 404 686 398L686 394L694 394L702 394L702 451C702 503 702 509 704 509C706 510 867 510 869 509C871 509 871 503 871 451L871 394L879 394L887 394L888 399C890 405 892 410 898 416L902 422L902 476C902 534 902 532 896 537L893 540L787 540L680 540L677 538ZM1322 462C1321 462 1321 457 1321 451L1321 441L1349 441C1384 441 1381 443 1381 424C1381 408 1380 407 1374 414C1368 421 1362 424 1349 424C1339 424 1337 423 1332 421C1324 417 1318 410 1314 402L1310 396L1310 360L1310 324L1322 324L1335 324L1335 357C1335 389 1336 390 1338 394C1344 404 1362 406 1372 397C1379 391 1380 387 1380 353L1380 324L1393 324L1406 324L1406 383C1406 444 1406 448 1402 454C1396 462 1394 462 1356 463C1338 463 1322 463 1322 462ZM1229 423C1207 417 1195 399 1195 373C1195 341 1213 321 1244 321C1273 321 1292 342 1292 373L1292 380L1256 380C1217 380 1219 380 1221 387C1224 396 1234 403 1245 403C1256 403 1261 400 1267 391L1269 389L1278 394C1284 397 1288 400 1288 400C1288 405 1275 417 1265 422C1258 425 1238 426 1229 423ZM1588 424C1565 418 1552 400 1552 373C1552 341 1571 321 1604 321C1636 321 1655 341 1655 373C1655 400 1643 417 1619 424C1612 425 1596 425 1588 424ZM1081 422C1080 422 1080 390 1080 352L1080 283L1093 283L1106 283L1106 310C1106 334 1106 338 1107 338C1109 339 1108 340 1130 313C1141 300 1151 288 1152 286L1156 283L1172 283L1188 284L1160 317C1145 335 1132 350 1132 351C1131 352 1139 362 1153 378C1185 415 1190 421 1190 422C1190 423 1183 423 1173 423C1157 423 1157 423 1155 420C1154 419 1143 406 1131 392C1117 375 1110 366 1108 366L1106 366L1106 394L1106 423L1094 423C1087 423 1081 423 1081 422ZM1446 422C1446 421 1446 403 1446 382L1446 344L1433 344L1421 344L1421 334L1421 324L1433 324L1446 324L1446 311C1447 295 1449 290 1456 286C1461 283 1462 283 1478 283L1494 283L1494 293C1494 305 1495 304 1482 304C1471 304 1471 304 1471 316L1472 324L1484 324L1497 324L1497 334L1497 344L1484 344L1472 344L1471 384L1471 423L1459 423C1450 423 1447 423 1446 422ZM1508 422C1507 422 1507 390 1507 352L1507 283L1520 283L1532 284L1532 353L1532 422L1520 423C1514 423 1508 423 1508 422ZM1683 422C1682 421 1681 414 1680 405C1679 396 1676 376 1673 358C1671 341 1669 327 1669 326C1669 324 1693 323 1693 325C1694 326 1695 333 1695 342C1696 350 1698 367 1700 380C1701 393 1702 405 1703 405C1704 407 1706 406 1706 403C1707 398 1711 375 1715 348L1719 324L1739 324L1759 324L1759 327C1760 330 1762 343 1766 368C1772 407 1772 407 1774 406C1775 405 1776 402 1777 394C1778 388 1779 369 1781 353L1784 324L1797 324C1803 324 1809 324 1809 325C1809 326 1796 418 1795 421L1795 423L1774 423L1754 422L1750 402C1749 391 1746 374 1744 364C1743 355 1742 346 1741 344C1741 342 1740 341 1739 341C1738 341 1737 342 1737 344C1734 357 1733 369 1729 392C1727 407 1725 420 1724 421C1724 423 1724 423 1703 423C1688 423 1683 423 1683 422ZM1612 402C1618 400 1624 395 1627 390C1630 385 1631 369 1629 361C1623 339 1591 337 1580 357C1576 364 1576 383 1580 390C1586 401 1599 406 1612 402ZM683 370C682 365 676 358 670 353L665 349L678 338C701 319 734 292 740 287L745 283L747 288C750 294 756 301 762 305L764 307L762 309C761 310 747 322 731 335C715 348 698 362 693 366L684 374L683 370ZM849 340C811 309 808 306 810 306C812 306 822 296 825 290L828 283L834 288C837 290 853 304 870 318C887 331 902 344 904 346C909 349 909 349 904 353C899 356 895 361 891 368L888 373L849 340ZM1266 360C1266 344 1238 337 1226 350C1223 353 1220 360 1221 361C1221 362 1231 362 1244 362C1265 362 1266 362 1266 360Z"
+            />
+            <path
+              fill="var(--logo-t)"
+              fill-rule="evenodd"
+              d="M1082 537C1075 535 1069 527 1070 523C1071 521 1078 522 1079 524C1082 533 1099 532 1099 523C1099 519 1096 518 1088 515C1076 512 1072 509 1072 501C1072 490 1086 483 1099 489C1103 491 1107 496 1107 499C1107 502 1100 502 1097 498C1093 493 1082 493 1080 499C1079 503 1082 506 1092 509C1103 512 1108 516 1108 523C1108 534 1095 541 1082 537ZM1230 537C1224 534 1219 529 1219 524C1219 521 1227 521 1227 524C1229 530 1241 532 1246 528C1251 522 1248 519 1235 515C1223 512 1219 507 1220 499C1223 483 1252 483 1256 498C1256 501 1256 501 1252 501C1248 501 1247 501 1247 500C1247 495 1235 493 1231 496C1226 501 1230 506 1240 508C1251 511 1256 515 1256 523C1256 534 1243 541 1230 537ZM1536 537C1530 535 1527 533 1525 528C1523 523 1523 522 1528 522C1530 522 1531 523 1532 525C1537 533 1552 531 1552 523C1552 519 1550 518 1541 515C1529 512 1525 509 1525 501C1525 493 1532 487 1542 487C1551 487 1560 493 1560 499C1560 502 1553 502 1551 499C1549 493 1537 493 1534 499C1532 503 1535 505 1545 509C1557 512 1561 516 1561 523C1561 533 1548 540 1536 537ZM1159 527L1159 518L1150 503C1145 495 1141 488 1141 487C1141 487 1143 487 1145 487C1151 487 1151 487 1158 500L1163 510L1170 499L1176 488L1180 487C1183 487 1185 487 1185 488C1185 488 1181 495 1176 503L1168 517L1168 527L1168 537L1164 537L1159 537L1159 527ZM1305 516L1305 495L1297 495L1290 495L1290 491L1290 488L1310 487L1329 487L1329 491L1329 495L1322 495L1314 495L1314 516L1314 537L1310 537L1305 537L1305 516ZM1365 512L1366 488L1381 488L1396 488L1397 491L1397 495L1386 495L1374 495L1374 502L1374 508L1384 508L1395 508L1395 512L1395 516L1384 516L1374 516L1374 523L1374 530L1386 530L1397 530L1397 534L1397 537L1381 537L1365 537L1365 512ZM1434 512L1434 488L1441 488L1447 488L1452 499C1454 505 1457 514 1458 518L1461 526L1462 522C1463 520 1465 511 1468 502L1474 488L1480 488L1486 488L1487 512L1487 537L1482 537L1478 537L1478 518C1478 507 1478 498 1478 498C1478 499 1469 525 1466 534C1465 537 1464 537 1461 537C1457 537 1457 536 1455 532C1454 529 1451 520 1448 512L1443 498L1443 518L1443 537L1438 537L1434 537L1434 512ZM736 476C728 472 725 464 729 456C734 447 730 448 786 447L835 447L838 449C848 456 848 469 838 476L835 478L787 478C744 478 739 478 736 476ZM630 429C605 421 592 392 604 369C621 334 673 337 684 374C695 408 664 440 630 429ZM917 429C905 425 896 417 890 405C887 399 886 381 889 373C892 363 902 352 914 347C923 343 939 343 948 348C982 364 982 411 948 427C940 431 926 432 917 429ZM650 405C656 402 662 393 662 388C662 384 659 378 657 375C645 362 624 370 624 388C624 401 638 410 650 405ZM938 404C945 401 949 395 949 388C949 376 940 368 929 369C910 371 906 395 922 404C926 406 934 407 938 404ZM771 310C728 293 737 229 783 225C823 222 846 273 817 301C805 311 786 315 771 310ZM795 285C809 279 808 258 795 252C779 245 763 260 769 275C773 286 785 290 795 285Z"
+            /></svg
+        ></a>
+        <div class="links" id="menu">
+          <a href="/" aria-current="page">Home</a><a href="/about">About</a><a href="/#why-us">Why choose us</a
+          ><span class="dd"
+            ><a href="/services">Services</a
+            ><span class="ddm"
+              ><a href="/services#s-fub"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" /></svg></span
+                ><span class="mt"><b>Follow Up Boss</b><small>CRM for agents and teams</small></span></a
+              ><a href="/services#s-ghl"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M3 10h18M9 4v16" /></svg></span
+                ><span class="mt"><b>GoHighLevel</b><small>CRM for real estate</small></span></a
+              ><a href="/services#s-zapier"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7z" /></svg></span
+                ><span class="mt"><b>Zapier</b><small>Automation and integrations</small></span></a
+              ><a href="/services#s-contracts"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <path d="M14 2v6h6" />
+                    <path d="M8 17c1.5-2 2.5-2 3 0s1.5 2 3 0" /></svg></span
+                ><span class="mt"><b>DocuSign &amp; PandaDoc</b><small>Contract automation</small></span></a
+              ><a href="/services#s-ai"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z" />
+                    <path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" /></svg></span
+                ><span class="mt"><b>AI agents &amp; MCP</b><small>AI inside your CRM</small></span></a
+              ><a href="/services#s-management"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h9M17 18h3" />
+                    <circle cx="15" cy="6" r="2" />
+                    <circle cx="9" cy="12" r="2" />
+                    <circle cx="15" cy="18" r="2" /></svg></span
+                ><span class="mt"><b>CRM management</b><small>Day-to-day CRM work</small></span></a
+              ><a href="/services#s-migration"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <ellipse cx="12" cy="5" rx="8" ry="3" />
+                    <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5" />
+                    <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" /></svg></span
+                ><span class="mt"><b>CRM data migration</b><small>Move and clean your data</small></span></a
+              ><a href="/services" class="all"
+                ><span class="mi"
+                  ><svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" /></svg></span
+                ><span class="mt"><b>All services</b><small>See everything we do</small></span></a
+              ></span
+            ></span
+          ><a href="/industries">Industries</a><a href="/integrations">Integrations</a><a href="/contact">Contact</a
+          ><a href="/contact#faq">FAQ</a>
+        </div>
+        <div class="nav-end">
+          <a class="btn sm" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener"
+            >Book a call</a
+          >
         </div>
       </div>
-      <ul class="clist" aria-label="Contact details">
-        <li><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div><div class="txt"><small>Email <button class="copy" type="button" id="copy-email">Copy</button></small><a id="email" href="mailto:sajid.smartautomation@gmail.com">sajid.smartautomation@<wbr>gmail.com</a></div></li>
-        <li><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><div class="txt"><small>Phone / WhatsApp</small><a href="https://wa.me/923103560168" target="_blank" rel="noopener">+92 310 3560168</a></div></li>
-        <li><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div><div class="txt"><small>LinkedIn</small><a href="https://www.linkedin.com/in/meetsajidrasheed" target="_blank" rel="noopener">in/meetsajidrasheed</a></div></li>
-        <li><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><div class="txt"><small>Calendly</small><a href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener">30 min CRM &amp; automation call</a></div></li>
-        <li><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="txt"><small>Location</small><b>Karachi, Pakistan · UTC+5</b></div></li>
-        <li><div class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div class="txt"><small>Hours</small><b>Work in US business hours</b></div></li>
-      </ul>
-    </div>
-  </section>
+    </nav>
+    <main class="gutter" id="top">
+      <div class="inner">
+        <div class="page stack">
+          <header class="hero">
+            <svg class="net" viewBox="0 0 1620 740" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path
+                d="M938 10L845 76M1233 9L1122 36M1520 74L1433 79M65 185L72 69M398 148L380 73M544 129L489 21M544 129L398 148M682 136L680 58M682 136L544 129M772 132L845 76M772 132L682 136M939 158L938 10M1141 131L1122 36M1421 203L1274 169M1540 194L1520 74M315 342L248 206M925 290L939 158M925 290L817 328M1280 294L1274 169M1368 266L1274 169M1368 266L1280 294M66 401L44 339M202 437L315 342M202 437L66 401M323 390L202 321M323 390L202 437M552 388L475 316M642 414L698 293M771 448L817 328M771 448L642 414M1390 422L1287 468M1558 399L1587 271M166 570L202 437M166 570L54 560M330 535L323 390M616 525L552 388M616 525L642 414M616 525L496 530M824 580L771 448M937 589L824 580M29 698L54 560M218 675L166 570M315 682L330 535M315 682L218 675M992 730L937 589M1220 666L1280 542M1392 704L1381 571"
+                stroke="#2DD4BF"
+                stroke-width="1.2"
+                fill="none"
+              />
+              <g fill="#0F2A44" stroke="#2DD4BF" stroke-width="2">
+                <circle cx="72" cy="69" r="5" />
+                <circle cx="380" cy="73" r="3" />
+                <circle cx="489" cy="21" r="3" />
+                <circle cx="680" cy="58" r="5" />
+                <circle cx="845" cy="76" r="3" />
+                <circle cx="938" cy="10" r="3" />
+                <circle cx="1122" cy="36" r="3" />
+                <circle cx="1233" cy="9" r="5" />
+                <circle cx="1433" cy="79" r="3" />
+                <circle cx="1520" cy="74" r="3" />
+                <circle cx="65" cy="185" r="3" />
+                <circle cx="248" cy="206" r="5" />
+                <circle cx="398" cy="148" r="3" />
+                <circle cx="544" cy="129" r="3" />
+                <circle cx="682" cy="136" r="3" />
+                <circle cx="772" cy="132" r="5" />
+                <circle cx="939" cy="158" r="3" />
+                <circle cx="1141" cy="131" r="3" />
+                <circle cx="1274" cy="169" r="3" />
+                <circle cx="1421" cy="203" r="5" />
+                <circle cx="1540" cy="194" r="3" />
+                <circle cx="44" cy="339" r="3" />
+                <circle cx="202" cy="321" r="3" />
+                <circle cx="315" cy="342" r="5" />
+                <circle cx="475" cy="316" r="3" />
+                <circle cx="698" cy="293" r="3" />
+                <circle cx="817" cy="328" r="3" />
+                <circle cx="925" cy="290" r="5" />
+                <circle cx="1280" cy="294" r="3" />
+                <circle cx="1368" cy="266" r="3" />
+                <circle cx="1587" cy="271" r="5" />
+                <circle cx="66" cy="401" r="3" />
+                <circle cx="202" cy="437" r="3" />
+                <circle cx="323" cy="390" r="3" />
+                <circle cx="552" cy="388" r="5" />
+                <circle cx="642" cy="414" r="3" />
+                <circle cx="771" cy="448" r="3" />
+                <circle cx="1287" cy="468" r="3" />
+                <circle cx="1390" cy="422" r="3" />
+                <circle cx="1558" cy="399" r="3" />
+                <circle cx="54" cy="560" r="5" />
+                <circle cx="166" cy="570" r="3" />
+                <circle cx="330" cy="535" r="3" />
+                <circle cx="496" cy="530" r="3" />
+                <circle cx="616" cy="525" r="5" />
+                <circle cx="824" cy="580" r="3" />
+                <circle cx="937" cy="589" r="3" />
+                <circle cx="1280" cy="542" r="5" />
+                <circle cx="1381" cy="571" r="3" />
+                <circle cx="29" cy="698" r="3" />
+                <circle cx="218" cy="675" r="5" />
+                <circle cx="315" cy="682" r="3" />
+                <circle cx="992" cy="730" r="3" />
+                <circle cx="1220" cy="666" r="3" />
+                <circle cx="1392" cy="704" r="5" />
+              </g>
+            </svg>
+            <div>
+              <p class="eyebrow">Real estate CRM &amp; AI automation agency</p>
+              <h1>We connect every real estate lead to your CRM, so <em>no lead is missed.</em></h1>
+              <p class="lead">
+                We build CRM setups, lead-source integrations and AI agents that make sure every lead gets a fast reply, using Follow Up
+                Boss, GoHighLevel, Zapier and MCP. Built for US real estate agents, teams, investors, wholesalers and lenders.
+              </p>
+            </div>
 
-</div>
-</main>
-
-<footer class="gutter"><div class="inner"><span>© 2026 Sajid Rasheed</span><span>CRM &amp; AI Automation Specialist</span></div></footer>
-
-<script>
-/* ---- Edit content here ---- */
-
-/* ---- Projects: k = t trigger, a action, f logic/filter, ai AI step, r result ---- */
-const PROJECTS = [
-  {cat:"Zapier", kind:"Real estate build", featured:true, title:"Hot SMS leads into Follow Up Boss with round-robin assignment",
-   who:"Real estate investors & wholesalers",
-   problem:"Teams ran text campaigns in Smarter Contact and Launch Control. Hot replies stayed in the SMS tool until someone copied them into the CRM by hand.",
-   built:["Zap triggers the moment a lead is marked Hot","Maps phone, property address, campaign and reply into FUB fields","Searches FUB first so no duplicate people are created","FUB lead flow assigns acquisition reps by round robin and starts the seller action plan"],
-   tools:["Smarter Contact","Launch Control","Zapier","Follow Up Boss"],
-   outcome:"Hot leads reach the right rep automatically, with full context, instead of waiting for manual entry.",
-   flow:[["t","SMS tool","Lead marked \"Hot\""],["a","Zapier","Format phone, map property fields"],["f","Zapier","Find person in Follow Up Boss"],
-     {branch:[{label:"New lead",steps:[["a","FUB","Create person, tag source + campaign"]]},{label:"Already exists",steps:[["a","FUB","Update person, add reply as note"]]}]},
-     ["a","FUB lead flow","Round robin to acquisition rep"],["r","Result","Action plan started, rep notified"]]},
-
-  {cat:"Follow Up Boss", kind:"Real estate build", featured:true, title:"Complete Follow Up Boss setup for an investor team",
-   who:"Investor & wholesaler teams",
-   problem:"Leads from SMS, dialers, website and ads arrived in different ways, with no clear owner or follow-up plan.",
-   built:["Connected every lead source with native integrations and Zapier","Lead flow rules per source, round robin across acquisition reps","Unclaimed leads re-assigned or moved to a lead pond","Action plans by stage, daily smart lists and a deal pipeline to closing"],
-   tools:["Follow Up Boss","Zapier","SMS tools","Dialers","Meta Lead Ads"],
-   outcome:"Every lead has an owner, a next step and a place in the pipeline.",
-   flow:[["t","Lead sources","SMS · dialer · website · Meta"],["a","FUB lead flow","Rules per source"],["a","Round robin","Assign acquisition rep"],["f","Not contacted?","Re-assign or lead pond"],["a","Action plans","By stage: new, hot, nurture"],["a","Smart lists","Daily call lists"],["r","Deal pipeline","Offer → contract → closed"]]},
-
-  {cat:"GoHighLevel", kind:"Real estate build", featured:true, title:"GoHighLevel pipeline and follow-up for a wholesaler",
-   who:"Real estate wholesalers",
-   problem:"Seller leads had no clear stages, and follow-up depended on memory.",
-   built:["Hot leads from SMS and dialer tools pushed into GHL with Zapier","Pipeline: New → Contacted → Offer made → Under contract → Closed","Stage triggers create tasks and send follow-up texts","Under contract sends the PandaDoc contract through Zapier"],
-   tools:["GoHighLevel","Zapier","PandaDoc","SMS tools"],
-   outcome:"Clear pipeline, automatic follow-up, and contracts sent on time.",
-   flow:[["t","Zapier","Hot lead from SMS / dialer"],["a","GHL pipeline","New → Contacted → Offer"],["a","GHL workflow","Tasks + follow-up texts per stage"],["a","Zapier","Under contract → PandaDoc"],["r","Closed","Drive folder + team notified"]]},
-
-  {cat:"Zapier", kind:"Real estate build", featured:true, title:"Closed deal → PandaDoc contract filled and sent automatically",
-   who:"Real estate teams",
-   problem:"When a deal moved to contract, someone retyped names, property details and price into the contract template.",
-   built:["Stage change in Follow Up Boss starts the Zap","Pulls person and deal fields and maps them into PandaDoc template tokens","Sends the document for e-signature","When signed: saves the PDF to Google Drive and updates the FUB stage"],
-   tools:["Follow Up Boss","Zapier","PandaDoc","Google Drive"],
-   outcome:"Contracts go out in minutes with correct details, and signed copies are filed with no manual work.",
-   flow:[["t","FUB","Deal stage → \"Under contract\""],["a","Zapier","Get person + deal fields"],["a","PandaDoc","Create from template, map fields"],["a","PandaDoc","Send for e-signature"],
-     ["t","PandaDoc","Document completed"],["r","Google Drive + FUB","Signed PDF saved, stage updated"]]},
-
-  {cat:"AI agents", kind:"Real estate build", featured:true, title:"AI SMS lead qualification agent",
-   who:"Real estate investors",
-   problem:"Reps spent hours texting back and forth with sellers who were not ready to sell.",
-   built:["Webhook receives each seller reply","n8n AI agent (OpenAI / Claude) asks about motivation, timeline, condition and price, with memory per phone number","Classifies the lead as Hot, Warm or Cold","Hot leads go to FUB and a rep with a conversation summary"],
-   tools:["n8n","OpenAI","Claude","Follow Up Boss","SMS tool"],
-   outcome:"Reps only talk to qualified sellers, with the background already summarized.",
-   flow:[["t","Webhook","Seller replies to text"],["ai","n8n AI agent","Qualifying questions with memory"],["f","Classify","Hot / Warm / Cold"],
-     {branch:[{label:"Hot",steps:[["a","FUB","Create + assign rep"]]},{label:"Warm",steps:[["a","FUB","Nurture action plan"]]},{label:"Cold",steps:[["a","SMS tool","Tag, stop texting"]]}]},
-     ["r","Rep","Gets conversation summary"]]},
-
-  {cat:"AI & n8n", kind:"Sample build", featured:true, title:"Workflow health monitor for Zapier and n8n",
-   who:"Teams running many automations",
-   problem:"Failed automations were noticed days later, after leads were already lost.",
-   built:["n8n checks for failed Zapier and n8n runs every hour","Groups errors by workflow and step","Posts a Slack alert with the error and a link","Logs incidents to Google Sheets"],
-   tools:["n8n","Zapier","Slack","Google Sheets"],
-   outcome:"Problems are found and fixed within the hour.",
-   flow:[["t","n8n Schedule","Every hour"],["a","n8n","Check failed runs"],["f","Errors found?","Group by workflow"],["a","Slack","Alert with details"],["r","Google Sheets","Incident logged"]]},
-
-  {cat:"AI agents", kind:"Sample build", featured:true, title:"Manage Follow Up Boss and GoHighLevel with Claude through MCP",
-   who:"Real estate admins and team leads",
-   problem:"Admins and team leads spend hours clicking through the CRM for routine work: finding leads, updating contacts, moving deals and pulling reports.",
-   built:["Connected Follow Up Boss and GoHighLevel to Claude through an MCP server","Team can ask in plain English: \"Show Meta leads not contacted in 48 hours\", \"Move this deal to Under Contract\", \"Add a note and assign to Sarah\", \"Summarize this week's pipeline\"","Permissions limited to the actions the team actually needs"],
-   tools:["Claude","MCP","Follow Up Boss","GoHighLevel"],
-   outcome:"Routine CRM admin done in seconds with simple prompts instead of manual clicks.",
-   flow:[["t","Team prompt","Asks in plain English"],["ai","Claude","Understands the request"],["a","MCP server","Picks the allowed action"],["a","FUB / GHL API","Reads or updates the CRM"],["r","Result","Back in chat"]]},
-
-  {cat:"Zapier", kind:"Real estate build", title:"Cold-calling dialer outcomes routed into Follow Up Boss",
-   who:"Investor call teams",
-   problem:"Callers set dispositions in the dialer, but the CRM never knew which leads were interested or needed a callback.",
-   built:["Zap triggers on every saved call disposition","Zapier Paths split the flow by outcome","Interested leads become Hot in FUB and get assigned","Callbacks create a dated task; dead leads are tagged and removed from lists"],
-   tools:["Cold-calling dialer","Zapier","Follow Up Boss"],
-   outcome:"Every call outcome lands in the CRM, so no interested seller is forgotten.",
-   flow:[["t","Dialer","Call disposition saved"],["f","Zapier Paths","Split by disposition"],
-     {branch:[{label:"Interested",steps:[["a","FUB","Stage \"Hot\", assign rep"]]},{label:"Callback",steps:[["a","FUB","Task on callback date"]]},{label:"Not interested",steps:[["a","FUB","Tag, remove from list"]]}]},
-     ["r","Result","CRM matches the dialer"]]},
-
-  {cat:"AI & n8n", kind:"Sample build", title:"Lead hub: Zapier collects, n8n processes",
-   who:"Teams with many lead sources",
-   problem:"Many lead sources, each with its own format, and complex logic that would need dozens of Zap steps.",
-   built:["Zapier uses its app triggers to catch leads from SMS tools, dialers and websites","Each Zap sends the lead to one n8n webhook","n8n normalizes data with JavaScript, dedupes against the CRM and scores the lead with AI","Creates or updates the lead in Follow Up Boss through the API, with an error workflow for failures"],
-   tools:["Zapier","n8n","JavaScript","OpenAI","Follow Up Boss API"],
-   outcome:"One place for lead logic, fewer Zap tasks, and clean data in the CRM.",
-   flow:[["t","Zapier","Leads from SMS, dialer, website"],["a","Zapier","POST to n8n webhook"],["a","n8n Code","Normalize phone + email"],["f","n8n","Dedupe via CRM API"],["ai","n8n AI","Score motivation from notes"],["a","n8n HTTP","Create/update in Follow Up Boss"],["r","Error workflow","Retry + alert on failure"]]},
-
-  {cat:"AI agents", kind:"Real estate build", title:"Internal operations assistant in Slack",
-   who:"Real estate operations teams",
-   problem:"Staff interrupted each other to find leads, create tasks or look up processes.",
-   built:["Slack message starts the n8n agent","Agent uses tools: search FUB, create ClickUp task, look up SOPs","Replies in the same Slack thread"],
-   tools:["n8n","Gemini","Slack","Follow Up Boss","ClickUp"],
-   outcome:"Quick answers and tasks without leaving Slack.",
-   flow:[["t","Slack","Message to the bot"],["ai","n8n AI agent","Decides which tool to use"],["a","Tools","FUB search · ClickUp task · SOP lookup"],["r","Slack","Reply in thread"]]},
-
-  {cat:"Follow Up Boss", kind:"Sample build", title:"Zillow and Realtor.com leads auto-tagged and assigned in FUB",
-   who:"Real estate agents & teams",
-   problem:"Portal leads arrived without consistent tags, so the wrong agent often got the lead.",
-   built:["Native portal integrations send leads straight into Follow Up Boss","Lead flow rules tag each lead by source, price range and area","Leads are assigned to the right agent or team by those rules","Source-specific action plans start automatically"],
-   tools:["Zillow","Realtor.com","Follow Up Boss"],
-   outcome:"Each portal lead goes to the right agent with the right follow-up plan.",
-   flow:[["t","Zillow / Realtor.com","New inquiry"],["a","FUB lead flow","Tag source, price, area"],["f","Rules","Which agent covers this?"],["a","FUB","Assign agent"],["r","Action plan","Source-specific follow-up starts"]]},
-
-  {cat:"Follow Up Boss", kind:"Sample build", title:"Speed-to-lead alert with automatic re-assignment",
-   who:"Real estate teams",
-   problem:"Some new leads waited too long for a first call, and managers only found out later.",
-   built:["New lead starts a 5-minute timer","Zapier checks FUB for a logged call or text","No contact: lead is re-assigned to the next agent","Manager gets a Slack alert with the lead link"],
-   tools:["Follow Up Boss","Zapier","Slack"],
-   outcome:"No new lead waits more than a few minutes for a first contact.",
-   flow:[["t","FUB","New lead assigned"],["a","Zapier","Delay 5 minutes"],["f","Zapier","Call or text logged?"],
-     {branch:[{label:"Yes",steps:[["r","Done","No action needed"]]},{label:"No",steps:[["a","FUB","Re-assign to next agent"]]}]},
-     ["r","Slack","Manager alerted"]]},
-
-  {cat:"Zapier", kind:"Sample build", title:"Skip-traced list import to dialer and SMS tool",
-   who:"Real estate investors & wholesalers",
-   problem:"Skip-traced lists were cleaned and uploaded by hand to several tools before every campaign.",
-   built:["New rows in Google Sheets start the Zap","Formatter cleans phone numbers and names","Duplicates and existing CRM contacts are skipped","Clean records are pushed to the dialer and SMS tool lists"],
-   tools:["Google Sheets","Zapier","Cold-calling dialer","Smarter Contact"],
-   outcome:"Campaign lists are ready in minutes instead of hours of CSV work.",
-   flow:[["t","Google Sheets","New skip-traced rows"],["a","Zapier Formatter","Clean phones + names"],["f","Zapier","Duplicate or existing contact?"],["a","Dialer","Add to calling list"],["r","SMS tool","Add to text campaign"]]},
-
-  {cat:"Follow Up Boss", kind:"Sample build", title:"Buyer nurture: new matching listings sent automatically",
-   who:"Buyer agents",
-   problem:"Agents forgot to send new listings to buyers who were still searching.",
-   built:["Buyer criteria stored in FUB custom fields","New matching listing triggers the Zap","Personal text and email sent with the listing link","Buyer reply moves the lead to Hot and creates a call task"],
-   tools:["Follow Up Boss","Zapier","Listing feed"],
-   outcome:"Buyers stay engaged, and agents call when interest is high.",
-   flow:[["t","Listing feed","New matching listing"],["a","FUB","Find buyers with matching criteria"],["a","FUB","Send text + email with link"],["t","Buyer","Replies"],["r","FUB","Stage Hot + call task"]]},
-
-  {cat:"Zapier", kind:"Sample build", title:"Lender handoff with status updates back to the agent",
-   who:"Agents & lending partners",
-   problem:"Buyers who needed pre-approval were passed to lenders by email, and agents never saw the status.",
-   built:["FUB tag \"Needs pre-approval\" starts the Zap","Lead is created in the lender's CRM with notes","Lender status changes are sent back as FUB notes","Agent is notified when the buyer is pre-approved"],
-   tools:["Follow Up Boss","Zapier","Lender CRM"],
-   outcome:"Agent and lender work from the same up-to-date information.",
-   flow:[["t","FUB","Tag \"Needs pre-approval\""],["a","Zapier","Create lead in lender CRM"],["t","Lender CRM","Status changed"],["a","FUB","Add status note"],["r","Agent","Notified: pre-approved"]]},
-
-  {cat:"Zapier", kind:"Sample build", title:"Google Drive folders created for every new deal",
-   who:"Real estate teams",
-   problem:"Staff created deal folders by hand, with different names and structures.",
-   built:["New deal in the CRM starts the Zap","Main folder created with a standard name (address or client)","Sub-folders for contracts, photos and documents","Folder link saved back to the CRM and shared with the team"],
-   tools:["Zapier","Google Drive","Follow Up Boss","Pipedrive"],
-   outcome:"Every deal has the same organized folder, linked from the CRM.",
-   flow:[["t","CRM","New deal created"],["a","Google Drive","Create main folder"],["a","Google Drive","Create sub-folders"],["a","CRM","Save folder link"],["r","Team","Folder shared"]]},
-
-  {cat:"Zapier", kind:"Sample build", title:"CRM migration with field mapping and cleanup",
-   who:"Businesses switching CRMs",
-   problem:"Moving years of contacts, tags and notes between CRMs risked lost and duplicated data.",
-   built:["Exported old CRM data and mapped every field to the new CRM","Cleaned phones, emails and tags before import","Imported contacts, then notes and history through the API","Checked record counts and spot-checked samples after import"],
-   tools:["Make.com","Zapier","REST APIs","CSV","Google Sheets"],
-   outcome:"A clean move to the new CRM with history kept.",
-   flow:[["t","Old CRM","Export contacts + notes"],["a","Google Sheets","Map + clean fields"],["f","Check","Duplicates removed"],["a","Make.com","Import through API"],["r","New CRM","Counts verified"]]},
-
-  {cat:"AI agents", kind:"Sample build", title:"AI call summary saved to the CRM",
-   who:"Sales & acquisition teams",
-   problem:"Reps wrote call notes from memory, and important details were missed.",
-   built:["Call recording or transcript is sent to n8n","AI summarizes the call, extracts key facts and the next step","Summary is saved as a CRM note","Next step becomes a dated task"],
-   tools:["n8n","OpenAI","Claude","Follow Up Boss","Dialer"],
-   outcome:"Consistent call notes and clear next steps after every call.",
-   flow:[["t","Dialer","Call ended + recording"],["a","n8n","Get transcript"],["ai","AI","Summary, key facts, next step"],["a","FUB","Save note"],["r","FUB","Next-step task created"]]},
-
-  {cat:"AI & n8n", kind:"Sample build", title:"Property data lookup added to every lead",
-   who:"Real estate investors",
-   problem:"Acquisition reps looked up property details by hand before every call.",
-   built:["New lead with an address triggers n8n","HTTP request calls a property data API","JSON response mapped to CRM custom fields","Rep sees property details before calling"],
-   tools:["n8n","REST API","JSON","Follow Up Boss"],
-   outcome:"Reps start every call with the property facts in front of them.",
-   flow:[["t","CRM","New lead with address"],["a","n8n HTTP","Property data API"],["a","n8n","Map JSON to fields"],["r","CRM","Property details on lead"]]},
-
-  {cat:"GoHighLevel", kind:"Sample build", title:"GoHighLevel snapshot for fast client launches",
-   who:"Real estate teams and agencies",
-   problem:"Every new client account was built from scratch.",
-   built:["Built a full sub-account: pipelines, workflows, calendars, forms, templates","Saved it as a snapshot","New client: load snapshot, set custom values, connect phone and email","Account ready to use the same day"],
-   tools:["GoHighLevel","Snapshots","Custom values"],
-   outcome:"New client accounts launch in a fraction of the time, all set up the same way.",
-   flow:[["t","Agency","New client signed"],["a","GHL","Load snapshot"],["a","GHL","Set custom values"],["a","GHL","Connect phone + email"],["r","Client","Account live"]]},
-
-  {cat:"GoHighLevel", kind:"Sample build", title:"Missed-call text back and review requests",
-   who:"Real estate agents & teams",
-   problem:"Missed calls became lost customers, and happy customers rarely left reviews.",
-   built:["Missed call triggers an instant text","Reply creates a contact and opportunity","Finished job triggers a review request","Unhappy replies alert the owner instead of asking for a review"],
-   tools:["GoHighLevel","Reputation management"],
-   outcome:"Fewer lost callers and more online reviews.",
-   flow:[["t","Phone","Missed call"],["a","GHL","Instant text back"],["a","GHL","Contact + opportunity"],["t","GHL","Job completed"],["r","GHL","Review request sent"]]},
-
-  {cat:"GoHighLevel", kind:"Sample build", title:"Database reactivation campaign",
-   who:"Agents and investors with old leads",
-   problem:"Thousands of old leads sat in the CRM with no follow-up.",
-   built:["Smart list of leads with no activity in 90+ days","Text campaign with a simple offer or question","AI bot handles replies and qualifies interest","Interested leads go back into the pipeline with a task"],
-   tools:["GoHighLevel","Conversation AI","SMS"],
-   outcome:"Old leads turn into new conversations and appointments.",
-   flow:[["t","GHL","Leads inactive 90+ days"],["a","GHL","Reactivation text"],["ai","GHL AI bot","Handles replies"],["f","Interested?","Qualify"],["r","Pipeline","Back in pipeline + task"]]},
-
-  {cat:"AI agents", kind:"Sample build", title:"VAPI outbound voice agent that qualifies and books leads",
-   who:"Real estate investors, agents and service businesses",
-   problem:"New leads went cold because the team couldn't call every lead within minutes.",
-   built:["New CRM lead starts an n8n workflow that places a VAPI outbound call","Voice agent asks qualifying questions with a tuned prompt","Function calls check the calendar and book during the call","End-of-call webhook sends transcript and summary back to the CRM"],
-   tools:["VAPI","n8n","OpenAI","Twilio","Follow Up Boss / GoHighLevel"],
-   outcome:"Every new lead gets a call within minutes, and reps receive qualified appointments with notes.",
-   flow:[["t","CRM","New lead created"],["a","n8n","Start VAPI outbound call"],["ai","VAPI voice agent","Qualifying conversation"],
-     {branch:[{label:"Qualified",steps:[["a","Calendar","Book on the call"]]},{label:"Not now",steps:[["a","CRM","Nurture + callback task"]]}]},
-     ["r","Webhook → CRM","Transcript + summary saved"]]},
-
-];
-
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const chain = arr => `<div class="chain">${arr.map((s,i)=>`${i?'<em>→</em>':''}<span${i===0?' class="t"':''}>${esc(s)}</span>`).join('')}</div>`;
-
-
-const stepHTML = s => s.branch
-  ? `<div class="branch" style="--n:${s.branch.length}">${s.branch.map(b=>`<div class="bcol"><span class="blabel">${esc(b.label)}</span>${b.steps.map(x=>node(x)).join('<div class="conn"></div>')}</div>`).join('')}</div>`
-  : node(s);
-const node = ([k,app,text]) => `<div class="st ${k}"><b>${esc(app)}</b><span>${esc(text)}</span></div>`;
-const projBox = document.getElementById('proj-list'), pf = document.getElementById('proj-filters');
-const pcats = ["All", ...new Set(PROJECTS.map(p => p.cat))];
-const moreBtn = document.getElementById('proj-more');
-let showAll = false, curCat = "All";
-function renderProjects(cat){
-  curCat = cat;
-  const list = PROJECTS.filter(p => cat==="All" || p.cat===cat);
-  const limited = cat==="All" && !showAll;
-  const shown = limited ? list.filter(p => p.featured) : list;
-  moreBtn.parentElement.hidden = cat!=="All";
-  moreBtn.textContent = showAll ? 'Show fewer builds' : `See all builds (${list.length - shown.length} more)`;
-  moreBtn.setAttribute('aria-expanded', showAll);
-  projBox.innerHTML = shown.map(p => `
-  <article class="pcard">
-    <div class="pinfo">
-      <div class="pmeta"><span class="eyebrow" style="color:var(--trigger)">${esc(p.cat)}</span><span class="kind ${p.kind==='Sample build'?'sample':''}">${esc(p.kind)}</span></div>
-      <h3>${esc(p.title)}</h3>
-      <p class="pwho">${esc(p.who)}</p>
-      <div><p class="lbl">Problem</p><p>${esc(p.problem)}</p></div>
-      <div><p class="lbl">What I built</p><ul>${p.built.map(b=>`<li>${esc(b)}</li>`).join('')}</ul></div>
-      <div><p class="lbl">Outcome</p><p class="outcome">${esc(p.outcome)}</p></div>
-      <ul class="tags">${p.tools.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
-    </div>
-    <div class="dia" aria-label="Workflow diagram">${p.flow.map(stepHTML).join('<div class="conn"></div>')}</div>
-  </article>`).join('');
-  [...pf.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.cat===cat));
-}
-pf.innerHTML = pcats.map(c => `<button type="button" id="pf-${c.replace(/\W/g,'')}" data-cat="${esc(c)}">${esc(c)} <small>${c==='All'?PROJECTS.length:PROJECTS.filter(p=>p.cat===c).length}</small></button>`).join('');
-pf.addEventListener('click', e => { const b = e.target.closest('button'); if (b) renderProjects(b.dataset.cat); });
-moreBtn.addEventListener('click', () => { const wasAll = showAll; showAll = !showAll; renderProjects(curCat); if (wasAll) document.getElementById('projects').scrollIntoView(); });
-renderProjects("All");
-
-
-
-document.getElementById('copy-email').addEventListener('click', e => {
-  const b = e.currentTarget, el = document.getElementById('email');
-  const select = () => { const r=document.createRange(); r.selectNodeContents(el); const s=getSelection(); s.removeAllRanges(); s.addRange(r); };
-  if (!navigator.clipboard) return select();
-  navigator.clipboard.writeText(el.textContent).then(() => { b.textContent='Copied'; setTimeout(()=>b.textContent='Copy',1600); }).catch(select);
-});
-</script>
-</body>
+            <div class="run" aria-label="Example automation run">
+              <div class="run-head"><span>new-lead-intake · Follow Up Boss</span><span class="ok">● Succeeded</span></div>
+              <div class="run-body">
+                <div class="node t"><b>Trigger</b><span>New Zillow buyer inquiry</span><small>0.0s</small></div>
+                <div class="wire"></div>
+                <div class="node"><b>FUB</b><span>Create person, tag source, price + area</span><small>1.2s</small></div>
+                <div class="wire d2"></div>
+                <div class="node"><b>Lead flow</b><span>Round robin to agent, start action plan</span><small>2.0s</small></div>
+                <div class="wire d3"></div>
+                <div class="node r"><b>Result</b><span>Lead gets a text, agent gets a task</span><small>&lt; 1 min</small></div>
+              </div>
+            </div>
+          </header>
+          <section class="stats" aria-label="At a glance">
+            <div class="stat"><strong>4+ yrs</strong><small>experience in CRM, automation &amp; IT</small></div>
+            <div class="stat">
+              <strong>8</strong><small>real estate client types, from agents and investors to lenders and property managers</small>
+            </div>
+            <div class="stat"><strong>180+</strong><small>real estate tools we connect to Follow Up Boss and GoHighLevel</small></div>
+          </section>
+          <section class="pain2">
+            <div>
+              <p class="eyebrow">Sound familiar?</p>
+              <h2>We pay for a CRM. Why are we still losing leads?</h2>
+              <a class="btn" href="/services">See how we fix it</a>
+            </div>
+            <ul>
+              <li>Portal and ad leads arrive in different places, and some wait too long for a first call.</li>
+              <li>Hot replies sit in SMS tools and dialers until someone copies them into the CRM.</li>
+              <li>Seller leads have no clear stages, and follow-up depends on memory.</li>
+              <li>You pay for a CRM, but the team barely uses it.</li>
+              <li>Several tools create the same person, so duplicates keep coming.</li>
+              <li>Agents send buyers by email, and nobody sees the loan status.</li>
+            </ul>
+          </section>
+          <section class="sec">
+            <div class="head">
+              <p class="eyebrow">Services</p>
+              <h2>What we do for real estate teams</h2>
+            </div>
+            <div class="svcg three bold">
+              <a class="card svcc" href="/services#s-fub"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+                  </svg>
+                </div>
+                <h3>Follow Up Boss</h3>
+                <p>Every lead source connected, routed to the right agent and followed up until it closes.</p>
+                <span class="go">See what's included</span></a
+              >
+              <a class="card svcc" href="/services#s-ghl"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M3 10h18M9 4v16" />
+                  </svg>
+                </div>
+                <h3>GoHighLevel</h3>
+                <p>One system for follow-up, booking and re-engagement, with GoHighLevel's built-in AI doing the first reply.</p>
+                <span class="go">See what's included</span></a
+              >
+              <a class="card svcc" href="/services#s-zapier"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+                  </svg>
+                </div>
+                <h3>Zapier</h3>
+                <p>New Zaps built and existing ones fixed, with two, three or more tools joined in one workflow around your CRM.</p>
+                <span class="go">See what's included</span></a
+              >
+              <a class="card svcc" href="/services#s-contracts"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <path d="M14 2v6h6" />
+                    <path d="M8 17c1.5-2 2.5-2 3 0s1.5 2 3 0" />
+                  </svg>
+                </div>
+                <h3>DocuSign &amp; PandaDoc</h3>
+                <p>
+                  Contracts go out the moment a deal is closed in the CRM, already filled in, so nobody retypes names, addresses or prices.
+                </p>
+                <span class="go">See what's included</span></a
+              >
+              <a class="card svcc" href="/services#s-ai"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3l1.9 4.6L18.5 9l-4.6 1.9L12 15.5l-1.9-4.6L5.5 9l4.6-1.4z" />
+                    <path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z" />
+                  </svg>
+                </div>
+                <h3>AI agents &amp; MCP</h3>
+                <p>
+                  AI that replies in seconds, qualifies leads, writes CRM notes and lets your team run the CRM by asking in plain English.
+                </p>
+                <span class="go">See what's included</span></a
+              >
+              <a class="card svcc" href="/services#s-management"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h9M17 18h3" />
+                    <circle cx="15" cy="6" r="2" />
+                    <circle cx="9" cy="12" r="2" />
+                    <circle cx="15" cy="18" r="2" />
+                  </svg>
+                </div>
+                <h3>CRM management</h3>
+                <p>Day-to-day CRM work handled for you in Follow Up Boss and GoHighLevel, so agents only see clean lists and hot leads.</p>
+                <span class="go">See what's included</span></a
+              >
+            </div>
+          </section>
+          <section class="sec band white" id="results">
+            <div class="head">
+              <p class="eyebrow">Results</p>
+              <h2>What your team gets</h2>
+            </div>
+            <div class="hiw">
+              <div class="card">
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7z" />
+                  </svg>
+                </div>
+                <h3>Every lead gets a fast reply</h3>
+                <p>Portal, ad, text and website leads land in the CRM, go to the right agent and get an instant text, day or night.</p>
+              </div>
+              <div class="card">
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7" />
+                    <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7" />
+                  </svg>
+                </div>
+                <h3>No lead lost between tools</h3>
+                <p>SMS tools, dialers, Follow Up Boss, GoHighLevel and e-signature stay in sync. No copy-paste, no duplicates.</p>
+              </div>
+              <div class="card">
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                </div>
+                <h3>Less admin for agents</h3>
+                <p>
+                  Contracts sent when a deal closes, deal folders, call notes and CRM updates happen on their own, so agents spend time on
+                  calls.
+                </p>
+              </div>
+              <div class="card">
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <h3>Problems caught early</h3>
+                <p>Live Zaps and workflows are monitored with alerts, so a failed step gets fixed before a lead is lost.</p>
+              </div>
+            </div>
+          </section>
+          <section class="sec">
+            <div class="head">
+              <p class="eyebrow">Industries</p>
+              <h2>Built for how real estate works</h2>
+            </div>
+            <div class="svcg three">
+              <a class="card svcc" href="/industries"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8" />
+                  </svg>
+                </div>
+                <h3>Agents &amp; teams</h3>
+                <p>Portal and ad leads arrive in different places, and some wait too long for a first call.</p>
+                <span class="go">How we help</span></a
+              >
+              <a class="card svcc" href="/industries"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="7.5" cy="15.5" r="4.5" />
+                    <path d="M10.7 12.3L21 2M17 6l3 3M15 8l2 2" />
+                  </svg>
+                </div>
+                <h3>Wholesalers, property &amp; land investors</h3>
+                <p>Hot replies sit in SMS tools and dialers until someone copies them into the CRM.</p>
+                <span class="go">How we help</span></a
+              >
+              <a class="card svcc" href="/industries"
+                ><div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 21h18M5 21V10M19 21V10M9 21V10M15 21V10M2 10l10-7 10 7z" />
+                  </svg>
+                </div>
+                <h3>Lenders</h3>
+                <p>Agents send buyers by email, and nobody sees the loan status.</p>
+                <span class="go">How we help</span></a
+              >
+            </div>
+          </section>
+          <section class="band white apps">
+            <div>
+              <p class="eyebrow">Integrations</p>
+              <h2>Already using these? We'll connect them to your CRM.</h2>
+              <p>180+ real estate tools, from portals and SMS tools to dialers, loan systems, e-signature and AI voice.</p>
+              <a class="btn" href="/integrations">See all integrations</a>
+            </div>
+            <ul class="tiles">
+              <li>Follow Up Boss</li>
+              <li>GoHighLevel</li>
+              <li>Zillow</li>
+              <li>Realtor.com</li>
+              <li>Meta Lead Ads</li>
+              <li>Zapier</li>
+              <li>Twilio</li>
+              <li>Launch Control</li>
+              <li>BatchDialer</li>
+              <li>CallRail</li>
+              <li>PandaDoc</li>
+              <li>DocuSign</li>
+              <li>Slack</li>
+              <li>Google Sheets</li>
+              <li>Calendly</li>
+              <li>Claude + MCP</li>
+            </ul>
+          </section>
+          <section class="sec band tint" id="why-us">
+            <div class="head mid">
+              <p class="eyebrow">Why choose us</p>
+              <h2>Real estate CRM work, from setup to handoff</h2>
+            </div>
+            <div class="whyg">
+              <div>
+                <span class="ico"
+                  ><svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M3 10h18M9 4v16" /></svg
+                ></span>
+                <div>
+                  <h3>CRM expertise</h3>
+                  <p>Hands-on work with Follow Up Boss and GoHighLevel.</p>
+                </div>
+              </div>
+              <div>
+                <span class="ico"
+                  ><svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" /></svg
+                ></span>
+                <div>
+                  <h3>Real estate focus</h3>
+                  <p>We understand lead management, offers, contracts, follow-ups and dispositions.</p>
+                </div>
+              </div>
+              <div>
+                <span class="ico"
+                  ><svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M13 2L4 14h7l-1 8 9-12h-7z" /></svg
+                ></span>
+                <div>
+                  <h3>Zapier expertise</h3>
+                  <p>Your CRM is connected with the rest of your business, so information moves on its own.</p>
+                </div>
+              </div>
+              <div>
+                <span class="ico"
+                  ><svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="5" cy="6" r="2.5" />
+                    <circle cx="19" cy="18" r="2.5" />
+                    <path d="M7.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h7.5" /></svg
+                ></span>
+                <div>
+                  <h3>End-to-end delivery</h3>
+                  <p>From CRM setup to integrations and automation, with one point of contact.</p>
+                </div>
+              </div>
+              <div>
+                <span class="ico"
+                  ><svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z" />
+                    <path d="M8.500 12l2.500 2.500 4.500-5" /></svg
+                ></span>
+                <div>
+                  <h3>Reliable workflows</h3>
+                  <p>Every automation is tested end to end before handoff.</p>
+                </div>
+              </div>
+              <div>
+                <span class="ico"
+                  ><svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect x="3" y="6" width="13" height="12" rx="2" />
+                    <path d="M16 10l5-3v10l-5-3z" /></svg
+                ></span>
+                <div>
+                  <h3>Organized setup</h3>
+                  <p>Clean systems with a recorded walkthrough, so your team can manage them with confidence.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="sec">
+            <div class="head mid">
+              <p class="eyebrow">How we work</p>
+              <h2>From first call to a CRM that runs itself</h2>
+            </div>
+            <ol class="path">
+              <li>
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3" />
+                  </svg>
+                </div>
+                <span>Step 1</span>
+                <h3>Audit your CRM and lead sources</h3>
+              </li>
+              <li>
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14" />
+                  </svg>
+                </div>
+                <span>Step 2</span>
+                <h3>Confirm scope and pricing</h3>
+              </li>
+              <li>
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4L15 12l-3-3 2.7-2.7z" />
+                  </svg>
+                </div>
+                <span>Step 3</span>
+                <h3>Build the setup and automations</h3>
+              </li>
+              <li>
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M9 11l3 3 8-8" />
+                    <path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10" />
+                  </svg>
+                </div>
+                <span>Step 4</span>
+                <h3>Test with real leads</h3>
+              </li>
+              <li>
+                <div class="ico">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M23 7l-7 5 7 5V7z" />
+                    <rect x="1" y="5" width="15" height="14" rx="2" />
+                  </svg>
+                </div>
+                <span>Step 5</span>
+                <h3>Launch, train and manage</h3>
+              </li>
+            </ol>
+            <div class="midb">
+              <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener"
+                >Book a 30-min call</a
+              ><a class="textlink" href="/about#how-i-work">See each step <span aria-hidden="true">→</span></a>
+            </div>
+          </section>
+          <section class="band navy whoband">
+            <img src="/portrait.jpg" alt="Sajid Rasheed, founder of Keyflow Systems" width="640" height="800" loading="lazy" />
+            <div>
+              <p class="eyebrow">Who we are</p>
+              <h2>The agency behind your CRM</h2>
+              <p>
+                We keep things simple: one clear plan, tested before launch, and monitored after, so your team spends its time on calls, not
+                on the CRM.
+              </p>
+              <p>
+                Keyflow Systems is led by <b>Sajid Rasheed</b>, a CRM and automation specialist with a Bachelor's in Computer Science and
+                more than 4 years of experience.
+              </p>
+              <ul class="creds">
+                <li><b>4+ years</b><span>CRM, automation &amp; IT</span></li>
+                <li><b>Bachelor's</b><span>Computer Science</span></li>
+              </ul>
+              <a class="btn" href="/about">More about us</a>
+            </div>
+          </section>
+          <section class="final">
+            <h2>Let's make sure no lead is missed.</h2>
+            <p>Send us a message about your current setup. We'll tell you what can be improved, and what to automate first.</p>
+            <div class="cta">
+              <a class="btn" href="https://calendly.com/sajid-smartautomation/30-min-crm-automation-call" target="_blank" rel="noopener"
+                >Book a 30-min call</a
+              ><a class="btn ghost" href="/contact">Contact us</a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <a class="wafloat" href="https://wa.me/923103560168" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"
+      ><svg
+        width="26"
+        height="26"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z" />
+        <path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-.9.9a4.6 4.6 0 0 1-1.9-1.9l.9-.9-1-2z" /></svg
+    ></a>
+    <footer class="gutter">
+      <div class="inner fg">
+        <div>
+          <svg class="klogo" viewBox="590 217 1228 330" role="img" aria-label="Keyflow Systems">
+            <path
+              fill="var(--logo-n)"
+              fill-rule="evenodd"
+              d="M677 538C671 532 671 534 671 475L671 422L675 417C680 411 684 404 686 398L686 394L694 394L702 394L702 451C702 503 702 509 704 509C706 510 867 510 869 509C871 509 871 503 871 451L871 394L879 394L887 394L888 399C890 405 892 410 898 416L902 422L902 476C902 534 902 532 896 537L893 540L787 540L680 540L677 538ZM1322 462C1321 462 1321 457 1321 451L1321 441L1349 441C1384 441 1381 443 1381 424C1381 408 1380 407 1374 414C1368 421 1362 424 1349 424C1339 424 1337 423 1332 421C1324 417 1318 410 1314 402L1310 396L1310 360L1310 324L1322 324L1335 324L1335 357C1335 389 1336 390 1338 394C1344 404 1362 406 1372 397C1379 391 1380 387 1380 353L1380 324L1393 324L1406 324L1406 383C1406 444 1406 448 1402 454C1396 462 1394 462 1356 463C1338 463 1322 463 1322 462ZM1229 423C1207 417 1195 399 1195 373C1195 341 1213 321 1244 321C1273 321 1292 342 1292 373L1292 380L1256 380C1217 380 1219 380 1221 387C1224 396 1234 403 1245 403C1256 403 1261 400 1267 391L1269 389L1278 394C1284 397 1288 400 1288 400C1288 405 1275 417 1265 422C1258 425 1238 426 1229 423ZM1588 424C1565 418 1552 400 1552 373C1552 341 1571 321 1604 321C1636 321 1655 341 1655 373C1655 400 1643 417 1619 424C1612 425 1596 425 1588 424ZM1081 422C1080 422 1080 390 1080 352L1080 283L1093 283L1106 283L1106 310C1106 334 1106 338 1107 338C1109 339 1108 340 1130 313C1141 300 1151 288 1152 286L1156 283L1172 283L1188 284L1160 317C1145 335 1132 350 1132 351C1131 352 1139 362 1153 378C1185 415 1190 421 1190 422C1190 423 1183 423 1173 423C1157 423 1157 423 1155 420C1154 419 1143 406 1131 392C1117 375 1110 366 1108 366L1106 366L1106 394L1106 423L1094 423C1087 423 1081 423 1081 422ZM1446 422C1446 421 1446 403 1446 382L1446 344L1433 344L1421 344L1421 334L1421 324L1433 324L1446 324L1446 311C1447 295 1449 290 1456 286C1461 283 1462 283 1478 283L1494 283L1494 293C1494 305 1495 304 1482 304C1471 304 1471 304 1471 316L1472 324L1484 324L1497 324L1497 334L1497 344L1484 344L1472 344L1471 384L1471 423L1459 423C1450 423 1447 423 1446 422ZM1508 422C1507 422 1507 390 1507 352L1507 283L1520 283L1532 284L1532 353L1532 422L1520 423C1514 423 1508 423 1508 422ZM1683 422C1682 421 1681 414 1680 405C1679 396 1676 376 1673 358C1671 341 1669 327 1669 326C1669 324 1693 323 1693 325C1694 326 1695 333 1695 342C1696 350 1698 367 1700 380C1701 393 1702 405 1703 405C1704 407 1706 406 1706 403C1707 398 1711 375 1715 348L1719 324L1739 324L1759 324L1759 327C1760 330 1762 343 1766 368C1772 407 1772 407 1774 406C1775 405 1776 402 1777 394C1778 388 1779 369 1781 353L1784 324L1797 324C1803 324 1809 324 1809 325C1809 326 1796 418 1795 421L1795 423L1774 423L1754 422L1750 402C1749 391 1746 374 1744 364C1743 355 1742 346 1741 344C1741 342 1740 341 1739 341C1738 341 1737 342 1737 344C1734 357 1733 369 1729 392C1727 407 1725 420 1724 421C1724 423 1724 423 1703 423C1688 423 1683 423 1683 422ZM1612 402C1618 400 1624 395 1627 390C1630 385 1631 369 1629 361C1623 339 1591 337 1580 357C1576 364 1576 383 1580 390C1586 401 1599 406 1612 402ZM683 370C682 365 676 358 670 353L665 349L678 338C701 319 734 292 740 287L745 283L747 288C750 294 756 301 762 305L764 307L762 309C761 310 747 322 731 335C715 348 698 362 693 366L684 374L683 370ZM849 340C811 309 808 306 810 306C812 306 822 296 825 290L828 283L834 288C837 290 853 304 870 318C887 331 902 344 904 346C909 349 909 349 904 353C899 356 895 361 891 368L888 373L849 340ZM1266 360C1266 344 1238 337 1226 350C1223 353 1220 360 1221 361C1221 362 1231 362 1244 362C1265 362 1266 362 1266 360Z"
+            />
+            <path
+              fill="var(--logo-t)"
+              fill-rule="evenodd"
+              d="M1082 537C1075 535 1069 527 1070 523C1071 521 1078 522 1079 524C1082 533 1099 532 1099 523C1099 519 1096 518 1088 515C1076 512 1072 509 1072 501C1072 490 1086 483 1099 489C1103 491 1107 496 1107 499C1107 502 1100 502 1097 498C1093 493 1082 493 1080 499C1079 503 1082 506 1092 509C1103 512 1108 516 1108 523C1108 534 1095 541 1082 537ZM1230 537C1224 534 1219 529 1219 524C1219 521 1227 521 1227 524C1229 530 1241 532 1246 528C1251 522 1248 519 1235 515C1223 512 1219 507 1220 499C1223 483 1252 483 1256 498C1256 501 1256 501 1252 501C1248 501 1247 501 1247 500C1247 495 1235 493 1231 496C1226 501 1230 506 1240 508C1251 511 1256 515 1256 523C1256 534 1243 541 1230 537ZM1536 537C1530 535 1527 533 1525 528C1523 523 1523 522 1528 522C1530 522 1531 523 1532 525C1537 533 1552 531 1552 523C1552 519 1550 518 1541 515C1529 512 1525 509 1525 501C1525 493 1532 487 1542 487C1551 487 1560 493 1560 499C1560 502 1553 502 1551 499C1549 493 1537 493 1534 499C1532 503 1535 505 1545 509C1557 512 1561 516 1561 523C1561 533 1548 540 1536 537ZM1159 527L1159 518L1150 503C1145 495 1141 488 1141 487C1141 487 1143 487 1145 487C1151 487 1151 487 1158 500L1163 510L1170 499L1176 488L1180 487C1183 487 1185 487 1185 488C1185 488 1181 495 1176 503L1168 517L1168 527L1168 537L1164 537L1159 537L1159 527ZM1305 516L1305 495L1297 495L1290 495L1290 491L1290 488L1310 487L1329 487L1329 491L1329 495L1322 495L1314 495L1314 516L1314 537L1310 537L1305 537L1305 516ZM1365 512L1366 488L1381 488L1396 488L1397 491L1397 495L1386 495L1374 495L1374 502L1374 508L1384 508L1395 508L1395 512L1395 516L1384 516L1374 516L1374 523L1374 530L1386 530L1397 530L1397 534L1397 537L1381 537L1365 537L1365 512ZM1434 512L1434 488L1441 488L1447 488L1452 499C1454 505 1457 514 1458 518L1461 526L1462 522C1463 520 1465 511 1468 502L1474 488L1480 488L1486 488L1487 512L1487 537L1482 537L1478 537L1478 518C1478 507 1478 498 1478 498C1478 499 1469 525 1466 534C1465 537 1464 537 1461 537C1457 537 1457 536 1455 532C1454 529 1451 520 1448 512L1443 498L1443 518L1443 537L1438 537L1434 537L1434 512ZM736 476C728 472 725 464 729 456C734 447 730 448 786 447L835 447L838 449C848 456 848 469 838 476L835 478L787 478C744 478 739 478 736 476ZM630 429C605 421 592 392 604 369C621 334 673 337 684 374C695 408 664 440 630 429ZM917 429C905 425 896 417 890 405C887 399 886 381 889 373C892 363 902 352 914 347C923 343 939 343 948 348C982 364 982 411 948 427C940 431 926 432 917 429ZM650 405C656 402 662 393 662 388C662 384 659 378 657 375C645 362 624 370 624 388C624 401 638 410 650 405ZM938 404C945 401 949 395 949 388C949 376 940 368 929 369C910 371 906 395 922 404C926 406 934 407 938 404ZM771 310C728 293 737 229 783 225C823 222 846 273 817 301C805 311 786 315 771 310ZM795 285C809 279 808 258 795 252C779 245 763 260 769 275C773 286 785 290 795 285Z"
+            />
+          </svg>
+          <p>We build CRM systems and AI automation for US real estate agents, teams, investors, wholesalers and lenders.</p>
+        </div>
+        <div class="fl">
+          <h4>Quick Links</h4>
+          <a href="/">Home</a><a href="/about">About</a><a href="/#why-us">Why choose us</a><a href="/services">Services</a
+          ><a href="/industries">Industries</a><a href="/integrations">Integrations</a><a href="/contact">Contact</a
+          ><a href="/contact#faq">FAQ</a>
+        </div>
+        <div class="fl">
+          <h4>Our Services</h4>
+          <a href="/services#s-fub">Follow Up Boss</a><a href="/services#s-ghl">GoHighLevel</a
+          ><a href="/services#s-zapier">Zapier integrations</a><a href="/services#s-contracts">DocuSign &amp; PandaDoc</a
+          ><a href="/services#s-ai">AI agents &amp; MCP</a><a href="/services#s-management">CRM management</a
+          ><a href="/services#s-migration">CRM data migration</a>
+        </div>
+        <div class="fc">
+          <h4>Contact Info</h4>
+          <div class="soc">
+            <a href="tel:+923103560168" aria-label="Call us"
+              ><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
+                <path
+                  d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.500a1 1 0 0 1 1 1c0 1.250.2 2.450.57 3.570a1 1 0 0 1-.25 1.020z"
+                /></svg></a
+            ><a href="mailto:sajid@keyflowsystems.com" aria-label="Email us"
+              ><svg
+                viewBox="0 0 24 24"
+                width="22"
+                height="22"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2.500" y="4.500" width="19" height="15" rx="2" />
+                <path d="M3 7l9 6.500L21 7" /></svg></a
+            ><a href="https://www.linkedin.com/in/meetsajidrasheed" target="_blank" rel="noopener" aria-label="LinkedIn"
+              ><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
+                <path
+                  d="M3.200 9h3.900v12H3.200zM5.150 3a2.250 2.250 0 1 1 0 4.500 2.250 2.250 0 0 1 0-4.500zM9.500 9h3.700v1.650h.05c.5-.98 1.780-2 3.650-2 3.900 0 4.600 2.560 4.600 5.900V21h-3.850v-5.700c0-1.360 0-3.100-1.900-3.100s-2.200 1.480-2.200 3V21H9.500z"
+                /></svg></a
+            ><!-- Facebook and Instagram icons go here once the page addresses are known -->
+          </div>
+          <p>© 2026 Keyflow Systems.<br />All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>
