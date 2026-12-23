@@ -2076,7 +2076,6 @@ nav #menu > a[aria-current],
 nav #menu .dd > a[aria-current] {
   background: #2dd4bf;
   color: #0f2a44;
-  font-weight: 600;
 }
 nav #menu a:focus-visible {
   outline: 2px solid #2dd4bf;
